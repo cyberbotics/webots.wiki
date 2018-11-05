@@ -1,6 +1,6 @@
 ## Using Valgrind on Linux
 
-[Valgrind](http://www.valgrind.org/)can be used to detect memory management and threading bugs, and profile Webots programs in detail.
+[Valgrind](http://www.valgrind.org/) can be used to detect memory management and threading bugs, and profile Webots programs in detail.
 
 ### Installation
 
