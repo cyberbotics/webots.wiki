@@ -18,7 +18,7 @@ git submodule init
 git submodule update
 ```
 
-Note: _If you get the following error: `xcrun: Error: could not stat active Xcode path '/Developer'. (No such file or directory)`, you can fix it with `export DEVELOPER_DIR="/Applications/Xcode.app/Contents/Developer"`_
+> Note: _If you get the following error: `xcrun: Error: could not stat active Xcode path '/Developer'. (No such file or directory)`, you can fix it with `export DEVELOPER_DIR="/Applications/Xcode.app/Contents/Developer"`_
 
 ### Install Homebrew
 
