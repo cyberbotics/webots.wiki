@@ -20,4 +20,4 @@
 * [apitrace](/omichel/webots/wiki/apitrace)
 
 ## Technical Doc
-* [WREN Shadows Volume](/omichel/webots/wiki/WREN-Shadow-Volume)
+* [WREN Shadows Volume](/omichel/webots/wiki/WREN-Shadows-Volume)
