@@ -21,8 +21,6 @@ On Ubuntu 18.04:
 sudo apt-get install libpng-dev ffmpeg python3.6-dev
 ```
 
-To install Java, add either `openjdk-8-jdk` or `sun-java8-jdk`.
-
 ### Clone the Github Repository
 
 these sub-directories in your home directory:
@@ -55,6 +53,10 @@ In addition to the default `release` target, the following targets are also avai
 
 
 ## Advanced Tips
+
+### Java
+
+To build the JAVA APi you will need to install either `openjdk-8-jdk` or `sun-java8-jdk`.
 
 ### Python 3.6 on Ubuntu 16.0 
 
