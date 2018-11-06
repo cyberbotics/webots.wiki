@@ -29,15 +29,6 @@ And then install the following packages:
 brew install cmake swig wget
 ```
 
-### Install Python 3.6
-
-Install the latest version of Python 3.6 from https://www.python.org
-
-### Install Java
-
-From the `Java SE Development Kit 1.8.92` for `Mac OS X` from:
-http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
-
 ### Install ffmpeg
 
 Download the latest build from http://www.evermeet.cx/ffmpeg/ (for example `ffmpeg-3.4.1.7z`).
@@ -62,6 +53,15 @@ In addition to the default `release` target, the following targets are also avai
 
 
 ## Advanced Tips
+
+### Install Python 3.6
+
+To use the Python API you will need to install the latest version of Python 3.6 from https://www.python.org
+
+### Install Java
+
+To use the JAVA API you will need to install the `Java SE Development Kit 1.8.92` for `Mac OS X` from:
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 ### Create a Webots.app bundle
 
