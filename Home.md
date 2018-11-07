@@ -24,7 +24,7 @@
 
 ## Technical Doc
 * [WREN Shadows Volume](/omichel/webots/wiki/WREN-Shadows-Volume)
-* Dependencies re-compilation:
+* Dependencies re-compilation
   * [Assimp](/omichel/webots/wiki/Assimp-compilation)
   * [Lua](/omichel/webots/wiki/Lua-compilation)
   * [Lua gd](/omichel/webots/wiki/Lua-gd-compilation)
