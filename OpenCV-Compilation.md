@@ -4,9 +4,7 @@ This page explains how to recompile the [Open Source Computer Vision](https://op
 
 ### Get package
 
-From `http://opencv.org/downloads.html`
-Get `OpenCV-2.4.3.exe` (Windows), `OpenCV-2.4.3.tar.bz2` (Linux)
-And move it in `~/software`
+From [http://opencv.org/downloads.html](http://opencv.org/downloads.html), get `OpenCV-2.4.3.exe` (Windows), `OpenCV-2.4.3.tar.bz2` (Linux), and move it in `~/software`.
 
 ### Extract the package
 
