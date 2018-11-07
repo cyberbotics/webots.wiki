@@ -93,7 +93,7 @@ In addition to the default `release` target, the following targets are also avai
 
 ### Atom
 
-This is needed if you don't already have a good source code editor installed on your computer.
+This is needed only if you don't already have a good source code editor installed on your computer.
 Also, it is very helpful to use Atom to hack Webots because the Webots development environment has a number of tools and goodies specific to Atom.
 
 Get it from [here](https://atom.io/).
@@ -110,7 +110,9 @@ Pip is installed in `C:\Python37\Scripts` (respectively in `C:\Python27\Scripts`
 python -m pip install --upgrade pip
 ```
 
-### Install the Python dependencies of simulation_server.py (to run Webots as a web service)
+### Install the Python dependencies of simulation_server.py
+
+This is needed only to run Webots as a web service (in the cloud).
 
 ``` shell
 python -m pip install websocket-client
@@ -123,6 +125,8 @@ python -m pip install requests
 ```
 
 ### Install the dependencies of the automobile tools
+
+This is needed only if you want to use the automobile tools (including the OpenStreetMap importer)
 
 https://www.cyberbotics.com/doc/automobile/openstreetmap-importer#windows
 
@@ -153,6 +157,7 @@ Install the latest version of MATLAB.
 ### Update MSYS64 packages
 
 This operation should be performed regularly to be up-to-date with the latest version of the MSYS64 packages.
+
 ```
 pacman -Syuu
 cd $WEBOTS_HOME/../src/install_scripts/
