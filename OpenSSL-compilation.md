@@ -1,4 +1,6 @@
 This page explains how to recompile the openSSL dependency on every platforms.
+[OpenSSL](https://www.openssl.org/) is an open-source library for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols. [OpenSSL](https://www.openssl.org/) is not used by Webots but it is an optional dependency used to verify the distribution package.
+
 
 Download `openssl-1.0.2.tar.gz` from https://www.openssl.org/source/ into `~/software`.
 
