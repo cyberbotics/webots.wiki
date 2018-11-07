@@ -1,11 +1,11 @@
 ## Installation of the Webots Development Environment:
 
-* [Windows installation](/omichel/webots/wiki/Windows-installation/)
-* [Linux installation](/omichel/webots/wiki/Linux-installation/)
-* [macOS installation](/omichel/webots/wiki/macOS-installation/)
+* [Windows Installation](/omichel/webots/wiki/Windows-installation/)
+* [Linux Installation](/omichel/webots/wiki/Linux-installation/)
+* [macOS Installation](/omichel/webots/wiki/macOS-installation/)
 
 ## Development Guidelines
-* [Git workflow](/omichel/webots-dev/wiki/Git-workflow/)
+* [Git Workflow](/omichel/webots-dev/wiki/Git-workflow/)
 * [Coding Style](/omichel/webots/wiki/Coding-Style/)
   * [Python](/omichel/webots/wiki/Python-Coding-Style/)
   * [C](/omichel/webots/wiki/C-Coding-Style/)
@@ -14,7 +14,7 @@
   * HTML: Use the [w3school HTML5 syntax](http://www.w3schools.com/html/html5_syntax.asp).
   * Lua: Use the [Lua Style Guide](http://lua-users.org/wiki/LuaStyleGuide).
 * [Adding New Node and API Function](/omichel/webots/wiki/New-Node-and-API-Function/)
-* [PROTO creation](/omichel/webots/wiki/PROTO-creation/)
+* [PROTO Creation](/omichel/webots/wiki/PROTO-creation/)
 * [3D Modelling & Material Design: A Tutorial](/omichel/webots/3D-Modelling-&-Material-Design:-A-Tutorial/)
 
 
@@ -24,7 +24,7 @@
 
 ## Technical Doc
 * [WREN Shadows Volume](/omichel/webots/wiki/WREN-Shadows-Volume)
-* Dependencies re-compilation
+* Dependencies Compilation
   * [Assimp](/omichel/webots/wiki/Assimp-compilation)
   * [FreeType](/omichel/webots/wiki/FreeType-compilation)
   * [libssh & libzip](/omichel/webots/wiki/libssh-&-libzip-compilation)
