@@ -110,9 +110,11 @@ Pip is installed in `C:\Python37\Scripts` (respectively in `C:\Python27\Scripts`
 python -m pip install --upgrade pip
 ```
 
-### Dependencies of simulation_server.py
+### Webots web service
 
-This is needed only to run Webots as a web service (in the cloud).
+This is needed only to run Webots as a web service (simulation_server.py in the cloud).
+
+Install Python 3.7 and the following modules:
 
 ``` shell
 python -m pip install websocket-client
@@ -124,11 +126,11 @@ python -m pip install pypiwin32
 python -m pip install requests
 ```
 
-### Dependencies of the automobile tools
+### Automobile tools
 
 This is needed only if you want to use the automobile tools (including the OpenStreetMap importer)
 
-https://www.cyberbotics.com/doc/automobile/openstreetmap-importer#windows
+Install Python 3.7 or 2.7  and follow the instructions here: https://www.cyberbotics.com/doc/automobile/openstreetmap-importer#windows
 
 ### InnoSetup
 
