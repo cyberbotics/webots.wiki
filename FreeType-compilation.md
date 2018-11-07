@@ -1,6 +1,15 @@
-**Required for macOS only.**
+This page explains how to recompile the [FreeType](https://www.freetype.org/) dependency on every platforms.
+[FreeType](https://www.freetype.org/) is font engine used internally by Webots to draw text with [Display](https://www.cyberbotics.com/doc/reference/display) nodes and [Supervisor](https://www.cyberbotics.com/doc/reference/supervisor) labels.
 
-This page explains how to recompile the FreeType dependency on every platforms.
+# Windows
+
+On Windows, FreeType is provided as a MSYS2 pacman package and is automatically installed when installing the msys dependencies.
+
+# Linux
+
+On Linux, FreeType is also provided as a package called `libfreetype6-dev` and is automatically installed when installing the required packages.
+
+# Mac
 
 Note: Unfortunately, HomeBrew's precompiled FreeType cannot be used, because of the macOS deployment target.
 
