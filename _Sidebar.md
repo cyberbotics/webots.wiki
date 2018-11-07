@@ -15,7 +15,7 @@
   * [Lua](http://lua-users.org/wiki/LuaStyleGuide)
 * [New Node and API Function](/omichel/webots/wiki/New-Node-and-API-Function/)
 * [PROTO creation](/omichel/webots/wiki/PROTO-creation/)
-* [3D Modelling & Material Design](/omichel/webots/3D-Modelling-&-Material-Design:-A-Tutorial/)
+* [3D Modelling & Material Design](/omichel/webots/wiki/3D-Modelling-&-Material-Design:-A-Tutorial)
 ***
 #### Debugging Tools
 * [Valgrind](/omichel/webots/wiki/Valgrind)
