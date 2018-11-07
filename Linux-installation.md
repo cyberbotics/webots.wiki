@@ -51,8 +51,7 @@ In addition to the default `release` target, the following targets are also avai
 * **clean**: Clean the compilation outputs.
 * **cleanse**: Deep clean (some additional files such as dependencies are removed too).
 
-
-## Advanced Tips
+## Optional Installations
 
 ### Java
 
@@ -68,16 +67,22 @@ sudo apt-get update
 sudo apt-get install python3.6-dev
 ```
 
-### Install the dependencies of the automobile tools
+### Webots web service
 
-https://www.cyberbotics.com/doc/automobile/openstreetmap-importer
+This is needed only to run Webots as a web service (simulation_server.py in the cloud).
 
-### Install the dependencies of simulation_server.py (to run Webots as a web service)
+Install the following modules:
 
 ```
 sudo pip install --upgrade pip
 sudo pip install websocket-client tornado nvidia-ml-py psutil requests
 ```
+
+### Automobile tools
+
+This is needed only if you want to use the automobile tools (including the OpenStreetMap importer)
+
+Follow the instructions here: https://www.cyberbotics.com/doc/automobile/openstreetmap-importer
 
 ### Environment variables
 
