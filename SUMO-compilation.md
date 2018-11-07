@@ -1,4 +1,5 @@
-This page explains how to recompile the SUMO dependency on every platforms.
+This page explains how to recompile the [SUMO](http://sumo.dlr.de/index.html) dependency on every platforms.
+[SUMO](http://sumo.dlr.de/index.html) is an open source microscopic and continuous road traffic simulation package used by the [sumo interface](https://www.cyberbotics.com/doc/automobile/sumo-interface) to generate traffic in any Webots simulation.
 
 *Get Sumo 0.30 from precompiled package and create the target package:* https://sourceforge.net/projects/sumo/files/sumo
 
