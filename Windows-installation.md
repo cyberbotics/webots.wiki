@@ -89,7 +89,7 @@ In addition to the default `release` target, the following targets are also avai
 * **clean**: Clean the compilation outputs.
 * **cleanse**: Deep clean (some additional files such as dependencies are removed too).
 
-## Optional installations
+## Optional Installations
 
 ### Atom
 
