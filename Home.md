@@ -15,7 +15,7 @@
   * Lua: Use the [Lua Style Guide](http://lua-users.org/wiki/LuaStyleGuide).
 * [Adding New Node and API Function](/omichel/webots/wiki/New-Node-and-API-Function/)
 * [PROTO Creation](/omichel/webots/wiki/PROTO-creation/)
-* [3D Modelling & Material Design: A Tutorial](/omichel/webots/3D-Modelling-&-Material-Design:-A-Tutorial/)
+* [3D Modelling & Material Design: A Tutorial](/omichel/webots/3D-Modelling-&-Material-Design-A-Tutorial)
 
 
 ## Debugging Tools
