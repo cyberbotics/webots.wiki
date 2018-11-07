@@ -22,7 +22,7 @@
 * [Valgrind](/omichel/webots/wiki/Valgrind)
 * [apitrace](/omichel/webots/wiki/apitrace)
 
-## Technical Doc
+## Technical Docs
 * [WREN Shadows Volume](/omichel/webots/wiki/WREN-Shadows-Volume)
 * Dependencies Compilation
   * [Assimp](/omichel/webots/wiki/Assimp-compilation)
