@@ -1,1 +1,1 @@
-[Installation](/omichel/webots/wiki#installation-of-the-webots-development-environment) | [Guidelines](/omichel/webots/wiki#development-guidelines) | [Tools](/omichel/webots/wiki#debugging-tools) | [Technical Docs](/omichel/webots/wiki#technical-docs)
+[Environment Installation](/omichel/webots/wiki#installation-of-the-webots-development-environment) | [Development Guidelines](/omichel/webots/wiki#development-guidelines) | [Debugging Tools](/omichel/webots/wiki#debugging-tools) | [Technical Docs](/omichel/webots/wiki#technical-docs)
