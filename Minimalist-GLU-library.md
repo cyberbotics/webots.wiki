@@ -1,6 +1,6 @@
 **Required for macOS only.**
 
-This page explains how to recompile the openSSL dependency on every platforms.
+This page explains how to recompile the minGLU dependency on every platforms.
 
 From http://www.linuxfromscratch.org/blfs/view/cvs/x/glu.html, download glu-9.0.0.tar.bz2, and extract it to `~/software/glu-9.0.0`.
 
