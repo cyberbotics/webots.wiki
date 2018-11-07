@@ -5,7 +5,7 @@
 MSYS2 is used a development environment on Windows, you can install it as follow:
 
 - Install MSYS2 from https://msys2.github.io (select the 64 bit version and follow the installation instructions). In the rest of these instructions we assume it is installed in C:\msys64.
-- Update pacman from the MSYS terminal: `pacman -Syuu`. Note: _This can breaks the MSYS shortcut, in this case open: `C:\msys64\msys2.exe`_.
+- Update pacman from the MSYS terminal: `pacman -Syuu`. Note: _This can breaks the MSYS shortcut, in this case open: `C:\msys64\msys2_shell.cmd`_.
 - Install git with `pacman -S git`.
 
 ### Clone the Github Repository
