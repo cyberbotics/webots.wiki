@@ -1,4 +1,6 @@
-This page explains how to recompile the lua-gd dependency on every platforms.
+This page explains how to recompile the [lua gd](https://ittner.github.io/lua-gd/) dependency on every platforms.
+[Lua gd](https://ittner.github.io/lua-gd/) is used internally by Webots to generate procedural textures to be used in 
+ [procedural PROTO nodes](https://www.cyberbotics.com/doc/reference/procedural-proto-nodes).
 
 ## Linux:
 Install libgd-dev:
