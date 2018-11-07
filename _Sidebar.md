@@ -11,6 +11,8 @@
   * [C](/omichel/webots/wiki/C-Coding-Style/)
   * [C++](/omichel/webots/wiki/CPP-Coding-Style/)
   * [Javascript](/omichel/webots/wiki/Javascript-Coding-Style/)
+  * [HTML](http://www.w3schools.com/html/html5_syntax.asp)
+  * [Lua](http://lua-users.org/wiki/LuaStyleGuide).
 * [New Node and API Function](/omichel/webots/wiki/New-Node-and-API-Function/)
 * [PROTO creation](/omichel/webots/wiki/PROTO-creation/)
 * [3D Modelling & Material Design](/omichel/webots/3D-Modelling-&-Material-Design:-A-Tutorial/)
