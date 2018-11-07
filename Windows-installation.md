@@ -89,7 +89,7 @@ In addition to the default `release` target, the following targets are also avai
 * **clean**: Clean the compilation outputs.
 * **cleanse**: Deep clean (some additional files such as dependencies are removed too).
 
-## Advanced Tips
+## Optional installations
 
 ### Atom
 
@@ -110,7 +110,7 @@ Pip is installed in `C:\Python37\Scripts` (respectively in `C:\Python27\Scripts`
 python -m pip install --upgrade pip
 ```
 
-### Install the Python dependencies of simulation_server.py
+### Dependencies of simulation_server.py
 
 This is needed only to run Webots as a web service (in the cloud).
 
@@ -124,7 +124,7 @@ python -m pip install pypiwin32
 python -m pip install requests
 ```
 
-### Install the dependencies of the automobile tools
+### Dependencies of the automobile tools
 
 This is needed only if you want to use the automobile tools (including the OpenStreetMap importer)
 
@@ -154,9 +154,10 @@ This is needed only if you want to program robots using MATLAB.
 
 Install the latest version of MATLAB.
 
-### Update MSYS64 packages
+## Update MSYS64 packages
 
 This operation should be performed regularly to be up-to-date with the latest version of the MSYS64 packages.
+_Note: it may sometimes break Webots if an updated package is broken or incompatible with the previous one._
 
 ```
 pacman -Syuu
