@@ -1,4 +1,4 @@
-This page explains how to recompile the OIS dependency on every platforms.
+This page explains how to recompile the [Object Oriented Input System](https://wgois.github.io/OIS/) dependency on every platforms. [Object Oriented Input System](https://wgois.github.io/OIS/) is used to interface Webots with joysticks.
 
 # Linux
 
