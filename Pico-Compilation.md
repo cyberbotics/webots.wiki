@@ -3,7 +3,7 @@ This page explains how to recompile the [Pico TTS](https://en.wikipedia.org/wiki
 
 ## Clone the repository:
 ```
-https://android.googlesource.com/platform/external/svox/
+git clone https://android.googlesource.com/platform/external/svox
 ```
 
 ## Compile the library with this Makefile:
