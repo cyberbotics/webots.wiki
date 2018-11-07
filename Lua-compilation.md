@@ -1,4 +1,6 @@
-This page explains how to recompile the lua dependency on every platforms.
+This page explains how to recompile the [lua](https://www.lua.org/) dependency on every platforms.
+[Lua](https://www.lua.org/) is used internally by Webots to parse [procedural PROTO nodes](https://www.cyberbotics.com/doc/reference/procedural-proto-nodes).
+
 
 Reference: http://www.lua.org/download.html
 
