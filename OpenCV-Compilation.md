@@ -1,4 +1,6 @@
-This page explains how to recompile the OpenCV dependency on every platforms.
+This page explains how to recompile the [Open Source Computer Vision](https://opencv.org/) dependency on every platforms.
+[Open Source Computer Vision](https://opencv.org/) is not used directly by Webots but is distributed with Webots and is used by several controllers performing computer vision.
+
 
 ### Get package
 
