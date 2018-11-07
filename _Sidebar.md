@@ -1,4 +1,4 @@
-## Installation of the Webots Development Environment:
+## Environment Installation
 
 * [Windows installation](/omichel/webots/wiki/Windows-installation/)
 * [Linux installation](/omichel/webots/wiki/Linux-installation/)
@@ -11,11 +11,9 @@
   * [C](/omichel/webots/wiki/C-Coding-Style/)
   * [C++](/omichel/webots/wiki/CPP-Coding-Style/)
   * [Javascript](/omichel/webots/wiki/Javascript-Coding-Style/)
-  * HTML: Use the [w3school HTML5 syntax](http://www.w3schools.com/html/html5_syntax.asp).
-  * Lua: Use the [Lua Style Guide](http://lua-users.org/wiki/LuaStyleGuide).
-* [Adding New Node and API Function](/omichel/webots/wiki/New-Node-and-API-Function/)
+* [New Node and API Function](/omichel/webots/wiki/New-Node-and-API-Function/)
 * [PROTO creation](/omichel/webots/wiki/PROTO-creation/)
-* [3D Modelling & Material Design: A Tutorial](/omichel/webots/3D-Modelling-&-Material-Design:-A-Tutorial/)
+* [3D Modelling & Material Design](/omichel/webots/3D-Modelling-&-Material-Design:-A-Tutorial/)
 
 
 ## Debugging Tools
