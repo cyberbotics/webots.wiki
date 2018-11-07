@@ -157,6 +157,7 @@ Install the latest version of MATLAB.
 ## Update MSYS64 packages
 
 This operation should be performed regularly to be up-to-date with the latest version of the MSYS64 packages.
+
 _Note: it may sometimes break Webots if an updated package is broken or incompatible with the previous one._
 
 ```
