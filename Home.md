@@ -26,8 +26,14 @@
 * [WREN Shadows Volume](/omichel/webots/wiki/WREN-Shadows-Volume)
 * Dependencies re-compilation
   * [Assimp](/omichel/webots/wiki/Assimp-compilation)
+  * [FreeType](/omichel/webots/wiki/FreeType-compilation)  [**Mac only**]
+  * [libssh & libzip](/omichel/webots/wiki/libssh-&-libzip-compilation)  [**Mac only**]
   * [Lua](/omichel/webots/wiki/Lua-compilation)
   * [Lua gd](/omichel/webots/wiki/Lua-gd-compilation)
+  * [Minimalist GLU](/omichel/webots/wiki/Minimalist-GLU-compilation)  [**Mac only**]
   * [OIS](/omichel/webots/wiki/OIS-compilation)
+  * [OpenAL](/omichel/webots/wiki/OpenAL-compilation)
+  * [OpenCV](/omichel/webots/wiki/OpenCV-Compilation)
+  * [OpenSSL](/omichel/webots/wiki/OpenSSL-compilation)
   * [Pico](/omichel/webots/wiki/Pico-Compilation)
   * [SUMO](/omichel/webots/wiki/SUMO-compilation)
