@@ -3,9 +3,7 @@ This page explains how to recompile the [OpenAL](https://www.openal.org/) depend
 
 ### Get package
 
-From `http://kcat.strangesoft.net/openal.html`
-Get `openal-soft-1.16.0.tar.bz2`
-And move it in `~/software`
+From [http://kcat.strangesoft.net/openal.html](http://kcat.strangesoft.net/openal.html), get `openal-soft-1.16.0.tar.bz2`, and move it in `~/software`
 
 
 ### Extract the package
