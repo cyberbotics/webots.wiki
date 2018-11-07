@@ -1,4 +1,5 @@
-This page explains how to recompile the lua dependency on every platform.
+This page explains how to recompile the lua dependency on every platforms.
+
 Reference: http://www.lua.org/download.html
 
 ``` shell
