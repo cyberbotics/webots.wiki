@@ -1,6 +1,15 @@
-**Required for macOS only.**
-
 This page explains how to recompile the minGLU dependency on every platforms.
+MinGLu is a minimalist version of the [OpenGL Utility Library](https://en.wikipedia.org/wiki/OpenGL_Utility_Library) used internally by Webots to perform tessellation.
+
+# Windows
+
+On Windows, minGLU is provided as a MSYS2 pacman package and is automatically installed when installing the msys dependencies.
+
+# Linux
+
+On Linux, minGLU is also provided as a package called `libglu1-mesa-dev` and is automatically installed when installing the required packages.
+
+# Mac
 
 From http://www.linuxfromscratch.org/blfs/view/cvs/x/glu.html, download glu-9.0.0.tar.bz2, and extract it to `~/software/glu-9.0.0`.
 
