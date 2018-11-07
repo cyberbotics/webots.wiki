@@ -1,10 +1,10 @@
-## Environment Installation
+### Environment Installation
 
 * [Windows](/omichel/webots/wiki/Windows-installation/)
 * [Linux](/omichel/webots/wiki/Linux-installation/)
 * [macOS](/omichel/webots/wiki/macOS-installation/)
 
-## Development Guidelines
+### Development Guidelines
 * [Git workflow](/omichel/webots-dev/wiki/Git-workflow/)
 * [Coding Style](/omichel/webots/wiki/Coding-Style/)
   * [Python](/omichel/webots/wiki/Python-Coding-Style/)
@@ -16,11 +16,11 @@
 * [3D Modelling & Material Design](/omichel/webots/3D-Modelling-&-Material-Design:-A-Tutorial/)
 
 
-## Debugging Tools
+### Debugging Tools
 * [Valgrind](/omichel/webots/wiki/Valgrind)
 * [apitrace](/omichel/webots/wiki/apitrace)
 
-## Technical Doc
+### Technical Doc
 * [WREN Shadows Volume](/omichel/webots/wiki/WREN-Shadows-Volume)
 * Dependencies re-compilation
   * [Assimp](/omichel/webots/wiki/Assimp-compilation)
