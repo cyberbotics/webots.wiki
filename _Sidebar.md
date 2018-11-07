@@ -1,10 +1,10 @@
-### Environment Installation
+#### Environment Installation
 
 * [Windows](/omichel/webots/wiki/Windows-installation/)
 * [Linux](/omichel/webots/wiki/Linux-installation/)
 * [macOS](/omichel/webots/wiki/macOS-installation/)
 
-### Development Guidelines
+#### Development Guidelines
 * [Git workflow](/omichel/webots-dev/wiki/Git-workflow/)
 * [Coding Style](/omichel/webots/wiki/Coding-Style/)
   * [Python](/omichel/webots/wiki/Python-Coding-Style/)
