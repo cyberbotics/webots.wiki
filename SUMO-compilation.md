@@ -1,8 +1,6 @@
 This page explains how to recompile the SUMO dependency on every platforms.
 
-*Get Sumo 0.30 from precompiled package and create the target package.*
-
-https://sourceforge.net/projects/sumo/files/sumo
+*Get Sumo 0.30 from precompiled package and create the target package:* https://sourceforge.net/projects/sumo/files/sumo
 
 ## Linux
 
