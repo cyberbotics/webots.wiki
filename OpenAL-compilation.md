@@ -1,4 +1,5 @@
-This page explains how to recompile the open-al dependency on every platforms.
+This page explains how to recompile the [OpenAL](https://www.openal.org/) dependency on every platforms.
+[OpenAL](https://www.openal.org/) is used internally by Webots as a sound engine.
 
 ### Get package
 
