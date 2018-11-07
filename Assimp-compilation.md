@@ -1,4 +1,5 @@
-This page explains how to recompile the OIS dependency on every platforms.
+This page explains how to recompile the [Assimp](http://www.assimp.org/) dependency on every platforms.
+[Assimp](http://www.assimp.org/) is used internally in Webots to import mesh assets.
 
 # Windows
 
