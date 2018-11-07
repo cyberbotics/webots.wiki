@@ -5,7 +5,7 @@
 * [macOS](/omichel/webots/wiki/macOS-installation/)
 ***
 #### Development Guidelines
-* [Git workflow](/omichel/webots-dev/wiki/Git-workflow/)
+* [Git workflow](/omichel/webots/wiki/Git-workflow/)
 * [Coding Style](/omichel/webots/wiki/Coding-Style/)
   * [Python](/omichel/webots/wiki/Python-Coding-Style/)
   * [C](/omichel/webots/wiki/C-Coding-Style/)
