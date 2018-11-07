@@ -14,6 +14,9 @@
   * HTML: Use the [w3school HTML5 syntax](http://www.w3schools.com/html/html5_syntax.asp).
   * Lua: Use the [Lua Style Guide](http://lua-users.org/wiki/LuaStyleGuide).
 * [Adding New Node and API Function](/omichel/webots/wiki/New-Node-and-API-Function/)
+* [PROTO creation](/omichel/webots/wiki/PROTO-creation/)
+* [3D Modelling & Material Design: A Tutorial](/omichel/webots/3D-Modelling-&-Material-Design:-A-Tutorial/)
+
 
 ## Debugging Tools
 * [Valgrind](/omichel/webots/wiki/Valgrind)
