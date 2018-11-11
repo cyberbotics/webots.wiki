@@ -1,8 +1,14 @@
 ## Installation Procedure
 
-### Prerequisites: XCode Command Line Tools
+### Install Homebrew
 
-In order to compile Webots on Mac, you will need to install Apple XCode. XCode is free and can be downloaded from the Apple App Store. Webots will need principally the gcc (GNU C Compiler), make and git. To install these commands, start XCode and go to XCode menu, Preferences, Downloads, Components and click Install for "Command Line Tools".
+Follow the installation instructions from there: https://brew.sh
+Note: When installing Brew, the XCode Command Line Tools are also installed.
+
+And then install the following packages:
+```
+brew install cmake swig wget
+```
 
 ### Clone the Github Repository
 
@@ -20,14 +26,6 @@ git submodule update
 
 > Note: _If you get the following error: `xcrun: Error: could not stat active Xcode path '/Developer'. (No such file or directory)`, you can fix it with `export DEVELOPER_DIR="/Applications/Xcode.app/Contents/Developer"`_
 
-### Install Homebrew
-
-Follow the installation instructions from there: https://brew.sh
-
-And then install the following packages:
-```
-brew install cmake swig wget
-```
 
 ### Install ffmpeg
 
