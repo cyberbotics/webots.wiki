@@ -24,9 +24,6 @@ git submodule init
 git submodule update
 ```
 
-> Note: _If you get the following error: `xcrun: Error: could not stat active Xcode path '/Developer'. (No such file or directory)`, you can fix it with `export DEVELOPER_DIR="/Applications/Xcode.app/Contents/Developer"`_
-
-
 ### Install ffmpeg
 
 Download the latest build from http://www.evermeet.cx/ffmpeg/ (for example `ffmpeg-3.4.1.7z`).
