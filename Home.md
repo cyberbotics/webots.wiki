@@ -21,8 +21,8 @@
 * [apitrace](/omichel/webots/wiki/apitrace)
 
 ## Technical Docs
-* [WREN Shadows Volume](/omichel/webots/wiki/WREN-Shadows-Volume)
-* Dependencies Compilation
+* [WREN Shadow Volumes](/omichel/webots/wiki/WREN-Shadows-Volume)
+* **Dependency Compilation:** These dependencies are are automatically downloaded during the build process, these instruction are useful only in case you specifically need to rebuild them.
   * [Assimp](/omichel/webots/wiki/Assimp-compilation)
   * [FreeType](/omichel/webots/wiki/FreeType-compilation)
   * [libssh & libzip](/omichel/webots/wiki/libssh-&-libzip-compilation)
