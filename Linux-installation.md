@@ -26,7 +26,6 @@ sudo apt-get install libpng-dev ffmpeg python3.6-dev
 these sub-directories in your home directory:
 ``` shell
 cd
-mkdir software
 mkdir develop
 cd ~/develop
 git clone https://github.com/omichel/webots.git
