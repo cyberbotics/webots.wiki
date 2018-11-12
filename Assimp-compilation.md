@@ -84,13 +84,7 @@ On macOS you will need to add to cmake:
 
 ```
 -DCMAKE_OSX_ARCHITECTURES=x86_64 -DCMAKE_OSX_SYSROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk -DCMAKE_OSX_DEPLOYMENT_TARGET=10.9
-```
-
-and change RPATH once copied in Webots:
-
-```
-cd ~/develop/webots
-install_name_tool -id @rpath/lib/libassimp.dylib lib/libassimp.dylib
+install_name_tool -id @rpath/lib/libassimp.dylib dependencies/assimp/build/code/libassimp.dylib
 ```
 
 ### Create the package
