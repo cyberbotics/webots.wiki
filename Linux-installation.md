@@ -23,7 +23,7 @@ sudo apt-get install libpng-dev ffmpeg python3.6-dev
 
 ### Clone the Github Repository
 
-these sub-directories in your home directory:
+Create the development directory in your home directory and clone the repository:
 ``` shell
 cd
 mkdir develop
