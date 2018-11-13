@@ -35,11 +35,6 @@ export WEBOTS_DISABLE_WORLD_LOADING_DIALOG=1        # If defined, the lodaing wo
 
 To make the changes available close and reopen your Terminal.
 
-### Install ffmpeg
-
-Download the latest build from http://www.evermeet.cx/ffmpeg/ (for example `ffmpeg-3.4.1.7z`).
-Extract it, and put the extracted binary (`ffmpeg`) into `~/develop/webots/webots/util/`.
-
 ### Build Webots
 
 You are know ready to compile Webots and all the required resources.
