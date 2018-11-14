@@ -13,7 +13,6 @@ From the MSYS terminal create these sub-directories in your home directory and c
 
 ``` shell
 cd ~
-mkdir software
 mkdir develop
 cd develop
 git config --global credential.helper store
@@ -39,7 +38,6 @@ export VISUAL_STUDIO_PATH="/C/Program Files (x86)/Microsoft Visual Studio 10.0" 
 export WEBOTS_DISABLE_SAVE_PERSPECTIVE_ON_CLOSE=1                                # If defined, Webots will not save perspective changes when closed.
 export WEBOTS_DISABLE_WORLD_LOADING_DIALOG=1                                     # If defined, the loading world progress dialog will never be displayed.
 export WEBOTS_ALLOW_MODIFY_INSTALLATION=1                                        # If defined, you are allowed to modify files in the Webots home using Webots.
-export WEBOTS_DEPENDENCY_PATH=/C/msys64/home/$USER/software                      # Optionally defines the path to the dependency folder.
 alias edit="PATH=/mingw64/bin:/usr/bin:/c/WINDOWS/system32 /C/Users/$USER/AppData/Local/atom/bin/atom.cmd"
 alias reset_atom="edit --clear-window-state"
 alias develop="source ~/.webots.sh \"/C/msys64/home/$USER/develop/webots-develop/webots\""
