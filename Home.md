@@ -34,4 +34,5 @@
   * [OpenCV](/omichel/webots/wiki/OpenCV-Compilation)
   * [OpenSSL](/omichel/webots/wiki/OpenSSL-compilation)
   * [Pico](/omichel/webots/wiki/Pico-Compilation)
+  * [Qt](/omichel/webots/wiki/Qt-compilation)
   * [SUMO](/omichel/webots/wiki/SUMO-compilation)
