@@ -25,6 +25,7 @@ Now you can launch `apitrace` with `apitrace.exe` and the gui with `qapitrace.ex
 
 ### macOS
 
+
 Install Qt5 as documented here: https://github.com/omichel/webots-dev/wiki/macOS-Qt-compilation (note,you can skip QtWebKit and only install the macOS Qt component in the installer).
 
 Then:
@@ -34,10 +35,18 @@ git clone git://github.com/apitrace/apitrace.git
 cd apitrace
 mkdir build
 cd build
-cmake ..  -DCMAKE_PREFIX_PATH=~/software/Qt5.9.2/5.9.2/clang_64/
+cmake ..  -DCMAKE_PREFIX_PATH=~/Qt5.11.2/5.11.2/clang_64/
 make
 echo '[Paths]
-Prefix = /Users/[your username]/software/Qt5.9.2/5.9.2/clang_64' > qt.conf
+Prefix = /Users/[your username]/Qt5.11.2/5.11.2/clang_64' > qt.conf
+```
+
+Run:
+
+```
+export QT_QPA_PLATFORMTHEME=qt5ct  # On Mojave, forcing the Qt light theme.
+export VENDOR=AMD  # On MacBook Pro 2018, select the right GPU.
+qapitrace ....
 ```
 
 ## Usage
