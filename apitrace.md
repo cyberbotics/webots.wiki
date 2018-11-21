@@ -26,7 +26,7 @@ Now you can launch `apitrace` with `apitrace.exe` and the gui with `qapitrace.ex
 ### macOS
 
 
-Install Qt5 as documented here: https://github.com/omichel/webots-dev/wiki/macOS-Qt-compilation (note,you can skip QtWebKit and only install the macOS Qt component in the installer).
+Install Qt5 as documented here: https://github.com/omichel/webots/wiki/Qt-compilation (note, you can skip QtWebKit and only install the macOS Qt component in the installer).
 
 Then:
 ```bash
