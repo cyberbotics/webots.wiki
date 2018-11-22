@@ -1,6 +1,4 @@
-## Optional Installations
-
-### Optional msys64 packages
+## Optional msys64 packages
 
 Some extra msys64 packages may be useful:
 - `swig` is needed to compile the Python and Java API wrappers.
@@ -18,7 +16,7 @@ Alternatively, you can install all of them from the following script:
 ```
 
 
-### Python
+## Python
 
 This is needed only if you want to run Python robot controllers such as the [SUMO](http://sumo.dlr.de/index.html) interface, or Python-based scripts such as the Webots web service or the [OSM](https://www.openstreetmap.org) importer. You must install the 64-bit version of Python 3.7 and/or Python 2.7 from https://www.python.org and install it for example in `C:\Program Files\Python37` and/or `C:\Program Files\Python27`.
 
@@ -30,7 +28,7 @@ Pip is installed in `C:\Python37\Scripts` (respectively in `C:\Python27\Scripts`
 python -m pip install --upgrade pip
 ```
 
-### Webots web service
+## Webots web service
 
 This is needed only to run Webots as a web service (simulation_server.py in the cloud).
 
@@ -46,37 +44,37 @@ python -m pip install pypiwin32
 python -m pip install requests
 ```
 
-### Automobile tools
+## Automobile tools
 
 This is needed only if you want to use the automobile tools (including the OpenStreetMap importer)
 
 Install Python 3.7 or 2.7  and follow the instructions here: https://www.cyberbotics.com/doc/automobile/openstreetmap-importer#windows
 
-### Java
+## Java
 
 This is needed only if you want to compile and run Webots Java controllers.
 
 Install the 64-bit version of the Java SE 8 Development Kit (JDK) from the [oracle web site](https://www.oracle.com/technetwork/java/javase/downloads/index.html) (assuming version 1.8.0_181). 
 
-### Microsoft Visual C++
+## Microsoft Visual C++
 
 This is needed only if you want to compile robot controllers with Visual C++, including [naoqisim](https://github.com/omichel/naoqisim).
 
 Install Microsoft Visual C++ 2010 Express from http://microsoft-visual-cpp-express.soft32.com (I could not find it from Microsoft web site) in order to generate Microsoft Visual C++ .lib files and compile Webots robot controllers with Microsoft Visual C++. The 2010 version is required if you want to compile the [naoqisim](https://github.com/omichel/naoqisim) controller as it has dependencies on this version.
 
-### MATLAB
+## MATLAB
 
 This is needed only if you want to program robots using MATLAB.
 
 Install the latest version of MATLAB.
 
-### InnoSetup
+## InnoSetup
 
 This is needed only if you want to create a Webots binary setup package for distribution on Windows.
 
 Install InnoSetup unicode from http://www.jrsoftware.org/isdl.php
 
-### Atom
+## Atom
 
 This is needed only if you don't already have a good source code editor installed on your computer.
 Also, it is very helpful to use Atom to hack Webots because the Webots development environment has a number of tools and goodies specific to Atom.
