@@ -71,7 +71,7 @@ cd ~
 
 ## Install Optional Dependencies [optional]
 
-If needed, follow the instructions here to install optional dependencies.
+If needed, follow these [instructions](/omichel/webots/wiki/Windows-optional-installations/) to install optional dependencies.
 
 ## Build Webots
 
