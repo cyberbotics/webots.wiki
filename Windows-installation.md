@@ -1,4 +1,4 @@
-## Prerequisites: MSYS2 Development Environment and Git
+## MSYS2 Development Environment and Git
 
 MSYS2 is used a development environment on Windows, you can install it as follow:
 
