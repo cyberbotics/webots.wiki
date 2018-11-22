@@ -1,6 +1,6 @@
 ## MSYS2 Development Environment and Git
 
-MSYS2 is used a development environment on Windows, you can install it as follow:
+MSYS2 is used as a development environment on Windows, you can install it as follow:
 
 - Install MSYS2 from https://msys2.github.io (select the 64 bit version and follow the installation instructions). In the rest of these instructions we assume it is installed in `C:\msys64`.
 - Install git with `pacman -S git`.
