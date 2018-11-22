@@ -25,10 +25,10 @@ git submodule update
 
 ## Setup environmental variables and aliases
 
-Check the content of `src/install_scripts/windows_bash_profile` and append it at the end of your `~/.bash_profile`:
+Check the content of `src/install_scripts/bash_profile.windows` and append it at the end of your `~/.bash_profile`:
 
 ``` shell
-cat src/install_scripts/bash_profile >> ~/.bash_profile
+cat src/install_scripts/bash_profile.windows >> ~/.bash_profile
 ```
 
 ## Install the MSYS Dependencies
