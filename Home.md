@@ -1,5 +1,6 @@
 ## Installation of the Webots Development Environment:
 * [Windows Installation](/omichel/webots/wiki/Windows-installation/)
+  * [optional dependencies](/omichel/webots/wiki/Windows-optional-dependencies/)
 * [Linux Installation](/omichel/webots/wiki/Linux-installation/)
 * [macOS Installation](/omichel/webots/wiki/macOS-installation/)
 
