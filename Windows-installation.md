@@ -1,6 +1,6 @@
 ## MSYS2 Development Environment and Git
 
-MSYS2 is the primary development environment on Windows:
+MSYS2 is the primary development environment for Webots on Windows:
 
 - Install MSYS2 from https://msys2.github.io (select the 64 bit version and follow the installation instructions). In the rest of these instructions we assume it is installed in `C:\msys64`.
 - Install git with `pacman -S git`.
