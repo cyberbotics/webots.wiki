@@ -38,29 +38,11 @@ export WEBOTS_DISABLE_WORLD_LOADING_DIALOG=1                                    
 export WEBOTS_ALLOW_MODIFY_INSTALLATION=1                                        # If defined, you are allowed to modify files in the Webots home using Webots.
 alias edit="PATH=/mingw64/bin:/usr/bin:/c/WINDOWS/system32 /C/Users/$USER/AppData/Local/atom/bin/atom.cmd"
 alias reset_atom="edit --clear-window-state"
-alias develop="source ~/.webots.sh \"/C/msys64/home/$USER/develop/webots-develop/webots\""
-alias master="source ~/.webots.sh \"/C/msys64/home/$USER/develop/webots-master/webots\""
-alias installed="source ~/.webots.sh \"/C/Program Files/Webots\""
-alias mingw="source ~/.mingw.sh"
+alias develop="source ~/develop/webots/install_scripts/webots.sh \"/C/msys64/home/$USER/develop/webots-develop/webots\""
+alias master="source ~/develop/webots/install_scripts/webots.sh \"/C/msys64/home/$USER/develop/webots/webots\""
+alias installed="source ~/develop/webots/install_scripts/webots.sh \"/C/Program Files/Webots\""
+alias mingw="source ~/develop/webots/install_scripts/mingw.sh"
 master
-```
-
-Create two new bash scripts `~/.webots.sh`:
-```shell
-#/bin/bash
-
-WINDOWS_DRIVE=${1:1:1}:\\${1:3}
-export WEBOTS_HOME=${WINDOWS_DRIVE////\\}
-export PATH="$1/msys64/mingw64/bin":/mingw64/bin:/usr/bin:$PYTHON37_HOME:$PYTHON37_HOME/Scripts:$JAVA_HOME/bin:/c/WINDOWS/system32:/c/WINDOWS:$MATLAB_HOME/bin
-cd "$1/.."
-```
-
-And `~/.mingw.sh`:
-```shell
-#/bin/bash
-
-export PATH=/mingw64/bin:/usr/bin:/c/WINDOWS/system32
-cd ~
 ```
 
 ## Install the MSYS Dependencies
