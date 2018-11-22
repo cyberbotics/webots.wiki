@@ -71,6 +71,12 @@ cd ~
 ./src/install_scripts/msys64_installer.sh
 ```
 
+Note: the `--all` option allows to install all the optional msys64 dependencies (see below).
+
+``` shell
+./src/install_scripts/msys64_installer.sh --all
+```
+
 ### Build Webots
 
 You are know ready to compile Webots and all the required resources.
@@ -89,12 +95,15 @@ In addition to the default `release` target, the following targets are also avai
 
 ## Optional Installations
 
-### Atom
+### Optional msys64 packages
 
-This is needed only if you don't already have a good source code editor installed on your computer.
-Also, it is very helpful to use Atom to hack Webots because the Webots development environment has a number of tools and goodies specific to Atom.
-
-Get it from [here](https://atom.io/).
+Some extra msys64 packages may be useful:
+- `swig` is needed to compile the Python and Java API wrappers.
+- `mingw-w64-x86_64-libssh` and `mingw-w64-x86_64-libzip` are needed to compile the Robotis OP2 robot window.
+- `mingw-w64-x86_64-boost` is needed to compile the ROS controller.
+- `mingw-w64-x86_64-opencv` is needed to compile the OpenCV howto demo.
+- `cmake` is needed to compile the Thymio II dashel library and associated controller.
+- `mingw-w64-x86_64-clang` and `mingw-w64-x86_64-cppcheck` are needed to check the coding style.
 
 ### Python
 
@@ -130,12 +139,6 @@ This is needed only if you want to use the automobile tools (including the OpenS
 
 Install Python 3.7 or 2.7  and follow the instructions here: https://www.cyberbotics.com/doc/automobile/openstreetmap-importer#windows
 
-### InnoSetup
-
-This is needed only if you want to create a Webots binary setup package for distribution on Windows.
-
-Install InnoSetup unicode from http://www.jrsoftware.org/isdl.php
-
 ### Java
 
 This is needed only if you want to compile and run Webots Java controllers.
@@ -153,6 +156,19 @@ Install Microsoft Visual C++ 2010 Express from http://microsoft-visual-cpp-expre
 This is needed only if you want to program robots using MATLAB.
 
 Install the latest version of MATLAB.
+
+### InnoSetup
+
+This is needed only if you want to create a Webots binary setup package for distribution on Windows.
+
+Install InnoSetup unicode from http://www.jrsoftware.org/isdl.php
+
+### Atom
+
+This is needed only if you don't already have a good source code editor installed on your computer.
+Also, it is very helpful to use Atom to hack Webots because the Webots development environment has a number of tools and goodies specific to Atom.
+
+Get it from [here](https://atom.io/).
 
 ## Update MSYS64 packages
 
