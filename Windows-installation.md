@@ -23,26 +23,12 @@ git submodule init
 git submodule update
 ```
 
-## Setup environmental variables
+## Setup environmental variables and aliases
 
-Add the following lines at the end of `~/.bash_profile`:
+Check the content of `src/install_scripts/bash_profile` and append it at the end of your `~/.bash_profile`:
+
 ``` shell
-export LANG=en_US.UTF-8
-export JAVA_HOME=/C/Program\ Files/Java/jdk1.8.0_181                             # Optionally defines the path to Java home.
-export PYTHON27_HOME=/C/Program\ Files/Python27                                  # Optionally defines the path to Python 27 home.
-export PYTHON37_HOME=/C/Program\ Files/Python37                                  # Optionally defines the path to Python 37 home.
-export MATLAB_HOME=/C/Program\ Files/MATLAB/R2018b                               # Optionally defines the path to MATLAB home.
-export VISUAL_STUDIO_PATH="/C/Program Files (x86)/Microsoft Visual Studio 10.0"  # Optionally defines the path to Microsoft Visual Studio home.
-export WEBOTS_DISABLE_SAVE_PERSPECTIVE_ON_CLOSE=1                                # If defined, Webots will not save perspective changes when closed.
-export WEBOTS_DISABLE_WORLD_LOADING_DIALOG=1                                     # If defined, the loading world progress dialog will never be displayed.
-export WEBOTS_ALLOW_MODIFY_INSTALLATION=1                                        # If defined, you are allowed to modify files in the Webots home using Webots.
-alias edit="PATH=/mingw64/bin:/usr/bin:/c/WINDOWS/system32 /C/Users/$USER/AppData/Local/atom/bin/atom.cmd"
-alias reset_atom="edit --clear-window-state"
-alias develop="source ~/develop/webots/install_scripts/webots.sh \"/C/msys64/home/$USER/develop/webots-develop/webots\""
-alias master="source ~/develop/webots/install_scripts/webots.sh \"/C/msys64/home/$USER/develop/webots/webots\""
-alias installed="source ~/develop/webots/install_scripts/webots.sh \"/C/Program Files/Webots\""
-alias mingw="source ~/develop/webots/install_scripts/mingw.sh"
-master
+cat src/install_scripts/bash_profile >> ~/.bash_profile
 ```
 
 ## Install the MSYS Dependencies
