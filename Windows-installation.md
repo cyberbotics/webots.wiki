@@ -1,13 +1,11 @@
-## Installation Procedure
-
-### Prerequisites: MSYS2 Development Environment and Git
+## Prerequisites: MSYS2 Development Environment and Git
 
 MSYS2 is used a development environment on Windows, you can install it as follow:
 
 - Install MSYS2 from https://msys2.github.io (select the 64 bit version and follow the installation instructions). In the rest of these instructions we assume it is installed in `C:\msys64`.
 - Install git with `pacman -S git`.
 
-### Clone the Github Repository
+## Clone the Github Repository
 
 From the MSYS terminal create these sub-directories in your home directory and clone the repository:
 
@@ -25,7 +23,7 @@ git submodule init
 git submodule update
 ```
 
-### Setup environmental variables
+## Setup environmental variables
 
 Add the following lines at the end of `~/.bash_profile`:
 ``` shell
@@ -65,13 +63,17 @@ export PATH=/mingw64/bin:/usr/bin:/c/WINDOWS/system32
 cd ~
 ```
 
-### Install the MSYS Dependencies
+## Install the MSYS Dependencies
 
 ``` shell
 ./src/install_scripts/msys64_installer.sh
 ```
 
-### Build Webots
+## Install Optional Dependencies [optional]
+
+If needed, follow the instructions here to install optional dependencies.
+
+## Build Webots
 
 You are know ready to compile Webots and all the required resources.
 The first time you compile Webots some dependencies will be automatically downloaded and installed in the Webots development environment.
