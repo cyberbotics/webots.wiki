@@ -1,6 +1,7 @@
 #### Environment Installation
 
 * [Windows](/omichel/webots/wiki/Windows-installation/)
+  * [optional](/omichel/webots/wiki/Windows-optional-installations/)
 * [Linux](/omichel/webots/wiki/Linux-installation/)
 * [macOS](/omichel/webots/wiki/macOS-installation/)
 ***
