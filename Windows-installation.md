@@ -71,12 +71,6 @@ cd ~
 ./src/install_scripts/msys64_installer.sh
 ```
 
-Note: the `--all` option allows to install all the optional msys64 dependencies (see below).
-
-``` shell
-./src/install_scripts/msys64_installer.sh --all
-```
-
 ### Build Webots
 
 You are know ready to compile Webots and all the required resources.
@@ -104,6 +98,14 @@ Some extra msys64 packages may be useful:
 - `mingw-w64-x86_64-opencv` is needed to compile the OpenCV howto demo.
 - `cmake` is needed to compile the Thymio II dashel library and associated controller.
 - `mingw-w64-x86_64-clang` and `mingw-w64-x86_64-cppcheck` are needed to check the coding style.
+
+These packages may be installed individually with the `pacman -S <package_name>` command line.
+Alternatively, you can install all of them from the following script:
+
+``` shell
+./src/install_scripts/msys64_installer.sh --all
+```
+
 
 ### Python
 
