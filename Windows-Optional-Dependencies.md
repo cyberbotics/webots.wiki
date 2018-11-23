@@ -18,7 +18,7 @@ Alternatively, you can install all of them from the following script:
 
 ## Python
 
-This is needed only if you want to run Python robot controllers such as the [SUMO](http://sumo.dlr.de/index.html) interface, or Python-based scripts such as the Webots web service or the [OSM](https://www.openstreetmap.org) importer. You must install the 64-bit version of Python 3.7 and/or Python 2.7 from https://www.python.org and install it for example in `C:\Program Files\Python37` and/or `C:\Program Files\Python27`.
+This is needed only if you want to run Python robot controllers such as the [SUMO](http://sumo.dlr.de/index.html) interface, or Python-based scripts such as the Webots web service or the [OSM](https://www.openstreetmap.org) importer. You must install the 64-bit version of Python 3.7 and/or Python 2.7 from https://www.python.org and install it for example in `C:\Program Files\Python37` and/or `C:\Program Files\Python27`. Then, you should update your `~/.bash_profile` file to set the `PYTHON37_HOME` and/or `PYTHON27_HOME` appropriately.
 
 Pip is installed in `C:\Python37\Scripts` (respectively in `C:\Python27\Scripts`) and should be used to install Python modules. Updating it is recommended from a MSYS2 console running in Administrator mode:
 
@@ -54,19 +54,19 @@ Install Python 3.7 or 2.7  and follow the instructions here: https://www.cyberbo
 
 This is needed only if you want to compile and run Webots Java controllers.
 
-Install the 64-bit version of the Java SE 8 Development Kit (JDK) from the [oracle web site](https://www.oracle.com/technetwork/java/javase/downloads/index.html) (assuming version 1.8.0_181). 
+Install the 64-bit version of the Java SE 8 Development Kit (JDK) from the [oracle web site](https://www.oracle.com/technetwork/java/javase/downloads/index.html) (assuming version 1.8.0_181). Then, you should update your `~/.bash_profile` file to set the `JAVA_HOME` appropriately.
 
 ## Microsoft Visual C++
 
 This is needed only if you want to compile robot controllers with Visual C++, including [naoqisim](https://github.com/omichel/naoqisim).
 
-Install Microsoft Visual C++ 2010 Express from http://microsoft-visual-cpp-express.soft32.com (I could not find it from Microsoft web site) in order to generate Microsoft Visual C++ .lib files and compile Webots robot controllers with Microsoft Visual C++. The 2010 version is required if you want to compile the [naoqisim](https://github.com/omichel/naoqisim) controller as it has dependencies on this version.
+Install Microsoft Visual C++ 2010 Express from http://microsoft-visual-cpp-express.soft32.com (I could not find it from Microsoft web site) in order to generate Microsoft Visual C++ .lib files and compile Webots robot controllers with Microsoft Visual C++. The 2010 version is required if you want to compile the [naoqisim](https://github.com/omichel/naoqisim) controller as it has dependencies on this version. You should also update your `~/.bash_profile` file to set the `VISUAL_STUDIO_PATH` appropriately.
 
 ## MATLAB
 
 This is needed only if you want to program robots using MATLAB.
 
-Install the latest version of MATLAB.
+Install the latest version of MATLAB and update your `~/.bash_profile` file to set the `MATLAB_HOME` appropriately.
 
 ## InnoSetup
 
