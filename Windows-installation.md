@@ -11,8 +11,6 @@ From the MSYS terminal create these sub-directories in your home directory and c
 
 ``` shell
 cd ~
-mkdir develop
-cd develop
 git config --global credential.helper store
 git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
@@ -34,7 +32,7 @@ cat src/install_scripts/bash_profile.windows >> ~/.bash_profile
 ## Install the MSYS Dependencies
 
 ``` shell
-./src/install_scripts/msys64_installer.sh
+src/install_scripts/msys64_installer.sh
 ```
 
 ## Install Optional Dependencies [optional]
