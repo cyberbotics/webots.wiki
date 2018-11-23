@@ -2,12 +2,12 @@
 
 MSYS2 is the primary development environment for Webots on Windows:
 
-- Install MSYS2 from https://msys2.github.io (select the 64 bit version and follow the installation instructions). In the rest of these instructions we assume it is installed in `C:\msys64`.
-- Install git with `pacman -S git`.
+- Install MSYS2 from https://msys2.github.io (select the 64 bit version and follow the installation instructions). In the rest of these instructions we assume you installed it in `C:\msys64`.
+- Install Git with `pacman -S git`.
 
 ## Clone the Github Repository
 
-From the MSYS terminal create these sub-directories in your home directory and clone the repository:
+From the MSYS2 shell create these sub-directories in your home directory and clone the repository:
 
 ``` shell
 cd ~
@@ -21,7 +21,7 @@ git submodule init
 git submodule update
 ```
 
-## Setup environmental variables and aliases
+## Setup environmental variables and aliases in your bash profile
 
 Check the content of `src/install_scripts/bash_profile.windows` and append it at the end of your `~/.bash_profile`:
 
@@ -29,7 +29,7 @@ Check the content of `src/install_scripts/bash_profile.windows` and append it at
 cat src/install_scripts/bash_profile.windows >> ~/.bash_profile
 ```
 
-## Install the MSYS Dependencies
+## Install the MSYS2 Dependencies
 
 ``` shell
 src/install_scripts/msys64_installer.sh
@@ -41,17 +41,11 @@ If needed, follow these [instructions](/omichel/webots/wiki/Windows-optional-dep
 
 ## Build Webots
 
-You are know ready to compile Webots and all the required resources.
+You are now ready to compile Webots and all the required resources.
 The first time you compile Webots some dependencies will be automatically downloaded and installed in the Webots development environment.
 
 ```
-make release -jX  # X is the number of cores.
+make -jX  # X is the number of cores.
 ```
 
-In addition to the default `release` target, the following targets are also available:
-* **debug**: Compiles with debugging symbols.
-* **profile**: Compiles with debugging and profiling symbols (required to run [GNU gprof](https://sourceware.org/binutils/docs/gprof) for example).
-* **distrib**: Compiles Webots in `release` mode and then create the distribution package.
-* **clean**: Clean the compilation outputs.
-* **cleanse**: Deep clean (some additional files such as dependencies are removed too).
-
+You may type `make help` to see additional targets for debugging, profiling, cleaning, etc.
