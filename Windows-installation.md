@@ -23,11 +23,7 @@ git submodule update
 
 ## Setup environmental variables and aliases in your bash profile
 
-Check the content of `src/install_scripts/bash_profile.windows` and append it at the end of your `~/.bash_profile`:
-
-``` shell
-cat src/install_scripts/bash_profile.windows >> ~/.bash_profile
-```
+Check the content of `src/install_scripts/bash_profile.windows` and append it at the end of your `~/.bash_profile`: `cat src/install_scripts/bash_profile.windows >> ~/.bash_profile` and restart MSYS2.
 
 ## Install the MSYS2 Dependencies
 
