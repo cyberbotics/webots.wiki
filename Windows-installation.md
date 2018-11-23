@@ -1,4 +1,4 @@
-It takes about **one hour** on a fairly recent computer with a decent Internet connection to install all the dependencies and recompile Webots from the sources.
+It takes less than **one hour** on a fairly recent computer with a decent Internet connection to install all the dependencies and recompile Webots from the sources.
 
 ## MSYS2 Development Environment and Git
 
