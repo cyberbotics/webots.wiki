@@ -31,7 +31,7 @@ Check the content of `src/install_scripts/bash_profile.windows` and append it at
 cat src/install_scripts/bash_profile.windows >> ~/.bash_profile
 ```
 
-and restart MSYS2.
+Restart MSYS2.
 
 ## Install the MSYS2 Dependencies
 
