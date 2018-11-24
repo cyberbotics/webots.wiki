@@ -43,6 +43,8 @@ src/install_scripts/msys64_installer.sh
 
 If needed, follow these [instructions](/omichel/webots/wiki/Windows-optional-dependencies/) to install optional dependencies.
 
-## Build Webots
+## Build Webots [ ~ 11 min ]
 
 You are now ready to compile Webots by typing `make -jX` where `X` represents the number of threads for a speedy multi-threaded compilation. For example, type `make -j12` on a CPU with four cores and hyper-threading. `make help` displays additional targets for debugging, profiling, cleaning, etc.
+
+Once compiled, type `webots` to launch it.
