@@ -1,4 +1,4 @@
-## Extra msys64 packages
+## Extra msys64 packages [ ~ 7 min ]
 
 Some extra msys64 packages may be useful:
 - `swig` is needed to compile the Python and Java API wrappers.
