@@ -39,7 +39,7 @@ Restart MSYS2.
 src/install_scripts/msys64_installer.sh
 ```
 
-## Install Optional Dependencies [optional]
+## Install Optional Dependencies [ optional ]
 
 If needed, follow these [instructions](/omichel/webots/wiki/Windows-optional-dependencies/) to install optional dependencies.
 
