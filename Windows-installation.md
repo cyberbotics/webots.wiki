@@ -33,7 +33,7 @@ cat src/install_scripts/bash_profile.windows >> ~/.bash_profile
 
 Restart MSYS2.
 
-## Install the MSYS2 Dependencies
+## Install the MSYS2 Dependencies [ ~ 12 minutes ]
 
 ``` shell
 src/install_scripts/msys64_installer.sh
