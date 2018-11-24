@@ -1,13 +1,13 @@
 It takes less than **one hour** on a fairly recent computer with a decent Internet connection to install all the dependencies and recompile Webots from the sources.
 
-## MSYS2 Development Environment and Git
+## MSYS2 Development Environment and Git [ ~ 7 min ]
 
 MSYS2 is the primary development environment for Webots on Windows:
 
 - Install MSYS2 from https://msys2.github.io (select the 64 bit version and follow the installation instructions). In the rest of these instructions we assume you installed it in `C:\msys64`.
 - Install Git with `pacman -S git`.
 
-## Clone the Github Repository
+## Clone the Github Repository [ ~ 8 min ]
 
 From the MSYS2 shell create these sub-directories in your home directory and clone the repository:
 
@@ -23,7 +23,7 @@ git submodule init
 git submodule update
 ```
 
-## Setup environmental variables and aliases in your bash profile
+## Setup your bash profile [ ~ 2 min ]
 
 Check the content of `src/install_scripts/bash_profile.windows` and append it at the end of your `~/.bash_profile`: 
 
