@@ -1,13 +1,13 @@
 It takes less than **one hour** on a fairly recent computer with a decent Internet connection to install all the dependencies and recompile Webots from the sources.
 
-## MSYS2 Development Environment and Git [ ~ 7 min ]
+## MSYS2 Development Environment and Git
 
 MSYS2 is the primary development environment for Webots on Windows:
 
 - Install MSYS2 from https://msys2.github.io (select the 64 bit version and follow the installation instructions). In the rest of these instructions we assume you installed it in `C:\msys64`.
 - Install Git with `pacman -S git`.
 
-## Clone the Github Repository [ ~ 8 min ]
+## Clone the Github Repository
 
 From the MSYS2 shell create these sub-directories in your home directory and clone the repository:
 
@@ -23,7 +23,7 @@ git submodule init
 git submodule update
 ```
 
-## Setup your bash profile [ ~ 2 min ]
+## Setup your bash profile
 
 Check the content of `src/install_scripts/bash_profile.windows` and append it at the end of your `~/.bash_profile`: 
 
@@ -33,7 +33,7 @@ cat src/install_scripts/bash_profile.windows >> ~/.bash_profile
 
 Restart MSYS2.
 
-## Install the MSYS2 Dependencies [ ~ 12 minutes ]
+## Install the MSYS2 Dependencies
 
 ``` shell
 src/install_scripts/msys64_installer.sh
@@ -43,7 +43,7 @@ src/install_scripts/msys64_installer.sh
 
 If needed, follow these [instructions](/omichel/webots/wiki/Windows-optional-dependencies/) to install optional dependencies.
 
-## Build Webots [ ~ 11 min ]
+## Build Webots
 
 You are now ready to compile Webots by typing `make -jX` where `X` represents the number of threads for a speedy multi-threaded compilation. For example, type `make -j12` on a CPU with four cores and hyper-threading. `make help` displays additional targets for debugging, profiling, cleaning, etc.
 
