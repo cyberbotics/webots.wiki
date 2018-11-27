@@ -47,16 +47,3 @@ If needed, follow these [instructions](/omichel/webots/wiki/Linux-Optional-Depen
 ## Build Webots
 
 You are now ready to compile Webots by typing `make -jX` where `X` represents the number of threads for a speedy multi-threaded compilation. For example, type `make -j12` on a CPU with four cores and hyper-threading. `make help` displays additional targets for debugging, profiling, cleaning, etc.
-
-
-## Environment variables  [TODO: remove]
-
-It is convenient to add the following environment variables into your `~/.bashrc` file:
-```
-export WEBOTS_HOME=$HOME/webots/webots              # Defines the path to Webots home.
-export LD_LIBRARY_PATH=$WEBOTS_HOME/lib             # Add the Webots libraries to the library path (useful when launching Webots directly without using the launcher).
-export WEBOTS_ALLOW_MODIFY_INSTALLATION=1           # If defined, you are allowed to modify files in the Webots home using Webots.
-export WEBOTS_DISABLE_SAVE_PERSPECTIVE_ON_CLOSE=1   # If defined, Webots will not save perspective changes when closed.
-export WEBOTS_DISABLE_WORLD_LOADING_DIALOG=1        # If defined, the lodaing world progress dialog will never be displayed.
-export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64  # Defines the path to Java home.
-```
