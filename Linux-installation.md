@@ -1,6 +1,4 @@
-## Installation Procedure
-
-### Prerequisites Packages
+## Prerequisites Packages
 
 The following Linux packages are needed and can easily be installed from the terminal:
 
@@ -21,7 +19,7 @@ On Ubuntu 18.04:
 sudo apt-get install libpng-dev ffmpeg python3.6-dev
 ```
 
-### Clone the Github Repository
+## Clone the Github Repository
 
 Create the development directory in your home directory and clone the repository:
 ``` shell
@@ -32,11 +30,11 @@ git submodule init
 git submodule update
 ```
 
-### Install Optional Dependencies [ optional ]
+## Install Optional Dependencies [ optional ]
 
 If needed, follow these [instructions](/omichel/webots/wiki/Windows-optional-dependencies/) to install optional dependencies.
 
-### Build Webots
+## Build Webots
 
 You are know ready to compile Webots and all the required resources.
 The first time you compile Webots some dependencies will be automatically downloaded and installed in the Webots development environment.
@@ -54,11 +52,11 @@ In addition to the default `release` target, the following targets are also avai
 
 ## Optional Installations
 
-### Java
+## Java
 
 To build the JAVA APi you will need to install either `openjdk-8-jdk` or `sun-java8-jdk`.
 
-### Python 3.6 on Ubuntu 16.0 
+## Python 3.6 on Ubuntu 16.0 
 
 To install Python 3.6 on Ubuntu 16.04, you will need to add a new PPA:
 
@@ -68,7 +66,7 @@ sudo apt-get update
 sudo apt-get install python3.6-dev
 ```
 
-### Webots web service
+## Webots web service
 
 This is needed only to run Webots as a web service (simulation_server.py in the cloud).
 
@@ -79,13 +77,13 @@ sudo pip install --upgrade pip
 sudo pip install websocket-client tornado nvidia-ml-py psutil requests
 ```
 
-### Automobile tools
+## Automobile tools
 
 This is needed only if you want to use the automobile tools (including the OpenStreetMap importer)
 
 Follow the instructions here: https://www.cyberbotics.com/doc/automobile/openstreetmap-importer
 
-### Environment variables
+## Environment variables
 
 It is convenient to add the following environment variables into your `~/.bashrc` file:
 ```
