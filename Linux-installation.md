@@ -36,52 +36,8 @@ If needed, follow these [instructions](/omichel/webots/wiki/Windows-optional-dep
 
 ## Build Webots
 
-You are know ready to compile Webots and all the required resources.
-The first time you compile Webots some dependencies will be automatically downloaded and installed in the Webots development environment.
+You are now ready to compile Webots by typing `make -jX` where `X` represents the number of threads for a speedy multi-threaded compilation. For example, type `make -j12` on a CPU with four cores and hyper-threading. `make help` displays additional targets for debugging, profiling, cleaning, etc.
 
-```
-make release -jX  # X is the number of cores.
-```
-
-In addition to the default `release` target, the following targets are also available:
-* **debug**: Compiles with debugging symbols.
-* **profile**: Compiles with debugging and profiling symbols (required to run [GNU gprof](https://sourceware.org/binutils/docs/gprof) for example).
-* **distrib**: Compiles Webots in `release` mode and then create the distribution package.
-* **clean**: Clean the compilation outputs.
-* **cleanse**: Deep clean (some additional files such as dependencies are removed too).
-
-## Optional Installations
-
-## Java
-
-To build the JAVA APi you will need to install either `openjdk-8-jdk` or `sun-java8-jdk`.
-
-## Python 3.6 on Ubuntu 16.0 
-
-To install Python 3.6 on Ubuntu 16.04, you will need to add a new PPA:
-
-```bash
-sudo add-apt-repository ppa:deadsnakes/ppa
-sudo apt-get update
-sudo apt-get install python3.6-dev
-```
-
-## Webots web service
-
-This is needed only to run Webots as a web service (simulation_server.py in the cloud).
-
-Install the following modules:
-
-```
-sudo pip install --upgrade pip
-sudo pip install websocket-client tornado nvidia-ml-py psutil requests
-```
-
-## Automobile tools
-
-This is needed only if you want to use the automobile tools (including the OpenStreetMap importer)
-
-Follow the instructions here: https://www.cyberbotics.com/doc/automobile/openstreetmap-importer
 
 ## Environment variables
 
