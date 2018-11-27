@@ -1,8 +1,9 @@
 #### Environment Installation
 
 * [Windows](/omichel/webots/wiki/Windows-installation/)
-  * [optional dependencies](/omichel/webots/wiki/Windows-optional-dependencies/)
+  * [Optional Dependencies](/omichel/webots/wiki/Windows-optional-dependencies/)
 * [Linux](/omichel/webots/wiki/Linux-installation/)
+  * [Optional Dependencies](/omichel/webots/wiki/Linux-Optional-Dependencies)
 * [macOS](/omichel/webots/wiki/macOS-installation/)
 ***
 #### Development Guidelines
