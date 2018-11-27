@@ -32,6 +32,10 @@ git submodule init
 git submodule update
 ```
 
+### Install Optional Dependencies [ optional ]
+
+If needed, follow these [instructions](/omichel/webots/wiki/Windows-optional-dependencies/) to install optional dependencies.
+
 ### Build Webots
 
 You are know ready to compile Webots and all the required resources.
