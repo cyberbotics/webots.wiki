@@ -25,9 +25,7 @@ sudo apt-get install libpng-dev ffmpeg python3.6-dev
 
 Create the development directory in your home directory and clone the repository:
 ``` shell
-cd
-mkdir develop
-cd ~/develop
+cd ~
 git clone https://github.com/omichel/webots.git
 cd webots
 git submodule init
@@ -87,7 +85,7 @@ Follow the instructions here: https://www.cyberbotics.com/doc/automobile/openstr
 
 It is convenient to add the following environment variables into your `~/.bashrc` file:
 ```
-export WEBOTS_HOME=$HOME/develop/webots/webots      # Defines the path to Webots home.
+export WEBOTS_HOME=$HOME/webots/webots              # Defines the path to Webots home.
 export LD_LIBRARY_PATH=$WEBOTS_HOME/lib             # Add the Webots libraries to the library path (useful when launching Webots directly without using the launcher).
 export WEBOTS_ALLOW_MODIFY_INSTALLATION=1           # If defined, you are allowed to modify files in the Webots home using Webots.
 export WEBOTS_DISABLE_SAVE_PERSPECTIVE_ON_CLOSE=1   # If defined, Webots will not save perspective changes when closed.
