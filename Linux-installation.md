@@ -42,7 +42,7 @@ Restart the terminal.
 
 ## Install Optional Dependencies [ optional ]
 
-If needed, follow these [instructions](/omichel/webots/wiki/Windows-optional-dependencies/) to install optional dependencies.
+If needed, follow these [instructions](/omichel/webots/wiki/Linux-Optional-Dependencies) to install optional dependencies.
 
 ## Build Webots
 
