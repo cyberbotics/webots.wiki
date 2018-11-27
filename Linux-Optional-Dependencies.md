@@ -1,0 +1,30 @@
+## Java
+
+To build the JAVA APi you will need to install either `openjdk-8-jdk` or `sun-java8-jdk`.
+
+## Python 3.6 on Ubuntu 16.0 
+
+To install Python 3.6 on Ubuntu 16.04, you will need to add a new PPA:
+
+```bash
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt-get update
+sudo apt-get install python3.6-dev
+```
+
+## Webots web service
+
+This is needed only to run Webots as a web service (simulation_server.py in the cloud).
+
+Install the following modules:
+
+```
+sudo pip install --upgrade pip
+sudo pip install websocket-client tornado nvidia-ml-py psutil requests
+```
+
+## Automobile tools
+
+This is needed only if you want to use the automobile tools (including the OpenStreetMap importer)
+
+Follow the instructions here: https://www.cyberbotics.com/doc/automobile/openstreetmap-importer
