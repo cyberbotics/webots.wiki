@@ -30,6 +30,16 @@ git submodule init
 git submodule update
 ```
 
+## Setup your bash profile
+
+Check the content of `src/install_scripts/bashrc.linux` and append it at the end of your `~/.bashrc`: 
+
+```shell
+cat src/install_scripts/bashrc.linux >> ~/.bashrc
+```
+
+Restart the terminal.
+
 ## Install Optional Dependencies [ optional ]
 
 If needed, follow these [instructions](/omichel/webots/wiki/Windows-optional-dependencies/) to install optional dependencies.
@@ -39,7 +49,7 @@ If needed, follow these [instructions](/omichel/webots/wiki/Windows-optional-dep
 You are now ready to compile Webots by typing `make -jX` where `X` represents the number of threads for a speedy multi-threaded compilation. For example, type `make -j12` on a CPU with four cores and hyper-threading. `make help` displays additional targets for debugging, profiling, cleaning, etc.
 
 
-## Environment variables
+## Environment variables  [TODO: remove]
 
 It is convenient to add the following environment variables into your `~/.bashrc` file:
 ```
