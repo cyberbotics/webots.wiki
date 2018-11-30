@@ -24,7 +24,7 @@ git submodule update
 
 ## Setup your bash profile
 
-Check the content of `src/install_scripts/bash_profile.windows` and append it at the end of your `~/.bash_profile`: 
+Append `src/install_scripts/bash_profile.windows` at the end of your `~/.bash_profile` and check and edit the result:
 
 ```shell
 cat src/install_scripts/bash_profile.windows >> ~/.bash_profile
