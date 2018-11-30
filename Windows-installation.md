@@ -4,7 +4,7 @@ It takes less than **one hour** on a fairly recent computer with a decent Intern
 
 MSYS2 is the primary development environment for Webots on Windows:
 
-- Install MSYS2 from https://msys2.github.io (select the 64 bit version and follow the installation instructions). In the rest of these instructions we assume you installed it in `C:\msys64`.
+- Install MSYS2 from https://msys2.github.io (select the 64 bit version and follow the installation instructions).
 - Install Git with `pacman -S git`.
 
 ## Clone the Github Repository
@@ -12,7 +12,6 @@ MSYS2 is the primary development environment for Webots on Windows:
 From the MSYS2 shell create these sub-directories in your home directory and clone the repository:
 
 ``` shell
-cd ~
 git config --global credential.helper store
 git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
