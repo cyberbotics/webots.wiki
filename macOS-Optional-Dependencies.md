@@ -4,7 +4,7 @@ To use the Python API you will need to install the latest version of Python 3.7 
 
 ### Java
 
-To use the JAVA API you will need to install the `Java SE Development Kit 1.8.92` for `Mac OS X` from:
+To use the JAVA API you will need to install the `Java SE Development Kit 1.8.191` for `Mac OS X` from:
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 ### Create a Webots.app bundle
