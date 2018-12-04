@@ -44,18 +44,12 @@ If needed, follow these [instructions](/omichel/webots/wiki/macOS-Optional-Depen
 
 ## Build Webots
 
-You are know ready to compile Webots and all the required resources.
-The first time you compile Webots some dependencies will be automatically downloaded and installed in the Webots development environment.
+Compile Webots and automatically download the required resources in the `depencencies` folder:
 
-```
-make
-```
+`make -jX`
 
-The following options are possible:
+*Note:* `X` represents the number of threads for a speedy multi-threaded compilation. For example, type `make -j12` on a CPU with four cores and hyper-threading.
 
-* `-jX` where `X` represents the number of threads for a speedy multi-threaded compilation. For example, type `make -j12` on a CPU with four cores and hyper-threading. `make help` displays additional targets for debugging, profiling, cleaning, etc.
-* `debug`: Compiles with debugging symbols.
-* `profile`: Compiles with debugging and profiling symbols (required to run [GNU gprof](https://sourceware.org/binutils/docs/gprof) for example).
-* `distrib`: Compiles Webots in `release` mode and then create the distribution package.
-* `clean`: Clean the compilation outputs.
-* `cleanse`: Deep clean (some additional files such as dependencies are removed too).
+`make help` displays additional targets for debugging, profiling, cleaning, etc.
+
+Once compiled, type `./webots` to launch it.
