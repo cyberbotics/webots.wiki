@@ -21,7 +21,8 @@ sudo apt-get install libpng-dev ffmpeg python3.6-dev
 
 ## Clone the Github Repository
 
-Create the development directory in your home directory and clone the repository:
+Create the development directory in your home directory and clone the repository.
+*Note*: instead of cloning https://github.com/omichel/webots.git, we recommend to create your own [fork](https://github.com/omichel/webots/fork) and clone it, so that you can commit your changes directly on it.
 ``` shell
 cd ~
 git clone https://github.com/omichel/webots.git
