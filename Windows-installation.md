@@ -46,6 +46,12 @@ If needed, follow these [instructions](/omichel/webots/wiki/Windows-Optional-Dep
 
 ## Build Webots
 
-You are now ready to compile Webots by typing `make -jX` where `X` represents the number of threads for a speedy multi-threaded compilation. For example, type `make -j12` on a CPU with four cores and hyper-threading. `make help` displays additional targets for debugging, profiling, cleaning, etc.
+You are know ready to compile Webots and to get all the required resources (in the `$WEBOTS_HOME/depencencies` directory), by typing:
 
-Once compiled, type `webots` to launch it.
+`make -jX`
+
+.. where `X` represents the number of threads for a speedy multi-threaded compilation. For example, type `make -j12` on a CPU with four cores and hyper-threading.
+
+`make help` displays additional targets for debugging, profiling, cleaning, etc.
+
+Once compiled, type `$WEBOTS_HOME/webots` to launch it.
