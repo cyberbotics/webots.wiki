@@ -5,6 +5,7 @@
 * [Linux](/omichel/webots/wiki/Linux-installation/)
   * [Optional Dependencies](/omichel/webots/wiki/Linux-Optional-Dependencies)
 * [macOS](/omichel/webots/wiki/macOS-installation/)
+  * [Optional Dependencies](/omichel/webots/wiki/macOS-Optional-Dependencies)
 ***
 #### Development Guidelines
 * [Git workflow](/omichel/webots/wiki/Git-workflow/)
