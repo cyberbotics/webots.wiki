@@ -41,8 +41,6 @@ cat src/install_scripts/bashrc.linux >> ~/.bashrc
 source ~/.bashrc
 ```
 
-Restart the terminal.
-
 ## Install Optional Dependencies [ optional ]
 
 If needed, follow these [instructions](/omichel/webots/wiki/Linux-Optional-Dependencies) to install optional dependencies.
