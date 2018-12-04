@@ -38,6 +38,7 @@ Check the content of `src/install_scripts/bashrc.linux` and append it at the end
 
 ```shell
 cat src/install_scripts/bashrc.linux >> ~/.bashrc
+source ~/.bashrc
 ```
 
 Restart the terminal.
