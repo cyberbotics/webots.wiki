@@ -12,7 +12,10 @@ brew install cmake swig wget
 
 ### Clone the Github Repository
 
-From a Terminal app, create the development directory in your home directory and clone the repository:
+From a Terminal app, create the development directory in your home directory and clone the repository.
+
+*Note*: instead of cloning https://github.com/omichel/webots.git, we recommend to create your own [fork](https://github.com/omichel/webots/fork) and clone it, so that you can commit your changes directly on it.
+
 ``` shell
 cd
 mkdir develop
