@@ -1,11 +1,14 @@
 ## Installation of the Webots Development Environment:
+
 * [Windows](/omichel/webots/wiki/Windows-installation/)
   * [Optional Dependencies](/omichel/webots/wiki/Windows-optional-dependencies/)
 * [Linux](/omichel/webots/wiki/Linux-installation/)
   * [Optional Dependencies](/omichel/webots/wiki/Linux-Optional-Dependencies)
 * [macOS](/omichel/webots/wiki/macOS-installation/)
+  * [Optional Dependencies](/omichel/webots/wiki/macOS-Optional-Dependencies)
 
 ## Development Guidelines
+
 * [Git Workflow](/omichel/webots/wiki/Git-workflow/)
 * [Coding Style](/omichel/webots/wiki/Coding-Style/)
   * [Python](/omichel/webots/wiki/Python-Coding-Style/)
@@ -19,10 +22,12 @@
 * [3D Modelling & Material Design: A Tutorial](/omichel/webots/wiki/3D-Modelling-&-Material-Design:-A-Tutorial)
 
 ## Debugging Tools
+
 * [Valgrind](/omichel/webots/wiki/Valgrind)
 * [apitrace](/omichel/webots/wiki/apitrace)
 
 ## Technical Docs
+
 * [WREN Shadow Volumes](/omichel/webots/wiki/WREN-Shadows-Volume)
 * **Dependency Compilation:** These dependencies are are automatically downloaded during the build process, these instruction are useful only in case you specifically need to rebuild them.
   * [Assimp](/omichel/webots/wiki/Assimp-compilation)
