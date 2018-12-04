@@ -10,6 +10,7 @@ MSYS2 is the primary development environment for Webots on Windows:
 ## Clone the Github Repository
 
 From the MSYS2 shell create these sub-directories in your home directory and clone the repository.
+
 *Note*: instead of cloning https://github.com/omichel/webots.git, we recommend to create your own [fork](https://github.com/omichel/webots/fork) and clone it, so that you can commit your changes directly on it.
 
 ``` shell
