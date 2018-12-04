@@ -46,7 +46,7 @@ If needed, follow these [instructions](/omichel/webots/wiki/Windows-Optional-Dep
 
 ## Build Webots
 
-Compile Webots and automatically download the required resources in `$WEBOTS_HOME/depencencies`:
+Compile Webots and automatically download the required resources in the `depencencies` folder:
 
 `make -jX`
 
