@@ -24,17 +24,14 @@ git submodule init
 git submodule update
 ```
 
-## Environment variables
+## Setup your bash profile
 
-It is convenient to add the following environment variables into your `~/.bash_profile` file:
-```
-export WEBOTS_HOME=$HOME/develop/webots/webots      # Defines the path to Webots home.
-export WEBOTS_ALLOW_MODIFY_INSTALLATION=1           # If defined, you are allowed to modify files in the Webots home using Webots.
-export WEBOTS_DISABLE_SAVE_PERSPECTIVE_ON_CLOSE=1   # If defined, Webots will not save perspective changes when closed.
-export WEBOTS_DISABLE_WORLD_LOADING_DIALOG=1        # If defined, the lodaing world progress dialog will never be displayed.
-```
+Check the content of `src/install_scripts/bash_profile.mac` and append it at the end of your `~/.bash_profile`:
 
-To make the changes available close and reopen your Terminal.
+```shell
+cat src/install_scripts/bash_profile.mac >> ~/.bash_profile
+source ~/.bash_profile
+```
 
 ## Install Optional Dependencies [ optional ]
 
