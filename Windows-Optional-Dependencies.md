@@ -19,7 +19,7 @@ Alternatively, you can install all of them from the following script:
 
 ## Python
 
-This is needed only if you want to run Python robot controllers such as the [SUMO](http://sumo.dlr.de/index.html) interface, or Python-based scripts such as the Webots web service or the [OSM](https://www.openstreetmap.org) importer. You must install the 64-bit version of Python 3.7 and/or Python 2.7 from https://www.python.org and install it for example in `C:\Program Files\Python37` and/or `C:\Program Files\Python27`. Then, you should update your `~/.bash_profile` file to set the `PYTHON37_HOME` and/or `PYTHON27_HOME` appropriately.
+This is needed only if you want to run Python robot controllers such as the [SUMO](http://sumo.dlr.de/index.html) interface, or Python-based scripts such as the Webots web service or the [OSM](https://www.openstreetmap.org) importer. You must install the 64-bit version of Python 3.7 and/or Python 2.7 from https://www.python.org and install it for example in `C:\Python37` and/or `C:\Python27`. Then, you should update your `~/.bash_profile` file to set the `PYTHON37_HOME` and/or `PYTHON27_HOME` appropriately.
 
 Pip is installed in `C:\Python37\Scripts` (respectively in `C:\Python27\Scripts`) and should be used to install Python modules. Updating it is recommended from a MSYS2 console running in Administrator mode:
 
