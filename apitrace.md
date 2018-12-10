@@ -8,7 +8,7 @@
 
 Install apitraceusing default package manager:
 ```
-sudo apt-get install apitrace
+sudo apt install apitrace
 ```
 
 ### Windows
