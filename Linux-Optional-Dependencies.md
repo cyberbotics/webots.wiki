@@ -8,8 +8,8 @@ To install Python 3.6 on Ubuntu 16.04, you will need to add a new PPA:
 
 ```bash
 sudo add-apt-repository ppa:deadsnakes/ppa
-sudo apt-get update
-sudo apt-get install python3.6-dev
+sudo apt update
+sudo apt install python3.6-dev
 ```
 
 ## Webots web service
