@@ -6,7 +6,8 @@
 
 ### Linux
 
-Install apitraceusing default package manager:
+Install apitrace using default package manager:
+
 ```
 sudo apt install apitrace
 ```
