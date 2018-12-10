@@ -3,20 +3,20 @@
 The following Linux packages are needed and can easily be installed from the terminal:
 
 ``` shell
-sudo apt-get update
-sudo apt-get install git g++ cmake libusb-dev swig python2.7-dev libglu1-mesa-dev libglib2.0-dev libfreeimage-dev libfreetype6-dev libxml2-dev libzzip-0-13 libssl-dev libboost-dev libjpeg8-dev libavcodec-extra libpci-dev libgd-dev libtiff5-dev libssh-dev libzip-dev python-pip libreadline-dev libassimp-dev
+sudo apt update
+sudo apt install git g++ cmake libusb-dev swig python2.7-dev libglu1-mesa-dev libglib2.0-dev libfreeimage-dev libfreetype6-dev libxml2-dev libzzip-0-13 libssl-dev libboost-dev libjpeg8-dev libavcodec-extra libpci-dev libgd-dev libtiff5-dev libssh-dev libzip-dev python-pip libreadline-dev libassimp-dev
 ```
 
 On Ubuntu 16.04:
 
 ``` shell
-sudo apt-get install libpng12-dev libav-tools python3.5-dev
+sudo apt install libpng12-dev libav-tools python3.5-dev
 ```
 
 On Ubuntu 18.04:
 
 ``` shell
-sudo apt-get install libpng-dev ffmpeg python3.6-dev
+sudo apt install libpng-dev ffmpeg python3.6-dev
 ```
 
 ## Clone the Github Repository
