@@ -90,6 +90,6 @@ _Note: it may sometimes break Webots if an updated package is broken or incompat
 
 ```
 pacman -Syuu
-cd $WEBOTS_HOME/../src/install_scripts/
+cd $WEBOTS_HOME/src/install_scripts/
 ./msys64_installer.sh
 ```
