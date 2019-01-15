@@ -43,3 +43,8 @@
   * [Pico](/omichel/webots/wiki/Pico-Compilation)
   * [Qt](/omichel/webots/wiki/Qt-compilation)
   * [SUMO](/omichel/webots/wiki/SUMO-compilation)
+
+# GitHub metrics
+* [download count](https://www.somsubhra.com/github-release-stats/?username=omichel&repository=webots)
+* [forks details](http://forked.yannick.io/omichel/webots)
+ 
