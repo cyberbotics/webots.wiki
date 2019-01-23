@@ -17,7 +17,7 @@ Alternatively, you can install all of them from the following script:
 
 ## Test and Debugging packages
 
-Some extra msys64 packages may be useful to contribute to the development:
+Some extra msys64 packages are useful to contribute to the development:
 - `mingw-w64-x86_64-clang` and `mingw-w64-x86_64-cppcheck` are needed to check the coding style.
 - `mingw-w64-x86_64-gdb` is needed for debugging.
 
