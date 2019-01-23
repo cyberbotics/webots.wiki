@@ -21,7 +21,7 @@ Some extra msys64 packages may be useful for the development:
 - `mingw-w64-x86_64-clang` and `mingw-w64-x86_64-cppcheck` are needed to check the coding style.
 - `mingw-w64-x86_64-gdb` is needed for debugging.
 
-To install all these packages in adition to the previous ones, launch the script with the '--dev' argument instead:
+To install all these packages in addition to the previous ones, launch the script with the '--dev' argument instead:
 
 ``` shell
 ./src/install_scripts/msys64_installer.sh --dev
