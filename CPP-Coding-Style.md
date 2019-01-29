@@ -483,6 +483,11 @@ if (condition)
 if (condition) statement; 
 
 // GOOD:
+if (condition) {
+  for (initialization; condition; update)
+    statement;
+}
+
 if (condition)
   statement;
 
