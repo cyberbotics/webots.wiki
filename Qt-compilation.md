@@ -26,7 +26,7 @@ Install Qt in `$(HOME)/Qt5.11.2`(default directory) with at least these items se
 ### Install and Create the Precompiled Package
 
 ```bash
-cd ~/develop/webots/src/install_scripts
+cd ~/webots/src/install_scripts
 ./qt_linux_installer.sh
 ```
 
@@ -109,7 +109,7 @@ Download https://download.qt.io/official_releases/qt/5.11/5.11.2/qt-opensource-m
 ## Install in Webots and make installation package
 
 ```bash
-cd ~/develop/webots/src/install_scripts/
+cd ~/webots/src/install_scripts/
 # Optional: edit the 2 first paths of ./qt_mac_installer.sh
 ./qt_mac_installer.sh
 ```
