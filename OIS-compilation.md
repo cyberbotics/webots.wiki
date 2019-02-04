@@ -4,7 +4,7 @@ This page explains how to recompile the [Object Oriented Input System](https://w
 
 ```
 # Get libOIS
-cd ~/develop
+cd ~
 git clone https://github.com/wgois/OIS.git
 
 # Install required dependencies
@@ -19,9 +19,9 @@ chmod u+x bootstrap
 make
 
 # Populate Webots and create the package
-cp includes/*h ~/develop/webots/include/libOIS/OIS/
-cp src/.libs/*so ~/develop/webots/lib/
-cd ~/develop
+cp includes/*h ~/webots/include/libOIS/OIS/
+cp src/.libs/*so ~/webots/lib/
+cd ~
 tar -cvjf libOIS.1.4.tar.bz2 webots/include/libOIS webots/lib/libOIS*
 ```
 
@@ -51,7 +51,7 @@ You should then be able to compile using the Xcode project (you might need to ch
 Change the internal library reference:
 
 ```
-cd ~/develop/webots
+cd ~/webots
 install_name_tool -id @rpath/lib/libOIS.dylib lib/libOIS.dylib
 install_name_tool -id @rpath/lib/OIS.dylib lib/OIS.dylib
 ```
@@ -80,6 +80,6 @@ include $(WEBOTS_HOME_PATH)/resources/Makefile.include
 Create an archive containing the following files and put it on the ftp:
 
 ```
-cd ~/develop/webots
+cd ~/webots
 tar jcvf libOIS.tar.bz2 webots/lib/*OIS* include/libOIS/OIS/*h
 ```
