@@ -12,6 +12,7 @@ sudo apt-get install libtool
 
 # Build it
 cd OIS
+git checkout v1.4
 chmod u+x bootstrap
 ./bootstrap
 ./configure
