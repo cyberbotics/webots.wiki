@@ -112,7 +112,7 @@ sed -i -- 's/EXP/exp/g' picosig.c
 Complete the installation by fixing the installation path:
 
 ```
-cd ~/develop/webots
+cd ~/webots
 install_name_tool -id @rpath/lib/libpico.dylib lib/libpico.dylib
 ```
 
