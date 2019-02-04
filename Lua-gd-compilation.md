@@ -182,9 +182,9 @@ Create the package by adding `gd.dylib` to the archive.
 
 ```
 cd ~/software
-cp libgd/build/Bin/libgd.dylib ~/develop/webots/lib/libgd.3.dylib
-cp lua-gd/gd.dylib ~/develop/webots/resources/lua/modules/gd/gd.dylib
-cd ~/develop/webots
+cp libgd/build/Bin/libgd.dylib ~/webots/lib/libgd.3.dylib
+cp lua-gd/gd.dylib ~/webots/resources/lua/modules/gd/gd.dylib
+cd ~/webots
 install_name_tool -id @rpath/lib/libgd.3.dylib lib/libgd.3.dylib
 install_name_tool -id @rpath/resources/lua/modules/gd/gd.dylib resources/lua/modules/gd/gd.dylib
 install_name_tool -change liblua.dylib @rpath/lib/liblua.dylib resources/lua/modules/gd/gd.dylib
@@ -229,7 +229,7 @@ CFLAGS=-O3 -Wall $(OMITFP)
 CFLAGS+=-I$(HOME)/software/lua-5.2.3/src -I/mingw64/include/libgd-2.2
 CFLAGS+=-DVERSION=\"$(VERSION)\"
 GDFEATURES=-DGD_XPM -DGD_JPEG -DGD_FONTCONFIG -DGD_FREETYPE -DGD_PNG -DGD_GIF
-LFLAGS=-shared -L "$(HOME)/develop/webots/msys64/mingw64/bin" -lgd -llua52 -lm $(OMITFP)
+LFLAGS=-shared -L "$(HOME)/webots/msys64/mingw64/bin" -lgd -llua52 -lm $(OMITFP)
 # ---------------------------------------------------------------------------
 
 
