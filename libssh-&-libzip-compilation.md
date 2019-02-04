@@ -14,18 +14,18 @@ On Linux, libssh and libzip are also provided as packages called `libssh-dev` an
 You need to have python 2.7, cmake, git and perl (Windows: see http://strawberryperl.com/)
 
 ``` shell
-python ~/develop/webots/src/install_scripts/zlib_installer.py --install
+python ~/webots/src/install_scripts/zlib_installer.py --install
 ```
 
 ``` shell
-python ~/develop/webots/src/install_scripts/libssh_installer.py --install
-python ~/develop/webots/src/install_scripts/libzip_installer.py --install
+python ~/webots/src/install_scripts/libssh_installer.py --install
+python ~/webots/src/install_scripts/libzip_installer.py --install
 ```
 
 ## Package creation
 
 ```
-cd ~/develop/webots
+cd ~/webots
 tar -cvSjf libssh.tar.bz2 include/libssh/libssh/*.h lib/*ssh.*
 tar -cvSjf libzip.tar.bz2 include/libzip/*.h lib/*zip.*
 ```
