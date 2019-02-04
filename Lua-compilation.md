@@ -43,8 +43,8 @@ cd src/
 patch Makefile Makefile.patch && rm Makefile.patch
 cd ../
 make macosx test
-cp src/liblua.dylib ~/develop/webots-dev/webots/lib/liblua.dylib
-install_name_tool -id @rpath/lib/liblua.dylib ~/develop/webots-dev/webots/lib/liblua.dylib
+cp src/liblua.dylib ~/webots/lib/liblua.dylib
+install_name_tool -id @rpath/lib/liblua.dylib ~/webots/lib/liblua.dylib
 ```
 
 ### On Windows:
