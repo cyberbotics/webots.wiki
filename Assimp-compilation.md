@@ -74,8 +74,8 @@ cmake \
 -D ASSIMP_NO_EXPORT=ON \
 .. -G <your build environment>
 
-# Copy the generated lib files (they are in `build/code`) into `~/develop/webots/lib`, for example, on macOS:
-cp code/libassimp.dylib ~/develop/webots/lib
+# Copy the generated lib files (they are in `build/code`) into `~/webots/lib`, for example, on macOS:
+cp code/libassimp.dylib ~/webots/lib
 
 make assimp -j X
 ```
