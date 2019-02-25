@@ -21,6 +21,7 @@ Install the following modules:
 ```
 sudo pip install --upgrade pip
 sudo pip install websocket-client tornado nvidia-ml-py psutil requests
+sudo apt install firejail
 ```
 
 ## Automobile tools
