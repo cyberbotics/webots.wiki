@@ -18,6 +18,7 @@ For example:
 ```
 $WEBOTS_HOME/projects/robots/snake_logistics/i_cobra_22/controllers/i_cobra_22/
 $WEBOTS_HOME/projects/robots/snake_logistics/i_cobra_22/protos/ICobra22.proto
+$WEBOTS_HOME/projects/robots/snake_logistics/i_cobra_22/protos/icons/ICobra22.png
 $WEBOTS_HOME/projects/robots/snake_logistics/i_cobra_22/worlds/i_cobra_22.wbt
 ```
 
@@ -61,6 +62,10 @@ PROTO ICobra22 [
 ```
 
 ## Expectation on released worlds
+
+...
+
+## Main Build System
 
 ...
 
