@@ -44,6 +44,7 @@ PROTO ICobra22 [
   field SFString   customData      ""           # Is `Robot.customData`.
   field SFBool     supervisor      FALSE        # Is `Robot.supervisor`.
   field SFBool     synchronization TRUE         # Is `Robot.synchronization`.
+  field MFNode     extensionSlot   []           # Extends the robot with new nodes located in the body center.
 ]
 {
   Robot {
@@ -57,6 +58,12 @@ PROTO ICobra22 [
     name IS name
     model "Snake Logistics iCobra-22"
     # ...
+    children [
+      Group {
+        children IS extensionSlot
+      }
+      # ...
+    ]
   }
 }
 ```
