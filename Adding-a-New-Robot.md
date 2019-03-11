@@ -68,7 +68,7 @@ PROTO ICobra22 [
 }
 ```
 
-## Expectation on released worlds
+## Expectation on Released Worlds
 
 ...
 
