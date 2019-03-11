@@ -82,12 +82,10 @@ PROTO ICobra22 [
 
 ## Helper Scripts
 
-...
-
-### Icon studio
+### Icon Studio
 
 ...
 
-### Web component studio
+### Web Component Studio
 
 ...
