@@ -3,13 +3,11 @@ This page lists theses steps.
 
 In illustrate this documentation, let say that the fictional robot to be added is named `iCobra-22` and is developed by the `Snake Logistics` company.
 
-## Necessary steps
-
-### General Considerations
+## General Considerations
 
 - The new robot should be defined as a [PROTO node](https://www.cyberbotics.com/doc/reference/proto).
 
-### Files, Directories and Name Convention
+## Files, Directories and Name Convention
 
 - File and directory names should be written in [Snake case](https://en.wikipedia.org/wiki/Snake_case).
 - PROTO names should be written in [Camel case](https://en.wikipedia.org/wiki/Camel_case).
@@ -23,7 +21,7 @@ $WEBOTS_HOME/projects/robots/snake_logistics/i_cobra_22/protos/ICobra22.proto
 $WEBOTS_HOME/projects/robots/snake_logistics/i_cobra_22/worlds/i_cobra_22.wbt
 ```
 
-### Expected PROTO Header
+## Expected PROTO Header
 
 - The PROTO header should contain a description of the robot.
 
@@ -62,30 +60,22 @@ PROTO ICobra22 [
 }
 ```
 
-### Expectation on released worlds
+## Expectation on released worlds
 
 ...
 
-### Documentation
+## Documentation
 
 ...
 
-### Helper Scripts
-
-#### Icon studio
+## Helper Scripts
 
 ...
 
-#### Web component studio
+### Icon studio
 
 ...
 
-## Optional Steps
-
-### Robot Window
-
-...
-
-### Robot Control
+### Web component studio
 
 ...
