@@ -1,11 +1,12 @@
 In order to guarantee a homogeneous overall quality, several steps have to be fulfilled when adding a new robot to the Webots main repository.
 This page lists theses steps.
 
-In illustrate this documentation, let say that the fictional robot to be added is named `iCobra 22` and is developed by the `Snake Logistics` company.
+In order to illustrate this documentation, let say that the fictional robot to be added is called `iCobra 22` and is developed by the `Snake Logistics` company.
 
 ## General Considerations
 
-- The new robot should be defined as a [PROTO node](https://www.cyberbotics.com/doc/reference/proto).
+- The new robot should be defined as a [PROTO node](https://www.cyberbotics.com/doc/reference/proto) if feasible.
+- A pertinent ".*.wbproj" perspective file should be released for each "*.wbt" world file. This hidden file is automatically generated when saving the world in Webots.
 
 ## Files, Directories and Name Convention
 
@@ -25,6 +26,7 @@ $WEBOTS_HOME/projects/robots/snake_logistics/i_cobra_22/worlds/i_cobra_22.wbt
 ## Expected PROTO Header
 
 - The PROTO header should contain a description of the robot.
+- If feasible, the robot PROTO fields should contain the following fields (as shown in the example above): `translation`, `rotation`, `name`, `controller`, `controllerArgs`, `customData`, `supervisor`, `synchronization` and `extensionSlot`.
 
 For example:
 
@@ -74,7 +76,13 @@ PROTO ICobra22 [
 
 ## Main Build System
 
-...
+The C / C++ and Java controllers should have a Makefile.
+This Makefile should be called by the parent Makefile(s).
+For example, to build 
+
+https://github.com/omichel/webots/blob/master/projects/robots/gctronic/e-puck/controllers/e-puck/Makefile
+https://github.com/omichel/webots/blob/master/projects/robots/gctronic/e-puck/controllers/Makefile
+https://github.com/omichel/webots/blob/master/projects/robots/Makefile
 
 ## Documentation
 
