@@ -1,5 +1,5 @@
 In order to guarantee a homogeneous overall quality, several steps have to be fulfilled when adding a new robot to the Webots main repository.
-This page lists theses steps.
+This page lists these steps.
 
 In order to illustrate this documentation, let say that the fictional robot to be added is called `iCobra 22` and is developed by the `Snake Logistics` company.
 
