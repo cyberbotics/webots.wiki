@@ -87,7 +87,20 @@ https://github.com/omichel/webots/blob/master/projects/robots/Makefile
 ## Documentation
 
 It's required to write a documentation page for the robot.
-...
+
+Please refer to this documentation to know more about the Webots documentation system:
+https://github.com/omichel/webots/tree/master/docs
+
+Files to be created/updated:
+
+```
+$WEBOTS_HOME/docs/guide/i_cobra_22.md
+$WEBOTS_HOME/docs/guide/menu.md [to be updated]
+$WEBOTS_HOME/docs/guide/robots.md [to be updated]
+$WEBOTS_HOME/docs/guide/images/robots/i_cobra_22/model.png
+$WEBOTS_HOME/docs/guide/images/robots/i_cobra_22/icon.png
+$WEBOTS_HOME/docs/guide/images/robots/i_cobra_22/*.wbt.png
+```
 
 ## Helper Scripts
 
