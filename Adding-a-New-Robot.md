@@ -6,7 +6,7 @@ In order to illustrate this documentation, let say that the fictional robot to b
 ## General Considerations
 
 - The new robot should be defined as a [PROTO node](https://www.cyberbotics.com/doc/reference/proto) if feasible.
-- A pertinent ".*.wbproj" perspective file should be released for each "*.wbt" world file. This hidden file is automatically generated when saving the world in Webots.
+- A pertinent `.*.wbproj` perspective file should be released for each `*.wbt` world file. This hidden file is automatically generated when saving the world in Webots.
 
 ## Files, Directories and Name Convention
 
@@ -86,14 +86,19 @@ https://github.com/omichel/webots/blob/master/projects/robots/Makefile
 
 ## Documentation
 
+It's required to write a documentation page for the robot.
 ...
 
 ## Helper Scripts
 
 ### Icon Studio
 
-...
+Icon studio may help to create the required icon and documentation screenshots.
+Please refer to the related documentation:
+https://github.com/omichel/webots/tree/master/scripts/icon_studio
 
 ### Web Component Studio
 
-...
+Web Component Studio is required to create the required 3D component of documentation:
+Please refer to the related documentation:
+https://github.com/omichel/webots/tree/develop/scripts/web_component_studio
