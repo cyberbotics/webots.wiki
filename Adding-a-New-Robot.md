@@ -70,19 +70,15 @@ PROTO ICobra22 [
 }
 ```
 
-## Expectation on Released Worlds
-
-...
-
 ## Main Build System
 
 The C / C++ and Java controllers should have a Makefile.
 This Makefile should be called by the parent Makefile(s).
 For example, to build 
 
-https://github.com/omichel/webots/blob/master/projects/robots/gctronic/e-puck/controllers/e-puck/Makefile
-https://github.com/omichel/webots/blob/master/projects/robots/gctronic/e-puck/controllers/Makefile
-https://github.com/omichel/webots/blob/master/projects/robots/Makefile
+1. https://github.com/omichel/webots/blob/master/projects/robots/gctronic/e-puck/controllers/e-puck/Makefile
+2. https://github.com/omichel/webots/blob/master/projects/robots/gctronic/e-puck/controllers/Makefile
+3. https://github.com/omichel/webots/blob/master/projects/robots/Makefile
 
 ## Documentation
 
