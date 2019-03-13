@@ -3,6 +3,10 @@ This page lists these steps.
 
 In order to illustrate this documentation, let say that the fictional robot to be added is called `iCobra 22` and is developed by the `Snake Logistics` company.
 
+## Target Branch
+
+The branch containing the new robot can target the `revision` branch.
+
 ## General Considerations
 
 - The new robot should be defined as a [PROTO node](https://www.cyberbotics.com/doc/reference/proto) if feasible.
@@ -97,6 +101,15 @@ $WEBOTS_HOME/docs/guide/images/robots/i_cobra_22/model.png
 $WEBOTS_HOME/docs/guide/images/robots/i_cobra_22/icon.png
 $WEBOTS_HOME/docs/guide/images/robots/i_cobra_22/*.wbt.png
 ```
+
+## Add a Change Log Item
+
+An item should be added to the change log file:
+
+```
+$WEBOTS_HOME/change_logs/ChangeLog.html
+```
+
 
 ## Helper Scripts
 
