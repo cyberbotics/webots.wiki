@@ -19,10 +19,13 @@ http://nvie.com/posts/a-successful-git-branching-model/
 
 The git tagging system allows to freeze efficiently instant where to create packages (and release candidate to test).
 
-Every commit to the ``develop`` or ``master`` branch should be done through a moderated Pull Request.
+Every commit to the `develop`, `revision` or `master` branch should be done through a moderated Pull Request.
 
-New features, code refactoring, and all the changes that break the binary compatibility have to be committed to the ``develop`` branch.
-Whereas hot fixes have to be committed to the master branch, so that the ``master`` branch will always be ready to create maintenance releases.
+Here is what can be committed to the different branches:
+
+- `develop` may receive new features, any change that breaks the binary compatibility and large code refactoring.
+- `revision` may receive bug fixes, optimizations, clean-up.
+- `master` may receive only documentation improvements that refer to the current release and which will be immediately published on [Cyberbotics's web site](https://cyberbotics.com) as soon as they are merged.
 
 #### Branch naming
 New branches should be named according to the following syntax: `<prefix>-<subject>` where `prefix` should be one the following:
@@ -43,8 +46,6 @@ doc-new-ros-tutorial
 feature-procedural-protos
 ```
 
-
-
 ### Regular workflow
 
 ``` shell
@@ -56,17 +57,17 @@ git submodule init
 
 while (workingOnWebots) {
   if (hotfix) {
-    # Develop hotfixes or changes that doesn't break up the binary compatibility
-    # Enter in the develop branch
-    git checkout master
+    # Bug fixes, optimizations, clean-up
+    # Enter in the revision branch
+    git checkout revision
 
-    # Update the develop branch
+    # Update the revision branch
     git fetch origin
-    git merge origin/master [master]
+    git merge origin/revision [revision]
 
     git submodule update
   } else {
-    # Develop new feature, big enhancements, code refactor, cosmetic changes etc.
+    # Develop new features, changes that break the binary compatibility, large code refactoring, etc.
     # Enter in the develop branch
     git checkout develop
 
@@ -118,7 +119,7 @@ while (workingOnWebots) {
     if (someTimes or lastCommit) {
       -> From the GitHub GUI: find the "Compare and Pull Request" button
       if (hotfix)
-        put origin/<my-new-feature> into origin/master
+        put origin/<my-new-feature> into origin/revision
       else
         put origin/<my-new-feature> into origin/develop    
     }
@@ -169,11 +170,11 @@ while (workingOnWebots) {
 
         if (hotfix) {
           # update develop branch
-          -> open a new PR from GitHub GUI (green button in 'Code' or 'Pull Request' page) to merge origin/master into origin/develop
-          -> set 'base' to 'develop' and 'compare' to 'master' before pressing the 'Create Pull Request' button
+          -> open a new PR from GitHub GUI (green button in 'Code' or 'Pull Request' page) to merge origin/revision into origin/develop
+          -> set 'base' to 'develop' and 'compare' to 'revision' before pressing the 'Create Pull Request' button
           if (mergeButtonDisabled) {
             -> The developer has to close or abort the creation of this second PR
-            -> create a new branch <merge-master-into-develop> based on the 'develop' branch
+            -> create a new branch <merge-revision-into-develop> based on the 'develop' branch
             -> merge with origin/develop and fix conflicts
             -> create a PR that merges into 'develop'
           }
@@ -183,7 +184,7 @@ while (workingOnWebots) {
           -> Once two consecutive thumb up (":+1:") are issued, the develop can merge the PR
 
           if (newBranchWasCreated)
-            -> The developer has to close and delete the <merge-master-into-develop> branch
+            -> The developer has to close and delete the <merge-revision-into-develop> branch
         }
 
         if (wantToDelete) {
@@ -214,14 +215,19 @@ These directory behave as a standalone git repository with their own branching/c
 
 `doc` or `projects/robots/aldebaran` can be see as a file containing the commit on which the checkout has to be done. Once synchronized, it behaves transparently.
 
-When working on a pull request (PR) on the webots repository, one might need to change the contents of some submodules, such as the doc submodule. In that case, a PR for each submodule should be open, with the same branch name as the webots PR and the same target branch as the webots PR (master or develop). When the review of all the PRs is complete (including the webots PR and its sub-PRs), the developer should first merge the sub-PRs. Then, he should synchronize the webots PR with the merged sub-PRs (e.g., for the doc submodule: `cd doc ; git checkout master ; git fetch ; git pull ; cd .. ; git add doc ; git commit -m"sync with doc submodule master"`) before merging the webots PR.
+When working on a pull request (PR) on the webots repository, one might need to change the contents of some submodules, such as the doc submodule. In that case, a PR for each submodule should be open, with the same branch name as the webots PR and the same target branch as the webots PR (`master`, `revision` or `develop`). When the review of all the PRs is complete (including the webots PR and its sub-PRs), the developer should first merge the sub-PRs. Then, he should synchronize the webots PR with the merged sub-PRs (e.g., for the doc submodule: `cd doc ; git checkout master ; git fetch ; git pull ; cd .. ; git add doc ; git commit -m"sync with doc submodule master"`) before merging the webots PR.
 
 ### Release workflow
-#### Maintenance release
-The master branch should always be ready to create a maintenance release.
 
-#### Major and minor release
-When all the issues referring to a milestone are closed (or moved to another milestone), a `release-candidate` branch should be created from the `develop` branch. A new PR should be open to merge the `release-candidate` branch into the `master` branch. The PR should contain a tick-box list for all the test needed before a release can be published, e.g, change log update, QA tests and test suite for all platforms. Once this PR is accepted, the release is published and the `develop`branch should be merged with the `release-candidate` branch to backport the fixes committed to this `release candidate` branch.
+### Current release
+The `master` branch should always be ready to create a distribution of the current release, with a possibly improved documentation.
+
+#### Revision release
+The `revision` branch should always be ready to create a distribution of the current revision.
+When all the issues referring to the revision milestone are closed (or moved to another milestone), a new PR should be open to merge the `revision` branch into the `master` branch. The PR should contain a tick-box list for all the test needed before a release can be published, e.g, change log update, QA tests and test suite for all platforms. Once this PR is accepted, the release is published and the `revision` branch is merged in the `master` branch.
+
+#### Major release
+The `develop` branch should always contain a stable version of the upcoming major release of Webots. When all the issues referring to a major release milestone are closed (or moved to another milestone), a new PR should be open to merge the `develop` branch into the `master` branch. The PR should contain a tick-box list for all the test needed before a release can be published, e.g, change log update, QA tests and test suite for all platforms. Once this PR is accepted, the release is published and the `develop` branch is merged in the `master` branch.
 
 ### Misc useful git tricks
 
