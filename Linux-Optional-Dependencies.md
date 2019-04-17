@@ -31,6 +31,16 @@ sudo pip3 install websocket-client tornado nvidia-ml-py3 psutil requests
 sudo apt install firejail
 ```
 
+### Node.js
+
+**This dependency is required to build the `webots.min.js` file, on the `develop` branch only.**
+
+Install it with `apt`:
+
+```
+sudo apt install npm
+```
+
 ## Automobile tools
 
 This is needed only if you want to use the automobile tools (including the OpenStreetMap importer)
