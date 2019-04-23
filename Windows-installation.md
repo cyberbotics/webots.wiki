@@ -60,4 +60,4 @@ Once compiled, type `webots` to launch it.
 ## Update the MSYS2 packages
 
 Regularly, you may need to update the MSYS2 packages as new versions of these packages become available.
-In order to proceed, type `pacman -Syuu` and if new Qt5 packages get installed, re-run the `qt_windows_installer.sh` script to ensure Webots will use them.
+In order to proceed, type `pacman -Syuu` and if some Qt5 packages get upgraded, re-run the `qt_windows_installer.sh` script to ensure Webots will use them.
