@@ -12,6 +12,21 @@ To be consistent with our C/C++ coding style, we must use 2 spaces (instead of 4
 
 To be consistent with our C/C++ coding style, don't use curly brackets when not needed (e.g., for single instruction blocks).
 
-#### #CS403 Use ESLint linter (atom package: linter-eslint)
+#### #CS403 Check for undefined variable
+
+Use the following syntax to check for an undefined variable:
+```javascript
+typeof data === 'undefined'
+```
+
+#### #CS404 Use ES6 features
+
+Use [ES6](es6-features.org) features in the code. For example:
+* OOP-style class instead of prototypes
+* arrow functions
+* constants
+* blocked scoped variables
+
+#### #CS405 Use ESLint linter (atom package: linter-eslint)
 
 All the errors reported by ESLint based on the https://github.com/omichel/webots/blob/master/.eslintrc.json configuration file should be fixed. Warnings may be accepted.
