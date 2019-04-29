@@ -48,7 +48,7 @@ Install Python 3.7 and the following modules:
 ``` shell
 python -m pip install websocket-client
 python -m pip install tornado
-python -m pip install nvidia-ml-py
+python -m pip install nvidia-ml-py3
 python -m pip install psutil
 python -m pip install wmi
 python -m pip install pypiwin32
