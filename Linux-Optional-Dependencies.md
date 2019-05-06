@@ -35,11 +35,15 @@ sudo apt install firejail
 
 **This dependency is required to build the `webots.min.js` file, on the `develop` branch only.**
 
-Install it with `apt`:
+Install Node.js version 10 from NodeSource repository with `apt`:
 
 ```
-sudo apt install npm
+sudo apt install curl
+curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
+sudo apt install nodejs
 ```
+
+Note that default Node.js version 8 available with `apt` is not compatible with `libssh-dev` and `libssl-dev`.
 
 ## Automobile tools
 
