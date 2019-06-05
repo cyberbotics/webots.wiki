@@ -4,12 +4,12 @@ To build the JAVA APi you will need to install either `openjdk-8-jdk` or `sun-ja
 
 ## Python 3.6 on Ubuntu 16.04
 
-To install Python 3.6 on Ubuntu 16.04, you will need to add a new PPA:
+To install Python 3.6 and 3.7 on Ubuntu 16.04, you will need to add a new PPA:
 
 ```bash
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt update
-sudo apt install python3.6-dev
+sudo apt install python3.6-dev python3.7-dev
 ```
 
 ## Webots web service
