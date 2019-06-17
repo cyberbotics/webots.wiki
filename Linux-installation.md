@@ -16,7 +16,7 @@ sudo apt install libpng12-dev libav-tools python3.5-dev
 On Ubuntu 18.04:
 
 ``` shell
-sudo apt install libpng-dev ffmpeg python3.6-dev
+sudo apt install libpng-dev ffmpeg python3.6-dev python3.7-dev
 ```
 
 ## Clone the Github Repository
