@@ -20,7 +20,7 @@
 * [New Node and API Function](/omichel/webots/wiki/Adding-New-Node-and-API-Function)
 * [PROTO creation](/omichel/webots/wiki/PROTO-creation/)
 * [3D Modelling & Material Design](/omichel/webots/wiki/3D-Modelling-&-Material-Design:-A-Tutorial)
-* [Release procedure](/omichel/webots/wiki/release-procedure)
+* [Release procedure](/omichel/webots/wiki/Release-procedure)
 ***
 #### Debugging Tools
 * [Valgrind](/omichel/webots/wiki/Valgrind)
