@@ -2,8 +2,8 @@
 
 1. Write a blog post announcing the new release, see this [example](https://cyberbotics.com/doc/blog/Webots-2019-a-release).
 2. Make sure that all the [remaining issues](https://github.com/omichel/webots/issues) corresponding to the release milestone are well sorted according to this rules:
-  - Regressions and other important issues such as crashes should be fixed for the next release
-  - Depending on the urgency to release, eventually postpone the other issues and create new milestones.
+    - Regressions and other important issues such as crashes should be fixed for the next release.
+    - Depending on the urgency to release, eventually postpone the other issues and create new milestones.
 3. Update all the worlds using `src/packaging/update_all_worlds.py`.
 4. Make sure no released worlds produce unwanted warning by running the `tests/manual_tests/test_worlds_warnings.py` script (may take a long time).
 5. @omichel: Reset the [QA test](https://www.cyberbotics.com/task_manager/quality_assurance.php):
@@ -21,6 +21,18 @@
 
 ## Create the package
 
+Create a tag with the last commit on the Webots repository. Example:
+```
+cd ~/develop/webots
+git checkout master
+git pull origin master
+git tag -a R2018a -m "Webots R2018a"
+git push origin R2018a
+```
+
+Travis will then create the packages and upload them to a new release.
+Alternatively, you can create the package yourself:
+
 ```
 cd develop/webots
 make clean
@@ -30,18 +42,8 @@ make distrib -jX
 
 # Release tasks
 
-1. Tag the last commit on the Webots repository. Example:
-```
-cd ~/develop/webots
-git checkout master
-git pull origin master
-git tag -a R2018a -m "Webots R2018a"
-git push origin R2018a
-```
-2. Merge the current version doc branch (e.g. `update-webots-R2018a`) into the webots-doc@master.
-3. Tag the webots-doc repository with the release name, e.g., R2018a, on the master branch.
-4. Upload all the installer files to a new GitHub release.
-5. @omichel: Update Cyberbotics's web site: go to `/home/michel/develop/webots/` and run `git fetch`, `git checkout master`, `git pull`, `git submodule update`, `git status`. Everything should be clean. Get root `sudo su -`, `cd /home/michel/src/bin/` and `./publish.sh <new-version> <old-version>`.
+1. Upload all the installer files to a GitHub release (if not done by Travis).
+2. @omichel: Update Cyberbotics's web site: go to `/home/michel/develop/webots/` and run `git fetch`, `git checkout master`, `git pull`, `git submodule update`, `git status`. Everything should be clean. Get root `sudo su -`, `cd /home/michel/src/bin/` and `./publish.sh <new-version> <old-version>`.
 
 # Post-release tasks
 
