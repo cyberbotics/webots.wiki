@@ -43,9 +43,8 @@ git push origin R2018a
 ```
 2. Merge the current version doc branch (e.g. `update-webots-R2018a`) into the webots-doc@master.
 3. Tag the webots-doc repository with the release name, e.g., R2018a, on the master branch.
-4. Upload all the installer files to the web server in the `/var/www/archive/[windows|linux|mac]` folder.
-5. Go to `/home/michel/develop/webots/` and run `git fetch`, `git checkout master`, `git pull`, `git submodule update`, `git status`. Everything should be clean.
-6. Get root `sudo su -`, `cd /home/michel/src/bin/` and `./publish.sh <new-version> <old-version>`.
+4. Upload all the installer files to a new GitHub release.
+5. Update Cyberbotics's web site: go to `/home/michel/develop/webots/` and run `git fetch`, `git checkout master`, `git pull`, `git submodule update`, `git status`. Everything should be clean. Get root `sudo su -`, `cd /home/michel/src/bin/` and `./publish.sh <new-version> <old-version>`.
 
 ## Post-release tasks
 
