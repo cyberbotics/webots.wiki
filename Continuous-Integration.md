@@ -1,4 +1,4 @@
-Some basic source tests are performed per commit on each open pull-request (not in draft mode) using travis and appveyor.
+Some basic source tests are performed per commit on each open pull-request (not in draft mode) using [travis](https://travis-ci.com/) and [appveyor](https://www.appveyor.com/).
 In addition, if you need to launch more extensive tests you can launch the following tests (each test include the previous ones):
 
 ### Source Tests [linux|mac|windows]
