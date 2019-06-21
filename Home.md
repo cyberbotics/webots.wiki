@@ -22,7 +22,7 @@
 * [Adding New Robot](/omichel/webots/wiki/Adding-a-New-Robot/)
 * [PROTO Creation](/omichel/webots/wiki/PROTO-creation/)
 * [3D Modelling & Material Design: A Tutorial](/omichel/webots/wiki/3D-Modelling-&-Material-Design:-A-Tutorial)
-* [Release procedure](/omichel/webots/wiki/release-procedure)
+* [Release procedure](/omichel/webots/wiki/Release-procedure)
 
 ## Debugging Tools
 
