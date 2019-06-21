@@ -1,6 +1,4 @@
-# Release Procedure
-
-## Pre-release tasks
+# Pre-release tasks
 
 1. Write a blog post announcing the new release, see this [example](https://cyberbotics.com/doc/blog/Webots-2019-a-release).
 2. Make sure that all the [remaining issues](https://github.com/omichel/webots/issues) corresponding to the release milestone are well sorted according to this rules:
@@ -21,7 +19,7 @@
     4. Create the package (cf. section below) and share it with testers.
     5. Perform the QA test preferably on a clean computer.
 
-### Create the package
+## Create the package
 
 ```
 cd develop/webots
@@ -30,8 +28,7 @@ make distrib -jX
 # the package is generated into `~/distribution/`.
 ```
 
-
-## Release tasks
+# Release tasks
 
 1. Tag the last commit on the Webots repository. Example:
 ```
@@ -46,7 +43,7 @@ git push origin R2018a
 4. Upload all the installer files to a new GitHub release.
 5. @omichel: Update Cyberbotics's web site: go to `/home/michel/develop/webots/` and run `git fetch`, `git checkout master`, `git pull`, `git submodule update`, `git status`. Everything should be clean. Get root `sudo su -`, `cd /home/michel/src/bin/` and `./publish.sh <new-version> <old-version>`.
 
-## Post-release tasks
+# Post-release tasks
 
 1. Close the corresponding Github milestone
 2. Announce the release on the blog.
