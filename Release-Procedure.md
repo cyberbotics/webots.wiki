@@ -1,4 +1,4 @@
-## Release Procedure
+# Release Procedure
 
 ## Pre-release tasks
 
