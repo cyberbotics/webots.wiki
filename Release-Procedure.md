@@ -2,24 +2,24 @@
 
 ## Pre-release tasks
 
-1. Make sure that all the [remaining issues](https://github.com/omichel/webots/issues) corresponding to the milestone are well sorted according to this rules:
-  - Major/Regression and Strategic issues should be fixed for the next release
+1. Write a blog post announcing the new release, see this [example](https://cyberbotics.com/doc/blog/Webots-2019-a-release).
+2. Make sure that all the [remaining issues](https://github.com/omichel/webots/issues) corresponding to the release milestone are well sorted according to this rules:
+  - Regressions and other important issues such as crashes should be fixed for the next release
   - Depending on the urgency to release, eventually postpone the other issues and create new milestones.
-2. Update all the worlds using `src/packaging/update_all_worlds.py`.
-3. Make sure no released worlds produce unwanted warning by running the `tests/manual_tests/test_worlds_warnings.py` script (may take a long time).
-4. @Olivier: Reset the [QA test](https://www.cyberbotics.com/task_manager/quality_assurance.php):
-5. **while (issues are reported)**
-    1. Fix every [remaining issues](https://github.com/omichel/webots/issues) having the corresponding milestone (eventually report the minor and the non-regressions issues)
-    2. Sort ChangeLog entries in order of importance/attractiveness
+3. Update all the worlds using `src/packaging/update_all_worlds.py`.
+4. Make sure no released worlds produce unwanted warning by running the `tests/manual_tests/test_worlds_warnings.py` script (may take a long time).
+5. @Olivier: Reset the [QA test](https://www.cyberbotics.com/task_manager/quality_assurance.php):
+6. **while (issues are reported)**
+    1. Fix every [remaining issues](https://github.com/omichel/webots/issues) having the corresponding milestone (eventually postpone the resolution of minor and the non-regressions issues)
+    2. Sort ChangeLog entries in order of importance.
     3. Create and merge a PR:
         - to regenerate the automatically generated files (doc and translation files)
         - to update the release date in the change log
         - [optional]: run src/bin/new_version_file_headers.sh to make sure that all the WBT, WBO, and PROTO headers are up-to-date with the current version
         - [optional]: run src/bin/upload_doc_files_to_ftp.sh to update the files needed for the web documentation
     3. webots-doc: Merge the pending branch specific to a version if any into master.
-    4. Create the package (cf. section below)
-    5. Put the package on the NAS into the `Public/Beta` directory.
-    6. Perform the QA test (or partially depending on the iteration) preferably on a clean computer.
+    4. Create the package (cf. section below) and share it with testers.
+    5. Perform the QA test preferably on a clean computer.
 
 ### Create the package
 
@@ -50,7 +50,7 @@ git push origin R2018a
 ## Post-release tasks
 
 1. Close the corresponding Github milestone
-2. Announce the release on the blog forum: https://www.cyberbotics.com/forum?forum=6
+2. Announce the release on the blog.
 3. Announce the release on Twitter.
 4. Announce the release (if major release) on the robotics-worldwide and euron-dist mailing lists.
 5. Announce the release privately to the users waiting for it
