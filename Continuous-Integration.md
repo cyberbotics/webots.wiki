@@ -13,8 +13,6 @@ This test can be triggered by setting the commit message to `travis_unit` (or ma
   - The complete compilation in debug mode.
   - The test suite (except the `speaker` test).
   - The ros compilation and complete test.
-  - The `test_worlds_warnings.py` [not yet included]
-  - The `update_all_worlds.py` [not yet included]
 
 ### Distribution Test [linux|mac]
 
