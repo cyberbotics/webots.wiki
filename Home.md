@@ -1,7 +1,7 @@
 ## Installation of the Webots Development Environment:
 
 * [Windows](/omichel/webots/wiki/Windows-installation/)
-  * [Optional Dependencies](/omichel/webots/wiki/Windows-optional-dependencies/)
+  * [Optional Dependencies](/omichel/webots/wiki/Windows-Optional-Dependencies/)
 * [Linux](/omichel/webots/wiki/Linux-installation/)
   * [Optional Dependencies](/omichel/webots/wiki/Linux-Optional-Dependencies)
 * [macOS](/omichel/webots/wiki/macOS-installation/)
@@ -22,7 +22,7 @@
 * [Adding New Robot](/omichel/webots/wiki/Adding-a-New-Robot/)
 * [PROTO Creation](/omichel/webots/wiki/PROTO-creation/)
 * [3D Modelling & Material Design: A Tutorial](/omichel/webots/wiki/3D-Modelling-&-Material-Design:-A-Tutorial)
-* [Release procedure](/omichel/webots/wiki/Release-procedure)
+* [Release procedure](/omichel/webots/wiki/Release-Procedure)
 
 ## Debugging Tools
 
