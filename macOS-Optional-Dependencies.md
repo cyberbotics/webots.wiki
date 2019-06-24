@@ -17,7 +17,16 @@ Install it with `brew`:
 brew install node
 ```
 
-### Create a Webots.app bundle
+### Requirements to create the Webots `.dmg` package
+
+[`appdmg`](https://github.com/LinusU/node-appdmg) is required to create the Webots `.dmg` package:
+
+```
+npm install -g appdmg
+```
+
+
+### Create a test Webots.app bundle
 
 In order to launch Webots directly from Finder you could create a Webots.app directory with symbolic links to the Webots local repository content as following:
 
