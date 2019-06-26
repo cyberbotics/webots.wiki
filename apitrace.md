@@ -9,7 +9,8 @@
 Install apitrace using default package manager:
 
 ```
-sudo apt install apitrace
+sudo apt install apitrace apitrace-gui
+sudo ln -sf /usr/lib/x86_64-linux-gnu/qt5/plugins/platforms/ /usr/bin/
 ```
 
 ### Windows
