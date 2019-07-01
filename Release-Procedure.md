@@ -1,7 +1,19 @@
 # Pre-release tasks
 
-1. Write a blog post announcing the new release, see this [example](https://cyberbotics.com/doc/blog/Webots-2019-a-release).
-2. Make sure that all the [remaining issues](https://github.com/omichel/webots/issues) corresponding to the release milestone are well sorted according to this rules:
+0. Nominate a **Release Leader**, this leader should:
+   - Make sure to understand the availabilities of everyone for the release.
+   - Create the Github milestone for the next release.
+   - Assign remaining issues.
+   - Assign testing OS for the QA tests.
+   - Make sure that the release procedure is followed.
+   - Make sure that everything is ready before the actual release (blog post, announcement, etc.).
+   - Know during the whole release process at any time who is doing what.
+   - At least every day:
+      - Check the progress of everyone.
+      - Report overall release status to the whole team.
+      - Re-assign remaining issues depending on progress.
+1. Write a blog post announcing the new release, see this [example](https://cyberbotics.com/doc/blog/Webots-2019-a-release), the newsletter and twitter/Discord/etc. announcement.
+2. Make sure that all the [remaining issues](https://github.com/omichel/webots/issues) corresponding to the release milestone are well sorted according to these rules:
     - Regressions and other important issues such as crashes should be fixed for the next release.
     - Depending on the urgency to release, eventually postpone the other issues and create new milestones.
 3. Update all the worlds using `src/packaging/update_all_worlds.py`.
@@ -49,7 +61,7 @@ make distrib -jX
 
 1. Close the corresponding Github milestone
 2. Announce the release on the blog.
-3. Announce the release on Twitter.
+3. Announce the release on Twitter/Discord.
 4. Announce the release (if major release) on the robotics-worldwide and euron-dist mailing lists.
 5. Announce the release privately to the users waiting for it
 6. Update Wikipedia (at least the release): https://en.wikipedia.org/wiki/Webots
