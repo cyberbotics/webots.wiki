@@ -38,7 +38,7 @@ git submodule update
 make -jX
 ```
 
-### Run Webots
+## Run Webots
 
 In order to run Webots you will need to start a virual screen and set a few environmental variables:
 ```
@@ -47,6 +47,7 @@ export AUDIODEV=null
 export DEBIAN_FRONTEND=noninteractive
 export DISPLAY=:99
 export LIBGL_ALWAYS_SOFTWARE=true
+cd ~/webots
 ```
 
 You can now start Webots (gui will not be visible), do not forget to start it with the `--stdout --stderr --batch --no-sandbox` options.
