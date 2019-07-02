@@ -23,6 +23,7 @@ Then you can clone the repo nad compile Webots:
 cd ~
 git clone https://github.com/omichel/webots.git
 cd webots
+export WEBOTS_HOME=$PWD
 git submodule init
 git submodule update
 make -jX
