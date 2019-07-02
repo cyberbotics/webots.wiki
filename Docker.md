@@ -40,4 +40,4 @@ export DISPLAY=:99
 export LIBGL_ALWAYS_SOFTWARE=true
 ```
 
-You can now start Webots (gui will not be visible).
+You can now start Webots (gui will not be visible), do not forget to start it with the `--stdout --stderr --batch --no-sandbox` options.
