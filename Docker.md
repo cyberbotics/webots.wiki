@@ -11,6 +11,8 @@ You can start an Ubuntu 16.04 image with all the Webots dependencies installed a
 sudo docker run -it davidmansolino/webots:R2019b bash
 ```
 
+## Create your own Image
+
 ### Start an Ubuntu 16.04 Docker image in bash mode.
 
 A Ubuntu 16.04 image can be started with the following command (the image will be downloaded the first time):
