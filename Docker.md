@@ -1,8 +1,15 @@
 It is possible to compile and run Webots in a Docker image. This setting is really close to the one of the Travis tests.
 
-### Install Docker
+## Install Docker
 
 Follow the installation instructions here: https://docs.docker.com/install/
+
+## Use Docker image for Webots R2019b Development
+
+You can start an Ubuntu 16.04 image with all the Webots dependencies installed and Webots cloned and compile on the `R2019b` tag (the image will be downloaded the first time):
+```
+sudo docker run -it davidmansolino/webots:R2019b bash
+```
 
 ### Start an Ubuntu 16.04 Docker image in bash mode.
 
