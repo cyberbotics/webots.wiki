@@ -4,7 +4,7 @@ It is possible to compile and run Webots in a Docker image. This setting is real
 
 Follow the installation instructions here: https://docs.docker.com/install/
 
-## Use Docker image for Webots R2019b Development
+## Use Docker Image for Webots R2019b Development
 
 You can start an Ubuntu 16.04 image with all the Webots dependencies installed and Webots cloned and compiled on the `R2019b` tag (the image will be downloaded the first time):
 ```
@@ -13,14 +13,14 @@ sudo docker run -it davidmansolino/webots:R2019b bash
 
 ## Create your own Image
 
-### Start an Ubuntu 16.04 Docker image in bash mode.
+### Start an Ubuntu 16.04 Docker Image in Bash Mode.
 
 A Ubuntu 16.04 image can be started with the following command (the image will be downloaded the first time):
 ```
 sudo docker run -it ubuntu:16.04 bash
 ```
 
-### Get and compile Webots
+### Get and Compile Webots
 
 From the docker run the following command to install the Webots dependencies:
 ```
