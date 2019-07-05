@@ -18,3 +18,7 @@ This test can be triggered by setting the commit message to `travis_unit` or `tr
 
 This test can be triggered by setting the commit message to `travis_distrib` or `travis_distrib_only` (or manually in travis with this key), it tests:
   - The creation of the package (complete compilation in distrib mode).
+
+### Create a Draft Release [linux|mac]
+
+It is possible to create a draft release from any branch by tagging the desired commit (see the [release procedure](/omichel/webots/wiki/Release-Procedure#create-the-package) for more information).
