@@ -1,7 +1,9 @@
-Some basic source tests are performed per commit on each open pull-request (not in draft mode) using [travis](https://travis-ci.com/) and [appveyor](https://www.appveyor.com/).
-In addition, if you need to launch more extensive tests you can launch the following tests (each test include the previous ones, except if the keyword ends with `_only`):
+Some basic source tests are performed per commit on each open pull-request using [travis](https://travis-ci.com/) and [appveyor](https://www.appveyor.com/). Only the modified source files (with respect to the target branch) are tested.
+In addition, if you need to launch more extensive tests you can launch the following tests manually (each test include the previous ones, except if the keyword ends with `_only`):
 
-### Source Tests [linux|mac|windows]
+## Travis (Linux and macOS)
+
+### Source Tests [linux|mac]
 
 This test is always triggered, it contains all the tests in the following folders:
   - https://github.com/omichel/webots/tree/develop/docs/tests
