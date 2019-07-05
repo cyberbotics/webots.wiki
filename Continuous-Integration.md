@@ -1,6 +1,8 @@
 Some basic source tests are performed per commit on each open pull-request using [travis](https://travis-ci.com/) and [appveyor](https://www.appveyor.com/). Only the modified source files (with respect to the target branch) are tested.
 In addition, if you need to launch more extensive tests you can launch the following tests:
 
+***
+
 ## Travis (Linux and macOS)
 Each test include the previous ones, except if the keyword ends with `_only`.
 
@@ -32,6 +34,8 @@ This test can be triggered by setting the commit message to `travis_distrib` or 
 ### Create a Draft Release (Linux and macOS)
 
 It is possible to create a draft release from any branch by tagging the desired commit (see the [release procedure](/omichel/webots/wiki/Release-Procedure#create-the-package) for more information).
+
+***
 
 ## AppVeyor (Windows)
 
