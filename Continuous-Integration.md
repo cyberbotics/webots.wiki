@@ -41,13 +41,25 @@ It is possible to create a draft release from any branch by tagging the desired 
 
 The AppVeyor GUI settings has a number of projects configured for Webots. Each project can be launched automatically (scheduled builds or push events) or manually from the AppVeyor GUI.
 
-## webots-test-suite
+## webots-test-suite-revision [not yet implemented]
 
-Not yet implemented.
+Launched every night to perform the test suite on the revision nightly build.
+
+## webots-test-suite-develop [not yet implemented]
+
+Launched every night to perform the test suite on the develop nightly build.
 
 ## webots-test-sources
 
 Launched on every push event, uses the `.appveyor.yml` configuration file and simply tests the source files modified in the corresponding pull request.
+
+## webots-test-sources-develop [not yet implemented]
+
+Launched every night to perform a full source test on the develop branch.
+
+## webots-test-sources-revision [not yet implemented]
+
+Laucnhed every night to perform a full source test on the revision branch.
 
 ## webots-tag
 
