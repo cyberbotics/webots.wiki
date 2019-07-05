@@ -4,9 +4,16 @@ In addition, if you need to launch more extensive tests you can launch the follo
 ## Travis (Linux and macOS)
 Each test include the previous ones, except if the keyword ends with `_only`.
 
-### Source Tests (Linux with Python 3.7, Linux with Python 2.7, macOS)
+### Source Tests (Linux with Python 3.7)
 
-This test is always triggered, it contains all the tests in the following folders:
+This test is always triggered, it contains all the tests in the following folders (applied only to the modified files):
+  - https://github.com/omichel/webots/tree/develop/docs/tests
+  - https://github.com/omichel/webots/tree/develop/tests
+
+
+### Source Tests Complete (Linux with Python 3.7, Linux with Python 2.7, macOS)
+
+This test can be triggered by setting the commit message to `travis_sources` (or manually in travis with this key), it contains all the tests in the following folders (applied on all the files of the repository):
   - https://github.com/omichel/webots/tree/develop/docs/tests
   - https://github.com/omichel/webots/tree/develop/tests
 
