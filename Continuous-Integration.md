@@ -32,11 +32,11 @@ AppVeyor setting has a number of different projects:
 
 ## webots-test-suite
 
-Not yet implemented
+Not yet implemented.
 
 ## webots-test-sources
 
-Launched on every push event, uses the `.appveyor.yml` configuration file and simply tests the modified source files.
+Launched on every push event, uses the `.appveyor.yml` configuration file and simply tests the source files modified in the corresponding pull request.
 
 ## webots-tag
 
@@ -44,8 +44,8 @@ Launched only on a tag event. It creates a release and uploads it to GitHub Rele
 
 ## webots-nightly-revision
 
-Launched every night. It creates a distribution off the current `revision` branch and uploads it to GitHub Releases. It uses the `.appveyor-build.yml` configuration.
+Launched every night. It creates a release from the current `revision` branch and uploads it to GitHub Releases. It uses the `.appveyor-build.yml` configuration.
 
 ## webots-nightly-develop
 
-Launched every night. It creates a distribution off the current `develop` branch and uploads it to GitHub Releases. It uses the `.appveyor-build.yml` configuration.
+Launched every night. It creates a release from the current `develop` branch and uploads it to GitHub Releases. It uses the `.appveyor-build.yml` configuration.
