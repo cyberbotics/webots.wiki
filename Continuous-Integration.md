@@ -28,7 +28,7 @@ It is possible to create a draft release from any branch by tagging the desired 
 
 ## AppVeyor (Windows)
 
-AppVeyor setting has a number of different projects:
+The AppVeyor GUI settings has a number of projects configured for Webots. Each project can be launched automatically (scheduled builds or push events) or manually from the AppVeyor GUI.
 
 ## webots-test-suite
 
@@ -40,7 +40,7 @@ Launched on every push event, uses the `.appveyor.yml` configuration file and si
 
 ## webots-tag
 
-Launched only on a tag event. It creates a release and uploads it to GitHub Releases. It uses the `.appveyor-build-tag.yml` configuration.
+Launched only on a tag push event. It creates a release and uploads it to GitHub Releases. It uses the `.appveyor-build-tag.yml` configuration.
 
 ## webots-nightly-revision
 
