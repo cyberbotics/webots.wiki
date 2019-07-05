@@ -13,7 +13,7 @@ This test is always triggered, it contains all the tests in the following folder
 ### Unit Tests (Linux only)
 
 This test can be triggered by setting the commit message to `travis_unit` or `travis_unit_only` (or manually in travis with this key), it tests:
-  - The complete compilation in debug mode.
+  - The complete compilation (`make debug` mode).
   - The test suite (except the `speaker` test).
   - The ros compilation and complete test.
 
