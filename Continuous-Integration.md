@@ -1,26 +1,51 @@
 Some basic source tests are performed per commit on each open pull-request using [travis](https://travis-ci.com/) and [appveyor](https://www.appveyor.com/). Only the modified source files (with respect to the target branch) are tested.
-In addition, if you need to launch more extensive tests you can launch the following tests manually (each test include the previous ones, except if the keyword ends with `_only`):
+In addition, if you need to launch more extensive tests you can launch the following tests:
 
 ## Travis (Linux and macOS)
+Each test include the previous ones, except if the keyword ends with `_only`.
 
-### Source Tests [linux|mac]
+### Source Tests (Linux with Python 3.7, Linux with Python 2.7, macOS)
 
 This test is always triggered, it contains all the tests in the following folders:
   - https://github.com/omichel/webots/tree/develop/docs/tests
   - https://github.com/omichel/webots/tree/develop/tests
 
-### Unit Tests [linux]
+### Unit Tests (Linux only)
 
 This test can be triggered by setting the commit message to `travis_unit` or `travis_unit_only` (or manually in travis with this key), it tests:
   - The complete compilation in debug mode.
   - The test suite (except the `speaker` test).
   - The ros compilation and complete test.
 
-### Distribution Test [linux|mac]
+### Distribution Test (Linux and macOS)
 
 This test can be triggered by setting the commit message to `travis_distrib` or `travis_distrib_only` (or manually in travis with this key), it tests:
-  - The creation of the package (complete compilation in distrib mode).
+  - The creation of the package (complete compilation in `make distrib` mode).
 
-### Create a Draft Release [linux|mac]
+### Create a Draft Release (Linux and macOS)
 
 It is possible to create a draft release from any branch by tagging the desired commit (see the [release procedure](/omichel/webots/wiki/Release-Procedure#create-the-package) for more information).
+
+## AppVeyor (Windows)
+
+AppVeyor setting has a number of different projects:
+
+## webots-test-suite
+
+Not yet implemented
+
+## webots-test-sources
+
+Launched on every push event, uses the `.appveyor.yml` configuration file and simply tests the modified source files.
+
+## webots-tag
+
+Launched only on a tag event. It creates a release and uploads it to GitHub Releases. It uses the `.appveyor-build-tag.yml` configuration.
+
+## webots-nightly-revision
+
+Launched every night. It creates a distribution off the current `revision` branch and uploads it to GitHub Releases. It uses the `.appveyor-build.yml` configuration.
+
+## webots-nightly-develop
+
+Launched every night. It creates a distribution off the current `develop` branch and uploads it to GitHub Releases. It uses the `.appveyor-build.yml` configuration.
