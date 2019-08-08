@@ -27,7 +27,7 @@ From the docker run the following command to install the Webots dependencies:
 apt update && apt install -y openjdk-8-jdk git g++ cmake libusb-dev swig python2.7-dev libglu1-mesa-dev libglib2.0-dev libfreeimage-dev libfreetype6-dev libxml2-dev libzzip-0-13 libssl-dev libboost-dev libjpeg8-dev libavcodec-extra libpci-dev libgd-dev libtiff5-dev libssh-dev libzip-dev python-pip libreadline-dev libassimp-dev libpng12-dev libav-tools python3.5-dev
 apt update && apt install -y xvfb lsb-release wget unzip zip libnss3 libnspr4 libxcomposite1 libxcursor1 libxi6 libxrender1 libxss1 libasound2 libdbus-1-3 xserver-xorg-video-dummy xpra xorg-dev libgl1-mesa-dev mesa-utils libgl1-mesa-glx xvfb
 ```
-Then you can clone the repo nad compile Webots:
+Then you can clone the repo and compile Webots:
 ```
 cd ~
 git clone https://github.com/omichel/webots.git
