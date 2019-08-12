@@ -1,6 +1,10 @@
 ## Java
 
-To build the JAVA APi you will need to install either `openjdk-8-jdk` or `sun-java8-jdk`.
+To build the JAVA APi you will need to install either `openjdk-8-jdk` or `sun-java8-jdk`:
+
+```bash
+sudo apt install openjdk-8-jdk
+```
 
 ## Python 3.6 on Ubuntu 16.04
 
