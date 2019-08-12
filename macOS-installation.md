@@ -18,10 +18,8 @@ From a Terminal app, create the development directory in your home directory and
 
 ``` shell
 cd
-git clone https://github.com/omichel/webots.git
+git clone --recurse-submodules -j8 https://github.com/omichel/webots.git
 cd webots
-git submodule init
-git submodule update
 ```
 
 ## Setup your bash profile
