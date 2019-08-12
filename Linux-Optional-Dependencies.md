@@ -45,7 +45,7 @@ Install Node.js version 10 from NodeSource repository with `apt`:
 ```
 sudo apt install curl
 curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
-sudo apt install nodejs
+sudo apt install -y nodejs
 ```
 
 Note that default Node.js version 8 available with `apt` is not compatible with `libssh-dev` and `libssl-dev`.
