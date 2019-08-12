@@ -30,6 +30,7 @@ sudo apt install firejail
 
 Or for Python 3:
 ```
+sudo apt install python3-pip
 sudo pip3 install --upgrade pip
 sudo pip3 install websocket-client tornado nvidia-ml-py3 psutil requests
 sudo apt install firejail
