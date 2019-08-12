@@ -19,10 +19,8 @@ git config --global credential.helper store
 git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 git config --global push.default simple
-git clone https://github.com/omichel/webots.git
+git clone --recurse-submodules -j8 https://github.com/omichel/webots.git
 cd webots
-git submodule init
-git submodule update
 ```
 
 ## Setup your bash profile
