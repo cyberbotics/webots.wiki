@@ -6,9 +6,9 @@ To build the JAVA API you will need to install either `openjdk-8-jdk` or `sun-ja
 sudo apt install openjdk-8-jdk
 ```
 
-### NodeJS
+### Node.js
 
-NodeJS npm is needed to build `webots.min.js`:
+Node.js npm is needed to build `webots.min.js`:
 
 ```
 sudo apt-get install npm
