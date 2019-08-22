@@ -4,19 +4,19 @@ The following Linux packages are needed and can easily be installed from the ter
 
 ``` shell
 sudo apt update
-sudo apt install git g++ cmake libusb-dev swig python2.7-dev libglu1-mesa-dev libglib2.0-dev libfreeimage-dev libfreetype6-dev libxml2-dev libzzip-0-13 libssl1.0-dev libboost-dev libjpeg8-dev libavcodec-extra libpci-dev libgd-dev libtiff5-dev libssh-gcrypt-dev libzip-dev python-pip libreadline-dev libassimp-dev pbzip2
+sudo apt install git g++ cmake libusb-dev swig python2.7-dev libglu1-mesa-dev libglib2.0-dev libfreeimage-dev libfreetype6-dev libxml2-dev libzzip-0-13 libboost-dev libjpeg8-dev libavcodec-extra libpci-dev libgd-dev libtiff5-dev libssh-gcrypt-dev libzip-dev python-pip libreadline-dev libassimp-dev pbzip2
 ```
 
 On Ubuntu 16.04:
 
 ``` shell
-sudo apt install libpng12-dev libav-tools python3.5-dev
+sudo apt install libssl-dev libpng12-dev libav-tools python3.5-dev
 ```
 
 On Ubuntu 18.04:
 
 ``` shell
-sudo apt install libpng-dev ffmpeg python3.6-dev python3.7-dev
+sudo apt install libssl1.0-dev libpng-dev ffmpeg python3.6-dev python3.7-dev
 ```
 
 ## Clone the Github Repository
