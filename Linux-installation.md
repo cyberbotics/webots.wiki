@@ -4,7 +4,7 @@ The following Linux packages are needed and can easily be installed from the ter
 
 ``` shell
 sudo apt update
-sudo apt install git g++ cmake libusb-dev swig python2.7-dev libglu1-mesa-dev libglib2.0-dev libfreeimage-dev libfreetype6-dev libxml2-dev libzzip-0-13 libboost-dev libjpeg8-dev libavcodec-extra libpci-dev libgd-dev libtiff5-dev libssh-gcrypt-dev libzip-dev python-pip libreadline-dev libassimp-dev pbzip2
+sudo apt install git g++ cmake execstack libusb-dev swig python2.7-dev libglu1-mesa-dev libglib2.0-dev libfreeimage-dev libfreetype6-dev libxml2-dev libzzip-0-13 libboost-dev libjpeg8-dev libavcodec-extra libpci-dev libgd-dev libtiff5-dev libssh-gcrypt-dev libzip-dev python-pip libreadline-dev libassimp-dev pbzip2
 ```
 
 On Ubuntu 16.04:
