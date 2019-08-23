@@ -26,7 +26,7 @@ Create the development directory in your home directory and clone the repository
 *Note*: instead of cloning https://github.com/omichel/webots.git, we recommend to create your own [fork](https://github.com/omichel/webots/fork) and clone it, so that you can commit your changes directly on it.
 ``` shell
 cd ~
-git clone --recurse-submodules -j8 https://github.com/omichel/webots.git
+git clone --recurse-submodules https://github.com/omichel/webots.git
 cd webots
 ```
 
