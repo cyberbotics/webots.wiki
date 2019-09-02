@@ -33,7 +33,6 @@ Install the following modules for Python 2.7:
 ```
 sudo pip install --upgrade pip
 sudo pip install websocket-client tornado nvidia-ml-py psutil requests
-sudo apt install firejail
 ```
 
 Or for Python 3:
@@ -41,7 +40,16 @@ Or for Python 3:
 sudo apt install python3-pip
 sudo -H pip3 install --upgrade pip
 sudo -H pip3 install websocket-client tornado nvidia-ml-py3 psutil requests
-sudo apt install firejail
+```
+
+Install firejail 0.9.56.2.LTS from sources (default APT version 0.9.52 is buggy!):
+```
+wget https://github.com/netblue30/firejail/archive/0.9.56.2-LTS.tar.gz
+tar xzf 0.9.56.2-LTS.tar.gz
+cd firejail-0.9.56.2-LTS/
+./configure && make && sudo make install-strip
+cd ..
+rm -r 0.9.56.2-LTS.tar.gz firejail-0.9.56.2-LTS
 ```
 
 ## Automobile tools
