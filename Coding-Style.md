@@ -1,10 +1,10 @@
 ### General
 
 This page defines the global coding style. For language specific coding styles, please have a look at:
-  * [Python](/omichel/webots/wiki/Python-Coding-Style/)
-  * [C](/omichel/webots/wiki/C-Coding-Style/)
-  * [C++](/omichel/webots/wiki/CPP-Coding-Style/)
-  * [Javascript](/omichel/webots/wiki/Javascript-Coding-Style/)
+  * [Python](/cyberbotics/webots/wiki/Python-Coding-Style/)
+  * [C](/cyberbotics/webots/wiki/C-Coding-Style/)
+  * [C++](/cyberbotics/webots/wiki/CPP-Coding-Style/)
+  * [Javascript](/cyberbotics/webots/wiki/Javascript-Coding-Style/)
   * HTML: Use the [w3school HTML5 syntax](http://www.w3schools.com/html/html5_syntax.asp).
   * Lua: Use the [Lua Style Guide](http://lua-users.org/wiki/LuaStyleGuide).
 

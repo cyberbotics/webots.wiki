@@ -6,7 +6,7 @@ Some extra msys64 packages may be useful:
 - `mingw-w64-x86_64-boost` is needed to compile the ROS controller.
 - `mingw-w64-x86_64-opencv` is needed to compile the OpenCV howto demo.
 - `cmake` is needed to compile the Thymio II dashel library and associated controller.
-- `mingw-w64-i686-gcc`, `mingw-w64-i686-libtiff` and `mingw-w64-i686-libpng` are needed to recompile the 32 bit version of Controller.dll (used by SoftBank [naoqisim](https://github.com/omichel/naoqisim) controller).
+- `mingw-w64-i686-gcc`, `mingw-w64-i686-libtiff` and `mingw-w64-i686-libpng` are needed to recompile the 32 bit version of Controller.dll (used by SoftBank [naoqisim](https://github.com/cyberbotics/naoqisim) controller).
 - `mingw-w64-x86_64-nodejs` is needed to create `webots.min.js`.
 
 These packages may be installed individually with the `pacman -S <package_name>` command line.
@@ -70,9 +70,9 @@ Install the 64-bit version of the Java SE 8 Development Kit (JDK) from the [orac
 
 ## Microsoft Visual C++
 
-This is needed only if you want to compile robot controllers with Visual C++, including [naoqisim](https://github.com/omichel/naoqisim).
+This is needed only if you want to compile robot controllers with Visual C++, including [naoqisim](https://github.com/cyberbotics/naoqisim).
 
-Install Microsoft Visual C++ 2010 Express from http://microsoft-visual-cpp-express.soft32.com (I could not find it from Microsoft web site) in order to generate Microsoft Visual C++ .lib files and compile Webots robot controllers with Microsoft Visual C++. The 2010 version is required if you want to compile the [naoqisim](https://github.com/omichel/naoqisim) controller as it has dependencies on this version. You should also update your `~/.bash_profile` file to set the `VISUAL_STUDIO_PATH` appropriately.
+Install Microsoft Visual C++ 2010 Express from http://microsoft-visual-cpp-express.soft32.com (I could not find it from Microsoft web site) in order to generate Microsoft Visual C++ .lib files and compile Webots robot controllers with Microsoft Visual C++. The 2010 version is required if you want to compile the [naoqisim](https://github.com/cyberbotics/naoqisim) controller as it has dependencies on this version. You should also update your `~/.bash_profile` file to set the `VISUAL_STUDIO_PATH` appropriately.
 
 ## MATLAB
 

@@ -12,14 +12,14 @@ MSYS2 is the primary development environment for Webots on Windows:
 
 From the MSYS2 shell create these sub-directories in your home directory and clone the repository.
 
-*Note*: instead of cloning https://github.com/omichel/webots.git, we recommend to create your own [fork](https://github.com/omichel/webots/fork) and clone it, so that you can commit your changes directly on it.
+*Note*: instead of cloning https://github.com/cyberbotics/webots.git, we recommend to create your own [fork](https://github.com/cyberbotics/webots/fork) and clone it, so that you can commit your changes directly on it.
 
 ``` shell
 git config --global credential.helper store
 git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 git config --global push.default simple
-git clone --recurse-submodules -j8 https://github.com/omichel/webots.git
+git clone --recurse-submodules -j8 https://github.com/cyberbotics/webots.git
 cd webots
 ```
 
@@ -41,7 +41,7 @@ src/install_scripts/msys64_installer.sh
 
 ## Install Optional Dependencies [ optional ]
 
-If needed, follow these [instructions](/omichel/webots/wiki/Windows-Optional-Dependencies) to install optional dependencies.
+If needed, follow these [instructions](/cyberbotics/webots/wiki/Windows-Optional-Dependencies) to install optional dependencies.
 
 ## Build Webots
 

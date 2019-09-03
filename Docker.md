@@ -30,7 +30,7 @@ apt update && apt install -y xvfb lsb-release wget unzip zip libnss3 libnspr4 li
 Then you can clone the repo and compile Webots:
 ```
 cd ~
-git clone https://github.com/omichel/webots.git
+git clone https://github.com/cyberbotics/webots.git
 cd webots
 export WEBOTS_HOME=$PWD
 git submodule init

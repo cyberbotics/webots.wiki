@@ -9,15 +9,15 @@ Each test include the previous ones, except if the keyword ends with `_only`.
 ### Source Tests (Linux with Python 3.7)
 
 This test is always triggered, it contains all the tests in the following folders (applied only to the modified files):
-  - https://github.com/omichel/webots/tree/develop/docs/tests
-  - https://github.com/omichel/webots/tree/develop/tests
+  - https://github.com/cyberbotics/webots/tree/develop/docs/tests
+  - https://github.com/cyberbotics/webots/tree/develop/tests
 
 
 ### Source Tests Complete (Linux with Python 3.7, Linux with Python 2.7, macOS)
 
 This test can be triggered by setting the commit message to `travis_sources` (or manually in travis with this key), it contains all the tests in the following folders (applied on all the files of the repository):
-  - https://github.com/omichel/webots/tree/develop/docs/tests
-  - https://github.com/omichel/webots/tree/develop/tests
+  - https://github.com/cyberbotics/webots/tree/develop/docs/tests
+  - https://github.com/cyberbotics/webots/tree/develop/tests
 
 ### Unit Tests (Linux only)
 
@@ -33,7 +33,7 @@ This test can be triggered by setting the commit message to `travis_distrib` or 
 
 ### Create a Draft Release (Linux and macOS)
 
-It is possible to create a draft release from any branch by tagging the desired commit (see the [release procedure](/omichel/webots/wiki/Release-Procedure#create-the-package) for more information).
+It is possible to create a draft release from any branch by tagging the desired commit (see the [release procedure](/cyberbotics/webots/wiki/Release-Procedure#create-the-package) for more information).
 
 ***
 

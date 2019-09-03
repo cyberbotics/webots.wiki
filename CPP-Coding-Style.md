@@ -22,7 +22,7 @@ Table of contents:
 ### Tools
 
 #### #CS300 Cyberbotics clang-format style compliance
-In order to facilitate the respect of our coding style, developer should respect the style defined in our clang format configuration file: https://github.com/omichel/webots/blob/master/.clang-format
+In order to facilitate the respect of our coding style, developer should respect the style defined in our clang format configuration file: https://github.com/cyberbotics/webots/blob/master/.clang-format
 `clang-format` may be used with the Atom text editor by installing the `atom-beautify` package (`apm install atom-beautify`) and setting `clang-format` as the default Beautifier for C and C++ languages.
 Note that no warnings are printed and the beautify has to be executed manually or you should enable the apply on save options.
 
@@ -51,7 +51,7 @@ make SRCDIR=build CFGDIR=/usr/share/cppcheck/ HAVE_RULES=yes
 sudo make install CFGDIR=/usr/share/cppcheck/
 ```
 
-On Windows, the latest version of `cppcheck` is available as a MSYS64 package and is installed by the MSYS64 installer script: https://github.com/omichel/webots/blob/master/src/install_scripts/msys64_installer.sh
+On Windows, the latest version of `cppcheck` is available as a MSYS64 package and is installed by the MSYS64 installer script: https://github.com/cyberbotics/webots/blob/master/src/install_scripts/msys64_installer.sh
 
 On macOS, simply type:
 

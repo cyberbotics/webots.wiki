@@ -23,16 +23,16 @@ sudo apt install libssl1.0-dev libpng-dev ffmpeg python3.6-dev python3.7-dev
 
 Create the development directory in your home directory and clone the repository.
 
-*Note*: instead of cloning https://github.com/omichel/webots.git, we recommend to create your own [fork](https://github.com/omichel/webots/fork) and clone it, so that you can commit your changes directly on it.
+*Note*: instead of cloning https://github.com/cyberbotics/webots.git, we recommend to create your own [fork](https://github.com/cyberbotics/webots/fork) and clone it, so that you can commit your changes directly on it.
 ``` shell
 cd ~
-git clone --recurse-submodules https://github.com/omichel/webots.git
+git clone --recurse-submodules https://github.com/cyberbotics/webots.git
 cd webots
 ```
 
 ## Setup your bash profile
 
-Check the content of `src/install_scripts/bashrc.linux` and append it at the end of your `~/.bashrc`: 
+Check the content of `src/install_scripts/bashrc.linux` and append it at the end of your `~/.bashrc`:
 
 ```shell
 cat src/install_scripts/bashrc.linux >> ~/.bashrc
@@ -41,7 +41,7 @@ source ~/.bashrc
 
 ## Install Optional Dependencies [ optional ]
 
-If needed, follow these [instructions](/omichel/webots/wiki/Linux-Optional-Dependencies) to install optional dependencies.
+If needed, follow these [instructions](/cyberbotics/webots/wiki/Linux-Optional-Dependencies) to install optional dependencies.
 
 ## Build Webots
 

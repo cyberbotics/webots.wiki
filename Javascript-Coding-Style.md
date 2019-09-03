@@ -29,4 +29,4 @@ Use [ES6](es6-features.org) features in the code. For example:
 
 #### #CS405 Use ESLint linter (atom package: linter-eslint)
 
-All the errors reported by ESLint based on the https://github.com/omichel/webots/blob/master/.eslintrc.json configuration file should be fixed. Warnings may be accepted.
+All the errors reported by ESLint based on the https://github.com/cyberbotics/webots/blob/master/.eslintrc.json configuration file should be fixed. Warnings may be accepted.

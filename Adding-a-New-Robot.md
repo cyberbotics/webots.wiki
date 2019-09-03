@@ -80,16 +80,16 @@ The C / C++ and Java controllers should have a Makefile.
 This Makefile should be called by the parent Makefile(s).
 For example, to build 
 
-1. https://github.com/omichel/webots/blob/master/projects/robots/gctronic/e-puck/controllers/e-puck/Makefile
-2. https://github.com/omichel/webots/blob/master/projects/robots/gctronic/e-puck/controllers/Makefile
-3. https://github.com/omichel/webots/blob/master/projects/robots/Makefile
+1. https://github.com/cyberbotics/webots/blob/master/projects/robots/gctronic/e-puck/controllers/e-puck/Makefile
+2. https://github.com/cyberbotics/webots/blob/master/projects/robots/gctronic/e-puck/controllers/Makefile
+3. https://github.com/cyberbotics/webots/blob/master/projects/robots/Makefile
 
 ## Documentation
 
 It's required to write a documentation page for the robot.
 
 Please refer to this documentation to know more about the Webots documentation system:
-https://github.com/omichel/webots/tree/master/docs
+https://github.com/cyberbotics/webots/tree/master/docs
 
 Files to be created/updated:
 
@@ -117,10 +117,10 @@ $WEBOTS_HOME/change_logs/ChangeLog.html
 
 Icon studio may help to create the required icon and documentation screenshots.
 Please refer to the related documentation:
-https://github.com/omichel/webots/tree/master/scripts/icon_studio
+https://github.com/cyberbotics/webots/tree/master/scripts/icon_studio
 
 ### Web Component Studio
 
 Web Component Studio is required to create the required 3D component of documentation:
 Please refer to the related documentation:
-https://github.com/omichel/webots/tree/develop/scripts/web_component_studio
+https://github.com/cyberbotics/webots/tree/develop/scripts/web_component_studio

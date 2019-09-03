@@ -13,14 +13,14 @@
       - Report overall release status to the whole team.
       - Re-assign remaining issues depending on progress.
 1. Write a blog post announcing the new release, see this [example](https://cyberbotics.com/doc/blog/Webots-2019-a-release), the newsletter and twitter/Discord/etc. announcement.
-2. Make sure that all the [remaining issues](https://github.com/omichel/webots/issues) corresponding to the release milestone are well sorted according to these rules:
+2. Make sure that all the [remaining issues](https://github.com/cyberbotics/webots/issues) corresponding to the release milestone are well sorted according to these rules:
     - Regressions and other important issues such as crashes should be fixed for the next release.
     - Depending on the urgency to release, eventually postpone the other issues and create new milestones.
 3. Update all the worlds using `src/packaging/update_all_worlds.py`.
 4. Make sure no released worlds produce unwanted warning by running the `tests/manual_tests/test_worlds_warnings.py` script (may take a long time).
 5. @omichel: Reset the [QA test](https://www.cyberbotics.com/task_manager/quality_assurance.php):
 6. **while (issues are reported)**
-    1. Fix every [remaining issues](https://github.com/omichel/webots/issues) having the corresponding milestone (eventually postpone the resolution of minor and the non-regressions issues)
+    1. Fix every [remaining issues](https://github.com/cyberbotics/webots/issues) having the corresponding milestone (eventually postpone the resolution of minor and the non-regressions issues)
     2. Sort ChangeLog entries in order of importance.
     3. Create and merge a PR:
         - to regenerate the automatically generated files (doc and translation files)

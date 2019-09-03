@@ -51,7 +51,7 @@ feature-procedural-protos
 ``` shell
 # setup the git repository
 cd ~/develop
-git clone https://github.com/omichel/webots.git
+git clone https://github.com/cyberbotics/webots.git
 cd webots
 git submodule init
 
@@ -77,41 +77,41 @@ while (workingOnWebots) {
 
     git submodule update
   }
-  
+
   # Create a new feature branch
   git checkout -b <my-new-feature>
-  
+
   # verify the branches list
   if (required)
     git branch
-  
+
   # modify and commit files
   while (required) {
-  
+
     while (required) {
       -> modify files
       git diff [<modified-files>]
       git status
     }
-    
+
     # added files to the stage
     git add [<modified-files>]
-    
+
     # monitor the already committed files
     if (required)
       git diff --staged [<modified-files>]
-    
+
     # commit files
     # note: commits are local
     git commit [<modified-files>] -m "<My detailed comment>"
-    
+
     # push the branch on the remote repository if required
     if (someTimes or lastCommit) {
       git push origin <my-new-feature>
 
       -> Look through the modifications in the GitHub GUI
     }
-    
+
     # Create the Pull Request (PR)
     # this is can be done at an early development stage in order to open
     # the discussion with the colleagues, share a todo list and/or a description
@@ -178,7 +178,7 @@ while (workingOnWebots) {
             -> merge with origin/develop and fix conflicts
             -> create a PR that merges into 'develop'
           }
-            
+
           -> The developer has to thumb up (":+1:") to ask his colleagues for a review
           -> The reviewer has to comment or thumb up (":+1:") the PR
           -> Once two consecutive thumb up (":+1:") are issued, the develop can merge the PR
@@ -190,7 +190,7 @@ while (workingOnWebots) {
         if (wantToDelete) {
           # delete the remote branch (GitHub has also a button in the PR to do that)
           git push origin :<my-new-feature>
-          
+
           # Delete the the local branch
           git checkout develop
           git branch -d <my-new-feature> # use '-D' instead of '-d' to delete an un-merged branch
@@ -208,7 +208,7 @@ while (workingOnWebots) {
 ### submodules
 
 `doc` is a submodule (git repository `webots-doc`)
-`projects/robots/aldebaran` is a submodule (git repository `omichel/aldebaran`)
+`projects/robots/aldebaran` is a submodule (git repository `cyberbotics/aldebaran`)
 etc.
 
 These directory behave as a standalone git repository with their own branching/commit/push/etc. system.
