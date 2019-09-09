@@ -4,6 +4,9 @@ In addition, if you need to launch more extensive tests you can launch the follo
 ***
 
 ## Travis (Linux and macOS)
+
+To start manually the tests, go to [travis](https://travis-ci.com/), login and click on "More options / Trigger Build" menu item. 
+
 Each test include the previous ones, except if the keyword ends with `_only`.
 
 ### Source Tests (Linux with Python 3.7)
