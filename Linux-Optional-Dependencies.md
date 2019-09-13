@@ -1,9 +1,9 @@
 ## Java
 
-To build the JAVA API you will need to install either `openjdk-8-jdk` or `sun-java8-jdk`:
+To build the JAVA API you will need to install `openjdk-11-jdk`:
 
 ```bash
-sudo apt install openjdk-8-jdk
+sudo apt install openjdk-11-jdk
 ```
 
 ### Node.js
