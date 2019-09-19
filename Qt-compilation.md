@@ -47,7 +47,7 @@ wget https://download.qt.io/official_releases/qt/5.11/5.11.2/submodules/qtbase-e
 tar xf qtbase-everywhere-src-5.11.2.tar.xz
 rm qtbase-everywhere-src-5.11.2.tar.xz
 cd qtbase-everywhere-src-5.11.2
-./configure -release -opensource -dbus -nomake tools -nomake examples -nomake tests -icu -qt-xcb -system-libjpeg
+./configure -release -opensource -dbus -disable-eglfs -nomake tools -nomake examples -nomake tests -icu -qt-xcb -system-libjpeg
 make
 cp plugins/imageformats/libqjpeg.so ~/Qt5.11.2/5.11.2/gcc_64/plugins/imageformats
 ```
