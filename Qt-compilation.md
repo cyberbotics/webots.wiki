@@ -73,7 +73,7 @@ cd ~/webots/src/install_scripts
 ./qt_linux_installer.sh
 ```
 
-## Sample Configure Setting to Compile Qt from Sources
+## Sample Configure Setting to Compile Qt from the Sources
 
 ```
 ./configure -release -opensource -dbus -nomake examples -nomake tests -icu -qt-xcb -cups -system-libjpeg
