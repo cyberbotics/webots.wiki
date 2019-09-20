@@ -6,7 +6,9 @@ On Windows, Qt is provided as a MSYS2 pacman package and is automatically instal
 
 # Linux
 
-### Download and Install Qt 5.13.1 with QtWebEngine
+## Qt 5.13.1 Pre-compiled binaries
+
+### Download and Install Qt 5.13.1 binaries including QtWebEngine
 
 Download http://download.qt.io/official_releases/qt/5.13/5.13.1/qt-opensource-linux-x64-5.13.1.run and run it:
 ```
@@ -23,22 +25,15 @@ Install Qt in `$(HOME)/Qt5.13.1`(default directory) with at least these items se
 | | - Qt WebEngine
 ```
 
-### Install and Create the Precompiled Package
+### Modules Recompilation
 
-```bash
-cd ~/webots/src/install_scripts
-./qt_linux_installer.sh
-```
-
-## Optional Modules Recompilation
-
-These are optional recompilation of some Qt modules to improve performance or fix temporary bugs. In order to recompile these modules, the following packages need to be installed:
+We should recompile some Qt modules to improve performance or fix temporary bugs. In order to recompile these modules, the following packages need to be installed:
 ```
 sudo apt-get update
 sudo apt-get install libdbus-1-dev libglu1-mesa-dev libegl1-mesa-dev libx11-xcb-dev libfreetype6-dev libcups2-dev gperf libnss3-dev libxcomposite-dev libxcursor-dev libxi-dev libxtst-dev bison flex libxrandr-dev libxkbcommon-x11-dev
 ```
 
-### Compile libqjpeg with System libjpeg
+#### Compile libqjpeg with System libjpeg
 
 Recompiling the liqjpeg plugin will faster JPEG compression:
 ```
@@ -51,7 +46,9 @@ cd qtbase-everywhere-src-5.13.1
 make
 cp plugins/imageformats/libqjpeg.so ~/Qt5.13.1/5.13.1/gcc_64/plugins/imageformats
 ```
-### Patch and Recompile QWebSockets
+
+#### Patch and Recompile QWebSockets
+
 QWebSockets 5.13.1 (and earlier) has a bug which breaks SSL connections from Firefox and Edge: https://bugreports.qt.io/browse/QTBUG-57665. To fix it, we need to patch and recompile the Qt websocket library.
 
 Download the qtwebsockets module:
@@ -67,6 +64,13 @@ export PATH=$QT5DIR/bin:$PATH
 qmake
 make
 make install
+```
+
+### Install and Create the Qt Package for Webots
+
+```bash
+cd ~/webots/src/install_scripts
+./qt_linux_installer.sh
 ```
 
 ## Sample Configure Setting to Compile Qt from Sources
