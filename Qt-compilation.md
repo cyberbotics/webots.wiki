@@ -69,9 +69,6 @@ make
 make install
 ```
 
-
-In order to avoid using system libwebp* libraries available on the system and that won't be compatible from the libraries on Ubuntu 18.04, it is better to uninstall libwep5 before configuring and compiling the QtWebEngine module. 
-
 ## Sample Configure Setting to Compile Qt from Sources
 
 ```
