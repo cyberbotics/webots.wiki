@@ -52,7 +52,7 @@ export AUDIODEV=null
 export DEBIAN_FRONTEND=noninteractive
 export DISPLAY=:99
 export LIBGL_ALWAYS_SOFTWARE=true
-export WEBOTS_HOME=/home
+export WEBOTS_HOME=/home/webots
 Xvfb :99 -screen 0 1024x768x16 &
 cd webots
 make debug
