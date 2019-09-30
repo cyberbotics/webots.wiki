@@ -34,7 +34,7 @@ hotfix: for a urgent enhancement/fix/doc/feature fix
 fix: for a bug fix
 doc: for a new documentation work
 feature: for a new feature
-enhancement: for an enhancement which is not a fix or a feature (typically a code refactor)
+enhancement: not a fix nor a feature (typically a code refactor)
 update: for an update (cache files or release version for example)
 cleanup: for removing unused files, comments, etc.
 ```
@@ -67,7 +67,7 @@ while (workingOnWebots) {
 
     git submodule update
   } else {
-    # Develop new features, changes that break the binary compatibility, large code refactoring, etc.
+    # New features, changes breaking binary compatibility, code refactoring, etc.
     # Enter in the develop branch
     git checkout develop
 
@@ -125,13 +125,14 @@ while (workingOnWebots) {
     }
 
     if (lastCommit) {
-      -> If the github "Merge" button is unavailable because GitHub detected a merge conflict,
-         the developer should fix it:
+      -> If the github "Merge" button is unavailable because GitHub detected
+         a merge conflict, the developer should fix it:
       if (mergeButtonDisabled)
         continue
       -> The developer should check by how many commits his branch is behind the develop
-         (displayed as "behind" on the GitHub branches page) and evaluate the risk of bugs arising
-         from possible logic conflicts (as opposed to merge conflicts which are well managed by GitHub ).
+         (displayed as "behind" on the GitHub branches page) and evaluate the risk of
+         bugs arising from possible logic conflicts (as opposed to merge conflicts which
+         are well managed by GitHub ).
       if (developerUnsureAboutPossibleLogicConflict) {
         -> The developer should merge the current develop with his branch:
         git merge origin/develop
