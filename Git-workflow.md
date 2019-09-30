@@ -113,8 +113,8 @@ while (workingOnWebots) {
     }
 
     # Create the Pull Request (PR)
-    # this is can be done at an early development stage in order to open
-    # the discussion with the colleagues, share a todo list and/or a description
+    # this is can be done at an early development stage in order to open the
+    # discussion with the colleagues, share a todo list and/or a description
     # of the aims. In such a case, the PR should be opened as a draft PR.
     if (someTimes or lastCommit) {
       -> From the GitHub GUI: find the "Compare and Pull Request" button
@@ -129,15 +129,15 @@ while (workingOnWebots) {
          a merge conflict, the developer should fix it:
       if (mergeButtonDisabled)
         continue
-      -> The developer should check by how many commits his branch is behind the develop
-         (displayed as "behind" on the GitHub branches page) and evaluate the risk of
-         bugs arising from possible logic conflicts (as opposed to merge conflicts which
-         are well managed by GitHub ).
+      -> The developer should check by how many commits her branch is behind the
+         develop (displayed as "behind" on the GitHub branches page) and evaluate
+         the risk of bugs arising from possible logic conflicts (as opposed to merge
+         conflicts which are well managed by GitHub ).
       if (developerUnsureAboutPossibleLogicConflict) {
-        -> The developer should merge the current develop with his branch:
+        -> The developer should merge the current develop with her branch:
         git merge origin/develop
         git push origin <my-new-feature>
-        -> and test his code again, if the test fails, he should not rise the thumb up and fix the problems.
+        -> and test her code again, if the test fails, she should fix the problems.
         if (testFail)
           continue
       }
@@ -150,23 +150,27 @@ while (workingOnWebots) {
 
       if (importantChanges) {
         launch a Travis unit test manually from https://travis-ci.com:
-        - More options -> Trigger build -> Select branch -> Type "travis_unit" in the CUSTOM COMMIT MESSAGE field.
+        - More options -> Trigger build -> Select branch -> Type "travis_unit" in
+          the CUSTOM COMMIT MESSAGE field.
       }
 
-      -> The developer can thumb up (":+1:") himself the PR to indicate to his colleagues
+      -> The developer can thumb up (":+1:") himself the PR to indicate to her colleagues
          the PR is complete and ready for review.
-      -> If a travis_unit test was launched, the developer should add a ":heavy_check_mark:" ✔️
-         next to the thumb up 👍 to mean that the unit_test passed successfully. 
+      -> If a travis_unit test was launched, the developer should add a ✔️
+         ":heavy_check_mark:" next to the thumb up 👍 to mean that the unit_test
+         passed successfully. 
       -> The reviewer has to post a review icon (":eyes:") when he starts the review
          (to avoid that multiple developers review at the same time).
-      -> Then, he can review the PR and comment or thumb up.
+      -> Then, she can review the PR and comment or thumb up.
       -> When the last comments include 2 thumb up (":+1:") and without any other text
          except for review icons, then, the PR can be merged.
-      -> Alternatively, if the developer needs a specific reviewer or more than one reviewer,
-         he can add this information after the thumb up, e.g.,
+      -> Alternatively, if the developer needs a specific reviewer or more than one
+         reviewer, she can add this information after the thumb up, e.g.,
          :+1: 2 -> means "I need that two people review this critical PR"
-         :+1: @omichel -> means "I need that @omichel review this PR as he is knowledgeable on this topic"
-         :+1: @fabienrohrer + 1 -> means "I need that @fabienrohrer and 1 other developer review this PR"
+         :+1: @omichel -> means "I need that @omichel review this PR as he is knowledgeable
+              on this topic"
+         :+1: @fabienrohrer + 1 -> means "I need that @fabienrohrer and 1 other developer
+              review this PR"
          In such cases, 3 or more thumbs are needed so that the PR can be merged.
       if (the PR can be merged) {
         # The developer has the responsibility to accept/delete the remote/local branches
@@ -174,8 +178,10 @@ while (workingOnWebots) {
 
         if (hotfix) {
           # update develop branch
-          -> open a new PR from GitHub GUI (green button in 'Code' or 'Pull Request' page) to merge origin/revision into origin/develop
-          -> set 'base' to 'develop' and 'compare' to 'revision' before pressing the 'Create Pull Request' button
+          -> open a new PR from GitHub GUI (green button in 'Code' or 'Pull Request' page)
+             to merge origin/revision into origin/develop
+          -> set 'base' to 'develop' and 'compare' to 'revision' before pressing the
+             'Create Pull Request' button
           if (mergeButtonDisabled) {
             -> The developer has to close or abort the creation of this second PR
             -> create a new branch <merge-revision-into-develop> based on the 'develop' branch
@@ -183,7 +189,7 @@ while (workingOnWebots) {
             -> create a PR that merges into 'develop'
           }
 
-          -> The developer has to thumb up (":+1:") to ask his colleagues for a review
+          -> The developer has to thumb up (":+1:") to ask her colleagues for a review
           -> The reviewer has to comment or thumb up (":+1:") the PR
           -> Once two consecutive thumb up (":+1:") are issued, the develop can merge the PR
 
@@ -241,8 +247,8 @@ Get locally an existing remote branch:
 
 ``` shell
 git fetch origin
-git branch <his-new-branch> origin/<his-new-branch>
-git checkout <his-new-branch>
+git branch <her-new-branch> origin/<his-new-branch>
+git checkout <her-new-branch>
 -> apply the regular workflow
 ```
 
