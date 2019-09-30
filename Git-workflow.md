@@ -115,7 +115,7 @@ while (workingOnWebots) {
     # Create the Pull Request (PR)
     # this is can be done at an early development stage in order to open
     # the discussion with the colleagues, share a todo list and/or a description
-    # of the aims
+    # of the aims. In such a case, the PR should be opened as a draft PR.
     if (someTimes or lastCommit) {
       -> From the GitHub GUI: find the "Compare and Pull Request" button
       if (hotfix)
@@ -123,10 +123,6 @@ while (workingOnWebots) {
       else
         put origin/<my-new-feature> into origin/develop    
     }
-
-    # ask for a Jenkins test suite launch
-    if (someTimes)
-      -> Comment "test me" in the PR, and wait for the result
 
     if (lastCommit) {
       -> If the github "Merge" button is unavailable because GitHub detected a merge conflict,
@@ -151,8 +147,15 @@ while (workingOnWebots) {
           continue
       }
 
+      if (importantChanges) {
+        launch a Travis unit test manually from https://travis-ci.com:
+        - More options -> Trigger build -> Select branch -> Type "travis_unit" in the CUSTOM COMMIT MESSAGE field.
+      }
+
       -> The developer can thumb up (":+1:") himself the PR to indicate to his colleagues
          the PR is complete and ready for review.
+      -> If a travis_unit test was launched, the developer should add a ":heavy_check_mark:" ✔️
+         next to the thumb up 👍 to mean that the unit_test passed successfully. 
       -> The reviewer has to post a review icon (":eyes:") when he starts the review
          (to avoid that multiple developers review at the same time).
       -> Then, he can review the PR and comment or thumb up.
