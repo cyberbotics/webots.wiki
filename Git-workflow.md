@@ -154,8 +154,8 @@ while (workingOnWebots) {
           the CUSTOM COMMIT MESSAGE field.
       }
 
-      -> The developer can thumb up (":+1:") himself the PR to indicate to her colleagues
-         the PR is complete and ready for review.
+      -> The developer can thumb up (":+1:") himself the PR to indicate to her
+         colleagues the PR is complete and ready for review.
       -> If a travis_unit test was launched, the developer should add a ✔️
          ":heavy_check_mark:" next to the thumb up 👍 to mean that the unit_test
          passed successfully. 
@@ -167,34 +167,39 @@ while (workingOnWebots) {
       -> Alternatively, if the developer needs a specific reviewer or more than one
          reviewer, she can add this information after the thumb up, e.g.,
          :+1: 2 -> means "I need that two people review this critical PR"
-         :+1: @omichel -> means "I need that @omichel review this PR as he is knowledgeable
-              on this topic"
-         :+1: @fabienrohrer + 1 -> means "I need that @fabienrohrer and 1 other developer
-              review this PR"
+         :+1: @omichel -> means "I need that @omichel review this PR as he is
+              knowledgeable on this topic"
+         :+1: @fabienrohrer + 1 -> means "I need that @fabienrohrer and 1 other
+              developer review this PR"
          In such cases, 3 or more thumbs are needed so that the PR can be merged.
       if (the PR can be merged) {
-        # The developer has the responsibility to accept/delete the remote/local branches
+        # The developer has the responsibility to accept/delete the remote/local
+          branches
         # The developer accepts the PR from the GitHub GUI
 
         if (hotfix) {
           # update develop branch
-          -> open a new PR from GitHub GUI (green button in 'Code' or 'Pull Request' page)
-             to merge origin/revision into origin/develop
-          -> set 'base' to 'develop' and 'compare' to 'revision' before pressing the
-             'Create Pull Request' button
+          -> open a new PR from GitHub GUI (green button in 'Code' or
+             'Pull Request' page) to merge origin/revision into origin/develop
+          -> set 'base' to 'develop' and 'compare' to 'revision' before pressing
+             the 'Create Pull Request' button
           if (mergeButtonDisabled) {
             -> The developer has to close or abort the creation of this second PR
-            -> create a new branch <merge-revision-into-develop> based on the 'develop' branch
+            -> create a new branch <merge-revision-into-develop> based on the
+               'develop' branch
             -> merge with origin/develop and fix conflicts
             -> create a PR that merges into 'develop'
           }
 
-          -> The developer has to thumb up (":+1:") to ask her colleagues for a review
+          -> The developer has to thumb up (":+1:") to ask her colleagues for a
+             review
           -> The reviewer has to comment or thumb up (":+1:") the PR
-          -> Once two consecutive thumb up (":+1:") are issued, the develop can merge the PR
+          -> Once two consecutive thumb up (":+1:") are issued, the develop can
+             merge the PR
 
           if (newBranchWasCreated)
-            -> The developer has to close and delete the <merge-revision-into-develop> branch
+            -> The developer has to close and delete the
+               <merge-revision-into-develop> branch
         }
 
         if (wantToDelete) {
@@ -203,7 +208,8 @@ while (workingOnWebots) {
 
           # Delete the the local branch
           git checkout develop
-          git branch -d <my-new-feature> # use '-D' instead of '-d' to delete an un-merged branch
+          git branch -d <my-new-feature> # use '-D' instead of '-d' to delete an
+                                         # un-merged branch
           break
         }
       }
