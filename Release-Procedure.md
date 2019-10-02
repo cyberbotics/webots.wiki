@@ -26,8 +26,7 @@
         - to regenerate the automatically generated files (doc and translation files)
         - to update the release date in the change log
         - [optional]: run src/bin/new_version_file_headers.sh to make sure that all the WBT, WBO, and PROTO headers are up-to-date with the current version
-        - [optional]: run src/bin/upload_doc_files_to_ftp.sh to update the files needed for the web documentation
-        - [optional]: run https://github.com/omichel/cyberbotics/blob/master/bin/upload_wwi_files_to_ftp.sh with the current major version as argument to update the files needed for the web simulation.
+        - [optional]: run https://github.com/omichel/cyberbotics/blob/master/bin/upload_wwi_files_to_ftp.sh with the current major version as argument to update the files needed for the web simulation
     4. Create the package (cf. section below) and share it with testers.
     5. Perform the QA test preferably on a clean computer.
 
