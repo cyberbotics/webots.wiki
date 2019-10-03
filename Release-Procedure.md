@@ -63,7 +63,7 @@ make distrib -jX
 
 1. Switch the Github tag from `draft` to `release`.
 2. Close the corresponding Github milestone.
-3. Announce the release on Twitter/Discord.
+3. Announce the release on Twitter/Discord/LinkedIn
 4. Announce the release privately to the users waiting for it.
 5. Update Wikipedia (at least the release): https://en.wikipedia.org/wiki/Webots
 
