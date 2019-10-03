@@ -61,10 +61,11 @@ make distrib -jX
 
 # Post-release tasks
 
-1. Close the corresponding Github milestone
-2. Announce the release on Twitter/Discord.
-3. Announce the release privately to the users waiting for it
-4. Update Wikipedia (at least the release): https://en.wikipedia.org/wiki/Webots
+1. Switch the Github tag from `draft` to `release`.
+2. Close the corresponding Github milestone.
+3. Announce the release on Twitter/Discord.
+4. Announce the release privately to the users waiting for it.
+5. Update Wikipedia (at least the release): https://en.wikipedia.org/wiki/Webots
 
 Supplementary tasks in case of a In case of a major release:
 1. Announce the release on the robotics-worldwide and euron-dist mailing lists.
