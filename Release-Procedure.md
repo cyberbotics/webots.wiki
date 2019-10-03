@@ -32,9 +32,8 @@
 
 ## Create the package
 
-Merge the release branch with master branch.
-
-Create a tag with the last commit on the Webots repository. Example:
+First clear the Travis cache for all branches: https://travis-ci.com/cyberbotics/webots/caches
+Then, create a tag with the last commit on the Webots repository. Example:
 ```
 cd ~/develop/webots
 git checkout master
@@ -60,9 +59,10 @@ make distrib -jX
 
 # Post-release tasks
 
-1. Close the corresponding Github milestone
-2. Announce the release on the blog.
-3. Announce the release on Twitter/Discord.
-4. Announce the release (if major release) on the robotics-worldwide and euron-dist mailing lists.
-5. Announce the release privately to the users waiting for it
-6. Update Wikipedia (at least the release): https://en.wikipedia.org/wiki/Webots
+1. Merge the release branch with master branch
+2. Close the corresponding Github milestone
+3. Announce the release on the blog.
+4. Announce the release on Twitter/Discord.
+5. Announce the release (if major release) on the robotics-worldwide and euron-dist mailing lists.
+6. Announce the release privately to the users waiting for it
+7. Update Wikipedia (at least the release): https://en.wikipedia.org/wiki/Webots
