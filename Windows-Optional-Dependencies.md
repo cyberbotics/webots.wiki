@@ -15,9 +15,9 @@ Alternatively, you can install all of them from the following script:
 ./src/install_scripts/msys64_installer.sh --all
 ```
 
-## nodejs
+## Node.js
 
-`nodejs` is needed to create `webots.min.js`. It can be installed from the following script:
+Node.js is needed to create `webots.min.js`. It can be installed from the following script:
 ``` shell
 ./src/install_scripts/nodejs_windows_installer.sh
 ```
