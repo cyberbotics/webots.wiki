@@ -15,13 +15,6 @@ Alternatively, you can install all of them from the following script:
 ./src/install_scripts/msys64_installer.sh --all
 ```
 
-## Node.js
-
-Node.js is needed to create `webots.min.js`. It can be installed from the following script:
-``` shell
-./src/install_scripts/nodejs_windows_installer.sh
-```
-
 ## Test and Debugging packages
 
 Some extra msys64 packages are useful to contribute to the development:
@@ -74,17 +67,12 @@ This is needed only if you want to compile and run Webots Java controllers.
 
 Install the 64-bit version of the Java SE 8 Development Kit (JDK) from the [oracle web site](https://www.oracle.com/technetwork/java/javase/downloads/index.html) (assuming version 1.8.0_181). Then, you should update your `~/.bash_profile` file to set the `JAVA_HOME` appropriately.
 
-## Microsoft Visual C++
+## Node.js
 
-This is needed only if you want to compile robot controllers with Visual C++, including [naoqisim](https://github.com/cyberbotics/naoqisim).
-
-Install Microsoft Visual C++ 2010 Express from http://microsoft-visual-cpp-express.soft32.com (I could not find it from Microsoft web site) in order to generate Microsoft Visual C++ .lib files and compile Webots robot controllers with Microsoft Visual C++. The 2010 version is required if you want to compile the [naoqisim](https://github.com/cyberbotics/naoqisim) controller as it has dependencies on this version. You should also update your `~/.bash_profile` file to set the `VISUAL_STUDIO_PATH` appropriately.
-
-## MATLAB
-
-This is needed only if you want to program robots using MATLAB.
-
-Install the latest version of MATLAB and update your `~/.bash_profile` file to set the `MATLAB_HOME` appropriately.
+Node.js is needed to create `webots.min.js`. It can be installed from the following script:
+``` shell
+./src/install_scripts/nodejs_windows_installer.sh
+```
 
 ## InnoSetup
 
@@ -102,6 +90,18 @@ This is needed only if you don't already have a good source code editor installe
 Also, it is very helpful to use Atom to hack Webots because the Webots development environment has a number of tools and goodies specific to Atom.
 
 Get it from [here](https://atom.io/).
+
+## Microsoft Visual C++
+
+This is needed only if you want to compile robot controllers with Visual C++, including [naoqisim](https://github.com/cyberbotics/naoqisim).
+
+Install Microsoft Visual C++ 2010 Express from http://microsoft-visual-cpp-express.soft32.com (I could not find it from Microsoft web site) in order to generate Microsoft Visual C++ .lib files and compile Webots robot controllers with Microsoft Visual C++. The 2010 version is required if you want to compile the [naoqisim](https://github.com/cyberbotics/naoqisim) controller as it has dependencies on this version. You should also update your `~/.bash_profile` file to set the `VISUAL_STUDIO_PATH` appropriately.
+
+## MATLAB
+
+This is needed only if you want to program robots using MATLAB.
+
+Install the latest version of MATLAB and update your `~/.bash_profile` file to set the `MATLAB_HOME` appropriately.
 
 ## Update MSYS64 packages
 
