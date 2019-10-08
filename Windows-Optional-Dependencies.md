@@ -7,13 +7,19 @@ Some extra msys64 packages may be useful:
 - `mingw-w64-x86_64-opencv` is needed to compile the OpenCV howto demo.
 - `cmake` is needed to compile the Thymio II dashel library and associated controller.
 - `mingw-w64-i686-gcc`, `mingw-w64-i686-libtiff` and `mingw-w64-i686-libpng` are needed to recompile the 32 bit version of Controller.dll (used by SoftBank [naoqisim](https://github.com/cyberbotics/naoqisim) controller).
-- `mingw-w64-x86_64-nodejs` is needed to create `webots.min.js`.
 
 These packages may be installed individually with the `pacman -S <package_name>` command line.
 Alternatively, you can install all of them from the following script:
 
 ``` shell
 ./src/install_scripts/msys64_installer.sh --all
+```
+
+## nodejs
+
+`nodejs` is needed to create `webots.min.js`. It can be installed from the following script:
+``` shell
+./src/install_scripts/nodejs_windows_installer.sh
 ```
 
 ## Test and Debugging packages
