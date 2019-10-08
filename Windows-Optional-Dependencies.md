@@ -90,7 +90,11 @@ Install the latest version of MATLAB and update your `~/.bash_profile` file to s
 
 This is needed only if you want to create a Webots binary setup package for distribution on Windows.
 
-Install InnoSetup version 6.0.2 or later from http://www.jrsoftware.org/isdl.php
+Install InnoSetup version 6.0.2 or later from http://www.jrsoftware.org/isdl.php or from this script:
+
+``` shell
+./src/install_scripts/inno_setup_installer.sh
+```
 
 ## Atom
 
