@@ -1,51 +1,52 @@
 ## Installation of the Webots Development Environment:
 
-* [Windows](/cyberbotics/webots/wiki/Windows-installation/)
-  * [Optional Dependencies](/cyberbotics/webots/wiki/Windows-Optional-Dependencies/)
-* [Linux](/cyberbotics/webots/wiki/Linux-installation/)
-  * [Optional Dependencies](/cyberbotics/webots/wiki/Linux-Optional-Dependencies)
-* [macOS](/cyberbotics/webots/wiki/macOS-installation/)
-  * [Optional Dependencies](/cyberbotics/webots/wiki/macOS-Optional-Dependencies)
+- [Windows](/cyberbotics/webots/wiki/Windows-installation/)
+  - [Optional Dependencies](/cyberbotics/webots/wiki/Windows-Optional-Dependencies/)
+- [Linux](/cyberbotics/webots/wiki/Linux-installation/)
+  - [Optional Dependencies](/cyberbotics/webots/wiki/Linux-Optional-Dependencies)
+- [macOS](/cyberbotics/webots/wiki/macOS-installation/)
+  - [Optional Dependencies](/cyberbotics/webots/wiki/macOS-Optional-Dependencies)
 
 ## Development Guidelines
 
-* [Git Workflow](/cyberbotics/webots/wiki/Git-workflow/)
-* [Coding Style](/cyberbotics/webots/wiki/Coding-Style/)
-  * [Python](/cyberbotics/webots/wiki/Python-Coding-Style/)
-  * [C](/cyberbotics/webots/wiki/C-Coding-Style/)
-  * [C++](/cyberbotics/webots/wiki/CPP-Coding-Style/)
-  * [Javascript](/cyberbotics/webots/wiki/Javascript-Coding-Style/)
-  * HTML: Use the [w3school HTML5 syntax](http://www.w3schools.com/html/html5_syntax.asp).
-  * Lua: Use the [Lua Style Guide](http://lua-users.org/wiki/LuaStyleGuide).
-* [Continuous Integration](/cyberbotics/webots/wiki/Continuous-Integration)
-* [Adding New Node and API Function](/cyberbotics/webots/wiki/Adding-New-Node-and-API-Function/)
-* [Adding New Robot](/cyberbotics/webots/wiki/Adding-a-New-Robot/)
-* [PROTO Creation](/cyberbotics/webots/wiki/PROTO-creation/)
-* [3D Modelling & Material Design: A Tutorial](/cyberbotics/webots/wiki/3D-Modelling-&-Material-Design:-A-Tutorial)
-* [Release Procedure](/cyberbotics/webots/wiki/Release-Procedure)
+- [Git Workflow](/cyberbotics/webots/wiki/Git-workflow/)
+- [Coding Style](/cyberbotics/webots/wiki/Coding-Style/)
+  - [Python](/cyberbotics/webots/wiki/Python-Coding-Style/)
+  - [C](/cyberbotics/webots/wiki/C-Coding-Style/)
+  - [C++](/cyberbotics/webots/wiki/CPP-Coding-Style/)
+  - [Javascript](/cyberbotics/webots/wiki/Javascript-Coding-Style/)
+  - HTML: Use the [w3school HTML5 syntax](http://www.w3schools.com/html/html5_syntax.asp).
+  - Lua: Use the [Lua Style Guide](http://lua-users.org/wiki/LuaStyleGuide).
+  - [PROTO](/cyberbotics/webots/wiki/PROTO/)
+- [Continuous Integration](/cyberbotics/webots/wiki/Continuous-Integration)
+- [Adding New Node and API Function](/cyberbotics/webots/wiki/Adding-New-Node-and-API-Function/)
+- [Adding New Robot](/cyberbotics/webots/wiki/Adding-a-New-Robot/)
+
+- [3D Modelling & Material Design: A Tutorial](/cyberbotics/webots/wiki/3D-Modelling-&-Material-Design:-A-Tutorial)
+- [Release Procedure](/cyberbotics/webots/wiki/Release-Procedure)
 
 ## Debugging Tools
 
-* [Valgrind](/cyberbotics/webots/wiki/Valgrind)
-* [apitrace](/cyberbotics/webots/wiki/apitrace)
-* [Docker](/cyberbotics/webots/wiki/Docker)
+- [Valgrind](/cyberbotics/webots/wiki/Valgrind)
+- [apitrace](/cyberbotics/webots/wiki/apitrace)
+- [Docker](/cyberbotics/webots/wiki/Docker)
 
 ## Technical Docs
 
-* [WREN Shadow Volumes](/cyberbotics/webots/wiki/WREN-Shadows-Volume)
-* **Dependency Compilation:** These dependencies are are automatically downloaded during the build process, these instruction are useful only in case you specifically need to rebuild them.
-  * [Assimp](/cyberbotics/webots/wiki/Assimp-compilation)
-  * [FreeType](/cyberbotics/webots/wiki/FreeType-compilation)
-  * [libssh & libzip](/cyberbotics/webots/wiki/libssh-&-libzip-compilation)
-  * [Lua](/cyberbotics/webots/wiki/Lua-compilation)
-  * [Lua gd](/cyberbotics/webots/wiki/Lua-gd-compilation)
-  * [Minimalist GLU](/cyberbotics/webots/wiki/Minimalist-GLU-compilation)
-  * [OIS](/cyberbotics/webots/wiki/OIS-compilation)
-  * [OpenAL](/cyberbotics/webots/wiki/OpenAL-compilation)
-  * [OpenCV](/cyberbotics/webots/wiki/OpenCV-Compilation)
-  * [OpenSSL](/cyberbotics/webots/wiki/OpenSSL-compilation)
-  * [Pico](/cyberbotics/webots/wiki/Pico-Compilation)
-  * [Qt](/cyberbotics/webots/wiki/Qt-compilation)
-  * [SUMO](/cyberbotics/webots/wiki/SUMO-compilation)
+- [WREN Shadow Volumes](/cyberbotics/webots/wiki/WREN-Shadows-Volume)
+- **Dependency Compilation:** These dependencies are are automatically downloaded during the build process, these instruction are useful only in case you specifically need to rebuild them.
+  - [Assimp](/cyberbotics/webots/wiki/Assimp-compilation)
+  - [FreeType](/cyberbotics/webots/wiki/FreeType-compilation)
+  - [libssh & libzip](/cyberbotics/webots/wiki/libssh-&-libzip-compilation)
+  - [Lua](/cyberbotics/webots/wiki/Lua-compilation)
+  - [Lua gd](/cyberbotics/webots/wiki/Lua-gd-compilation)
+  - [Minimalist GLU](/cyberbotics/webots/wiki/Minimalist-GLU-compilation)
+  - [OIS](/cyberbotics/webots/wiki/OIS-compilation)
+  - [OpenAL](/cyberbotics/webots/wiki/OpenAL-compilation)
+  - [OpenCV](/cyberbotics/webots/wiki/OpenCV-Compilation)
+  - [OpenSSL](/cyberbotics/webots/wiki/OpenSSL-compilation)
+  - [Pico](/cyberbotics/webots/wiki/Pico-Compilation)
+  - [Qt](/cyberbotics/webots/wiki/Qt-compilation)
+  - [SUMO](/cyberbotics/webots/wiki/SUMO-compilation)
 
  
