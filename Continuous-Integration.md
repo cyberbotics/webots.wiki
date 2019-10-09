@@ -63,7 +63,7 @@ make debug
 For Ubuntu 18.04 change the first two lines into:
 ```
 sudo docker run -it ubuntu:18.04 /bin/bash
-apt update && apt install -y openjdk-8-jdk git g++ cmake libusb-dev swig python2.7-dev libglu1-mesa-dev libglib2.0-dev libfreeimage-dev libfreetype6-dev libxml2-dev libzzip-0-13 libssh-gcrypt-dev libssl1.0-dev libboost-dev libjpeg8-dev libavcodec-extra libpci-dev libgd-dev libtiff5-dev libzip-dev python-pip libreadline-dev libassimp-dev libpng-dev ffmpeg python3.6-dev python3.7-dev npm
+apt update && apt install -y openjdk-8-jdk git g++ cmake libusb-dev swig python2.7-dev libglu1-mesa-dev libglib2.0-dev libfreeimage-dev libfreetype6-dev libxml2-dev libzzip-0-13 libssh-gcrypt-dev libssl1.0-dev libboost-dev libjpeg8-dev libavcodec-extra libpci-dev libgd-dev libtiff5-dev libzip-dev python-pip libreadline-dev libassimp-dev libpng-dev ffmpeg python3.6-dev python3.7-dev npm libxslt1-dev libssh-4 pbzip2
 ```
 ***
 
