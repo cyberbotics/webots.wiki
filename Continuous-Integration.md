@@ -7,34 +7,34 @@ In addition, if you need to launch more extensive tests you can launch the follo
 
 To start manually the tests, go to [travis](https://travis-ci.com/), login and click on "More options / Trigger Build" menu item. 
 
-Each test include the previous ones, except if the keyword ends with `_only`.
+Each test includes the previous ones, except if the keyword ends with `_only`.
 
-### Source Tests (Linux with Python 3.7)
+### Source Tests (Ubuntu 16.04 with Python 3.7)
 
 This test is always triggered, it contains all the tests in the following folders (applied only to the modified files):
   - https://github.com/cyberbotics/webots/tree/develop/docs/tests
   - https://github.com/cyberbotics/webots/tree/develop/tests
 
 
-### Source Tests Complete (Linux with Python 3.7, Linux with Python 2.7, macOS)
+### Source Tests Complete (Ubuntu 16.04 / 18.04 with Python 2.7 / 3.7, macOS)
 
 This test can be triggered by setting the commit message to `travis_sources` (or manually in travis with this key), it contains all the tests in the following folders (applied on all the files of the repository):
   - https://github.com/cyberbotics/webots/tree/develop/docs/tests
   - https://github.com/cyberbotics/webots/tree/develop/tests
 
-### Unit Tests (Linux only)
+### Unit Tests (Ubuntu 16.04 with Python 3.7)
 
 This test can be triggered by setting the commit message to `travis_unit` or `travis_unit_only` (or manually in travis with this key), it tests:
   - The complete compilation (`make debug` mode).
   - The test suite (except the `speaker` test).
   - The ros compilation and complete test.
 
-### Distribution Test (Linux and macOS)
+### Distribution Test (Ubuntu 16.04 / 18.04 with Python 2.7 / 3.7, macOS)
 
 This test can be triggered by setting the commit message to `travis_distrib` or `travis_distrib_only` (or manually in travis with this key), it tests:
   - The creation of the package (complete compilation in `make distrib` mode).
 
-### Create a Draft Release (Linux and macOS)
+### Create a Draft Release (LUbuntu 16.04 / 18.04 with Python 2.7 / 3.7, macOS)
 
 It is possible to create a draft release from any branch by tagging the desired commit (see the [release procedure](/cyberbotics/webots/wiki/Release-Procedure#create-the-package) for more information).
 
