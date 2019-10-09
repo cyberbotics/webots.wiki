@@ -60,6 +60,11 @@ git submodule update
 make debug
 ```
 
+For Ubuntu 16.04 change the first lines to:
+```
+sudo docker run -it ubuntu:16.04 /bin/bash
+apt update && apt install -y openjdk-8-jdk git g++ cmake libusb-dev swig python2.7-dev libglu1-mesa-dev libglib2.0-dev libfreeimage-dev libfreetype6-dev libxml2-dev libzzip-0-13 libssl1.0-dev libboost-dev libjpeg8-dev libavcodec-extra libpci-dev libgd-dev libtiff5-dev libssh-dev libzip-dev python-pip libreadline-dev libassimp-dev libpng-dev ffmpeg python3.6-dev python3.7-dev npm
+```
 ***
 
 ## AppVeyor (Windows)
