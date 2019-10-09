@@ -16,9 +16,9 @@
   * [Javascript](/cyberbotics/webots/wiki/Javascript-Coding-Style/)
   * [HTML](http://www.w3schools.com/html/html5_syntax.asp)
   * [Lua](http://lua-users.org/wiki/LuaStyleGuide)
+  * [PROTO](/cyberbotics/webots/wiki/PROTO/)
 * [Continuous Integration](/cyberbotics/webots/wiki/Continuous-Integration)
 * [New Node and API Function](/cyberbotics/webots/wiki/Adding-New-Node-and-API-Function)
-* [PROTO creation](/cyberbotics/webots/wiki/PROTO-creation/)
 * [3D Modelling & Material Design](/cyberbotics/webots/wiki/3D-Modelling-&-Material-Design:-A-Tutorial)
 * [Release Procedure](/cyberbotics/webots/wiki/Release-Procedure)
 ***
