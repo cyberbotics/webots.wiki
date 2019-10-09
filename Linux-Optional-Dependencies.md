@@ -1,9 +1,15 @@
 ## Java
 
-To build the JAVA API you will need to install `openjdk-11-jdk`:
+To build the JAVA API you will need to install the Java Development Kit:
 
+&rarr; Ubuntu 18.04:
 ```bash
 sudo apt install openjdk-11-jdk
+```
+
+&rarr; Ubuntu 16.04:
+```bash
+sudo apt install openjdk-8-jdk
 ```
 
 ### Node.js
