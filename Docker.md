@@ -13,24 +13,6 @@ sudo docker run -it davidmansolino/webots:R2019b bash
 
 ## Create your own Image
 
-```
-sudo docker run -it ubuntu:16.04 /bin/bash
-
-export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64
-export AUDIODEV=null
-export DEBIAN_FRONTEND=noninteractive
-export DISPLAY=:99
-export LIBGL_ALWAYS_SOFTWARE=true
-export WEBOTS_HOME=/home/webots
-Xvfb :99 -screen 0 1024x768x16 &
-cd /home
-git clone https://github.com/cyberbotics/webots.git
-cd webots
-git submodule init
-git submodule update
-make debug
-```
-
 ### Start an Ubuntu 16.04/18.04 Docker Image in Bash Mode.
 
 A Ubuntu 16.04 image can be started with the following command (the image will be downloaded the first time):
