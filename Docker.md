@@ -40,7 +40,7 @@ make -jX
 
 ## Run Webots
 
-In order to run Webots you will need to start a virual screen and set a few environmental variables:
+In order to run Webots you will need to start a virtual screen and set a few environmental variables:
 ```
 Xvfb :99 -screen 0 1024x768x16 &
 export AUDIODEV=null
