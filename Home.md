@@ -21,7 +21,6 @@
 - [Continuous Integration](/cyberbotics/webots/wiki/Continuous-Integration)
 - [Adding New Node and API Function](/cyberbotics/webots/wiki/Adding-New-Node-and-API-Function/)
 - [Adding New Robot](/cyberbotics/webots/wiki/Adding-a-New-Robot/)
-
 - [3D Modelling & Material Design: A Tutorial](/cyberbotics/webots/wiki/3D-Modelling-&-Material-Design:-A-Tutorial)
 - [Release Procedure](/cyberbotics/webots/wiki/Release-Procedure)
 
