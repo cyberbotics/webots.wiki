@@ -30,8 +30,8 @@ On Ubuntu, `clang-format` 5.0 can be installed from APT and then you have to ins
 
 ```
 sudo apt remove clang-format clang-format-3.8  # if required
-sudo apt install clang-format-5.0
-sudo ln -s /usr/bin/clang-format-5.0 /usr/bin/clang-format
+sudo apt install clang-format-6.0
+sudo ln -s /usr/bin/clang-format-6.0 /usr/bin/clang-format
 ```
 
 On macOS, simply type:
