@@ -11,6 +11,8 @@ You can start an Ubuntu 16.04 image with all the Webots dependencies installed a
 sudo docker run -it cyberbotics/webots:R2019b-rev1 bash
 ```
 
+***
+
 ## Create your own Image
 
 ### Start an Ubuntu 16.04/18.04 Docker Image in Bash Mode.
@@ -63,6 +65,8 @@ Then login to the cyberbotics account and publish it:
 sudo docker login
 sudo docker push cyberbotics/webots:R2019b-rev1
 ```
+
+***
 
 ## Run Webots
 
