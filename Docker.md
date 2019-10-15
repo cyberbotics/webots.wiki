@@ -8,7 +8,7 @@ Follow the installation instructions here: https://docs.docker.com/install/
 
 You can start an Ubuntu 16.04 image with all the Webots dependencies installed and Webots cloned and compiled on the `R2019b` tag (the image will be downloaded the first time):
 ```
-sudo docker run -it davidmansolino/webots:R2019b bash
+sudo docker run -it cyberbotics/webots:R2019b-rev1 bash
 ```
 
 ## Create your own Image
