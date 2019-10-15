@@ -50,6 +50,20 @@ git submodule update
 make -jX
 ```
 
+### Publish the Image
+
+You have to commit the current docker container:
+```
+sudo docker commit CONTAINER cyberbotics/webots:R2019b-rev1
+# replace 'CONTAINER' by the ID of the container, you can get it with: 'sudo docker container ls'
+```
+
+Then login to the cyberbotics account and publish it:
+```
+sudo docker login
+sudo docker push cyberbotics/webots:R2019b-rev1
+```
+
 ## Run Webots
 
 In order to run Webots you will need to start a virtual screen and set a few environmental variables:
