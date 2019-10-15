@@ -34,6 +34,8 @@ sudo apt install clang-format-6.0
 sudo ln -s /usr/bin/clang-format-6.0 /usr/bin/clang-format
 ```
 
+It may be needed to patch atom beautify with this: https://github.com/Glavin001/atom-beautify/issues/2290
+
 On macOS, simply type:
 
 ```
