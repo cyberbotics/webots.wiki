@@ -20,9 +20,9 @@ Node.js npm is needed to build `webots.min.js`:
 sudo apt-get install npm
 ```
 
-## Python 3.6/3.7/3.8 on Ubuntu 16.04
+## Python 3.6/3.7/3.8 on Ubuntu 16.04/18.04
 
-To install Python 3.6, 3.7 and 3.8 on Ubuntu 16.04, you will need to add a new PPA:
+To install Python 3.6, 3.7 and 3.8 on Ubuntu 16.04 (and Python 3.8 on Ubuntu 18.04), you will need to add a new PPA:
 
 ```bash
 sudo add-apt-repository ppa:deadsnakes/ppa
