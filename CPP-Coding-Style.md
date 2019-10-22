@@ -49,8 +49,8 @@ The latest version should be installed from http://cppcheck.sourceforge.net/ and
 On Ubuntu you have to install `cppcheck` from sources to get the latest version.
 Extract the package and type:
 ```
-make SRCDIR=build CFGDIR=/usr/share/cppcheck/ HAVE_RULES=yes
-sudo make install CFGDIR=/usr/share/cppcheck/
+make MATCHCOMPILER=yes FILESDIR=/usr/share/cppcheck HAVE_RULES=yes
+sudo make install FILESDIR=/usr/share/cppcheck/
 ```
 
 On Windows, the latest version of `cppcheck` is available as a MSYS64 package and is installed by the MSYS64 installer script: https://github.com/cyberbotics/webots/blob/master/src/install_scripts/msys64_installer.sh
