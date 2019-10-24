@@ -10,6 +10,7 @@ In the BIOS settings, select:
 
 ## Install Ubuntu 18.04 Desktop
 
+- Select "Minimal installation (Web browser and basic utilities)".
 - Check "Install third-party software for graphics, etc."
 - Select "Log in automatically" when creating the default user account.
 
