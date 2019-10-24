@@ -10,6 +10,8 @@ In the BIOS settings, select:
 
 ## Install Ubuntu 18.04
 
+- Check "Install third-party software for graphics, etc."
+
 ## Configure the X server to work headless
 
 `sudo nvidia-xconfig -a --allow-empty-initial-configuration --virtual=1920x1200`
