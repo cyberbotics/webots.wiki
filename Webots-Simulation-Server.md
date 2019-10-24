@@ -2,9 +2,12 @@ This page explains how to set-up a cluster of Linux machines equipped with NVIDI
 
 # Installation
 
-## Install Ubuntu 18.04
-
 ## Configure the BIOS of the computer to reboot in case of power outage
+
+Usually this can be found in the BIOS (press DEL to enter the BIOS settings when the computer boots up).
+Select: `POWER / APM Configuration / Restore on AC Power Loss: [Power On]`
+
+## Install Ubuntu 18.04
 
 ## Configure the X server to work headless
 
