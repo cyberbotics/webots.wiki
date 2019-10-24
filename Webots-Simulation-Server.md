@@ -10,9 +10,18 @@ This page explains how to set-up a cluster of Linux machines equipped with NVIDI
 
 `sudo nvidia-xconfig -a --allow-empty-initial-configuration --virtual=1920x1200`
 
-## Enable SSH and Remote Desktop
+## Enable SSH
 
-See https://www.howtogeek.com/429190/how-to-set-up-remote-desktop-on-ubuntu/
+From the graphical user interface, open the System Settings, Sharing, Remote Login
+
+# Enable Remote Desktop
+
+From the graphical user interface, open the System Settings, Sharing, Screen Sharing
+Select "Require a Password" and set a password.
+
+To be be able to connect from Windows [RealVNC](https://www.realvnc.com/en/connect/download/viewer/windows/), disable encryption with `sudo gsettings set org.gnome.Vino require-encryption false`
+
+More information here: https://www.howtogeek.com/429190/how-to-set-up-remote-desktop-on-ubuntu/
 
 ## Install Webots from the Ubuntu Software Center (snap)
 
