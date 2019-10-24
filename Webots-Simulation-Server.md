@@ -11,7 +11,7 @@ In the BIOS settings, select:
 ## Install Ubuntu 18.04
 
 - Check "Install third-party software for graphics, etc."
-- Select automatic login for the default user.
+- Select "Log in automatically" when creating the default user account.
 
 ## Configure the X server to work headless
 
