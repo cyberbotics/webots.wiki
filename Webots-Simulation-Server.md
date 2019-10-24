@@ -2,7 +2,7 @@ This page explains how to set-up a cluster of Linux machines equipped with NVIDI
 
 # Installation
 
-## Configure the BIOS of the computer to reboot in case of power outage
+## Configure the computer to reboot after power outage
 
 Press DEL to enter the BIOS settings when the computer starts.
 In the BIOS settings, select:
