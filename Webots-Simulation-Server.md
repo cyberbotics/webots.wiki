@@ -8,7 +8,7 @@ Press DEL to enter the BIOS settings when the computer starts.
 In the BIOS settings, select:
 `POWER / APM Configuration / Restore on AC Power Loss: [Power On]`
 
-## Install Ubuntu 18.04
+## Install Ubuntu 18.04 Desktop
 
 - Check "Install third-party software for graphics, etc."
 - Select "Log in automatically" when creating the default user account.
