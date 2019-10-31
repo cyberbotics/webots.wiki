@@ -25,7 +25,8 @@ In the BIOS settings, select:
 
 ## Enable SSH
 
-From the graphical user interface, open the System Settings, Sharing, Remote Login
+- `sudo apt install openssh-server`.
+- From the graphical user interface, open the System Settings, Sharing, Remote Login (should be "on").
 
 # Enable Remote Desktop
 
