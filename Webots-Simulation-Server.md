@@ -34,7 +34,7 @@ In the BIOS settings, select:
 - From the graphical user interface, open the System Settings, Sharing, enable Screen Sharing
 Select "Require a Password" and set a password.
 
-To be be able to connect from Windows [RealVNC](https://www.realvnc.com/en/connect/download/viewer/windows/), disable encryption with `sudo gsettings set org.gnome.Vino require-encryption false`
+To be be able to connect from Windows [RealVNC](https://www.realvnc.com/en/connect/download/viewer/windows/), disable encryption with `sudo gsettings set org.gnome.Vino require-encryption false` and restart the PC.
 
 More information here: https://www.howtogeek.com/429190/how-to-set-up-remote-desktop-on-ubuntu/
 
