@@ -42,7 +42,7 @@ More information here: https://www.howtogeek.com/429190/how-to-set-up-remote-des
 
 - `sudo snap install webots`
 
-## Install apache2
+## Install the SSL certificates
 
-- `sudo apt install apache2`
+
 
