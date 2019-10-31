@@ -14,9 +14,14 @@ In the BIOS settings, select:
 - Check "Install third-party software for graphics, etc."
 - Select "Log in automatically" when creating the default user account.
 
+## Install NVIDIA drivers
+
+- From the "Software Updater" application, go to the "Additional Drivers" tab, select the latest NVIDIA driver, select "Apply Changes" and then "Restart" as suggested.
+- Check that the NVIDIA driver was successfully installed: `sudo apt install mesa-utils` and then `glxinfo | less` should confirm the X server is running the latest NVIDIA driver.
+
 ## Configure the X server to work headless
 
-`sudo nvidia-xconfig -a --allow-empty-initial-configuration --virtual=1920x1200`
+`sudo nvidia-xconfig -a --allow-empty-initial-configuration --virtual=1920x1080`
 
 ## Enable SSH
 
@@ -24,7 +29,8 @@ From the graphical user interface, open the System Settings, Sharing, Remote Log
 
 # Enable Remote Desktop
 
-From the graphical user interface, open the System Settings, Sharing, Screen Sharing
+- `sudo apt install vino`.
+- From the graphical user interface, open the System Settings, Sharing, enable Screen Sharing
 Select "Require a Password" and set a password.
 
 To be be able to connect from Windows [RealVNC](https://www.realvnc.com/en/connect/download/viewer/windows/), disable encryption with `sudo gsettings set org.gnome.Vino require-encryption false`
