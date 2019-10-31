@@ -28,7 +28,7 @@ In the BIOS settings, select:
 - `sudo apt install openssh-server`.
 - From the graphical user interface, open the System Settings, Sharing, Remote Login (should be "on").
 
-# Enable Remote Desktop
+## Enable Remote Desktop
 
 - `sudo apt install vino`.
 - From the graphical user interface, open the System Settings, Sharing, enable Screen Sharing
