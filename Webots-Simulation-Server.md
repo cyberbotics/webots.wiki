@@ -38,5 +38,11 @@ To be be able to connect from Windows [RealVNC](https://www.realvnc.com/en/conne
 
 More information here: https://www.howtogeek.com/429190/how-to-set-up-remote-desktop-on-ubuntu/
 
-## Install Webots from the Ubuntu Software Center (snap)
+## Install Webots from the Ubuntu Software Center or from the snap command
+
+- `sudo snap install webots`
+
+## Install apache2
+
+- `sudo apt install apache2`
 
