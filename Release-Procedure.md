@@ -54,6 +54,8 @@ make distrib -jX
 # the package is generated into `~/distribution/`.
 ```
 
+### snap package
+
 The snap package should be created from the [webots-snap](https://github.com/cyberbotics/webots-snap) repo:
 ```
 cd ~/webots-snap
@@ -73,7 +75,7 @@ snapcraft login cyberbotics
 snapcraft push webots_R2019b-rev1_amd64.snap
 ```
 
-Once uploaded on [snapcraft.io](https://snapcraft.io), it should be published in the release-candidate channel for QA testing.
+Once uploaded on [snapcraft.io](https://snapcraft.io), it should be published in the release-candidate channel for QA testing. QA testing should happen on the latest LTS Ubuntu release, as well as on other Linux distributions: Fedora, ArchLinux, Mint, OpenSuse, etc. 
 
 
 # Release tasks
