@@ -48,16 +48,40 @@ Travis will then create the packages and upload them to a new release.
 Alternatively, you can create the package yourself:
 
 ```
-cd develop/webots
+cd ~/webots
 make clean
 make distrib -jX
 # the package is generated into `~/distribution/`.
 ```
 
+The snap package should be created from the [webots-snap](https://github.com/cyberbotics/webots-snap) repo:
+```
+cd ~/webots-snap
+snapcraft
+```
+
+Once created, the snap package may be installed and tested locally:
+
+```
+snap install webots_R2019b-rev1_amd64.snap --dangerous
+```
+
+Then, it should be uploaded to the [snap store](https://snapcraft.io):
+
+```
+snapcraft login cyberbotics
+snapcraft push webots_R2019b-rev1_amd64.snap
+```
+
+Once uploaded on [snapcraft.io](https://snapcraft.io), it should be published in the release-candidate channel for QA testing.
+
+
 # Release tasks
 
 1. Upload all the installer files to a GitHub release (if not done by Travis).
 2. @omichel: Update Cyberbotics's web site: go to `/home/michel/develop/webots/` and run `git fetch`, `git checkout master`, `git pull`, `git submodule update`, `git status`. Everything should be clean. Get root `sudo su -`, `cd /home/michel/src/bin/` and `./publish.sh <new-version> <old-version>`.
+3. Publish the snap package on the release channel on [snapcraft.io](https://snapcraft.io).
+
 
 # Post-release tasks
 
