@@ -16,10 +16,11 @@
 2. Make sure that all the [remaining issues](https://github.com/cyberbotics/webots/issues) corresponding to the release milestone are well sorted according to these rules:
     - Regressions and other important issues such as crashes should be fixed for the next release.
     - Depending on the urgency to release, eventually postpone the other issues and create new milestones.
-3. Update all the worlds using `src/packaging/update_all_worlds.py`.
-4. Make sure no released worlds produce unwanted warning by running the `tests/manual_tests/test_worlds_warnings.py` script (may take a long time).
-5. @omichel: Reset the [QA test](https://www.cyberbotics.com/task_manager/quality_assurance.php):
-6. **while (issues are reported)**
+3. Update the doc with `docs/guide/generate_objects_doc.py` and `docs/generate_thumbnails.py`.
+4. Update all the worlds using `src/packaging/update_all_worlds.py`.
+5. Make sure no released worlds produce unwanted warning by running the `tests/manual_tests/test_worlds_warnings.py` script (may take a long time).
+6. @omichel: Reset the [QA test](https://www.cyberbotics.com/task_manager/quality_assurance.php):
+7. **while (issues are reported)**
     1. Fix every [remaining issues](https://github.com/cyberbotics/webots/issues) having the corresponding milestone (eventually postpone the resolution of minor and the non-regressions issues)
     2. Sort ChangeLog entries in order of importance.
     3. Create and merge a PR:
