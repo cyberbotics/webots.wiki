@@ -98,7 +98,6 @@ ENV WEBOTS_HOME=/root/webots
 ENV QTWEBENGINE_DISABLE_SANDBOX=1
 ADD server/config /root/webots/resources/web/server/config
 ADD server/key /root/webots/resources/web/server/key
-ADD server/simulation_server.py /root/webots/resources/web/server/simulation_server.py
 ADD server.sh /root/server.sh
 RUN chmod 654 /root/server.sh
 CMD ["/root/server.sh", ""]
