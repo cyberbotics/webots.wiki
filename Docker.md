@@ -81,3 +81,45 @@ cd ~/webots
 ```
 
 You can now start Webots (gui will not be visible), do not forget to start it with the `--stdout --stderr --batch --no-sandbox` options.
+
+## Run Streaming Server in Docker Container
+
+You can easily reuse the cyberbotics/webots image to run a simulation server in Docker.
+Here is an example of Dockerfile :
+
+```FROM cyberbotics/webots:R2019b-rev1
+RUN apt install nano psmisc
+RUN pip install websocket-client tornado nvidia-ml-py psutil requests
+ENV AUDIODEV=null
+ENV DEBIAN_FRONTEND=noninteractive
+ENV DISPLAY=:99
+ENV LIBGL_ALWAYS_SOFTWARE=true
+ENV WEBOTS_HOME=/root/webots
+ENV QTWEBENGINE_DISABLE_SANDBOX=1
+ADD server/config /root/webots/resources/web/server/config
+ADD server/key /root/webots/resources/web/server/key
+ADD server/simulation_server.py /root/webots/resources/web/server/simulation_server.py
+ADD server.sh /root/server.sh
+RUN chmod 654 /root/server.sh
+CMD ["/root/server.sh", ""]
+```
+
+With the `server.sh` script:
+```
+#!/bin/sh
+Xvfb :99 -screen 0 1024x768x16 &
+cd $WEBOTS_HOME/resources/web/server
+./server.sh start
+while true; do sleep 1000; done
+```
+
+Note that you need to copy the `config` and `key` files specific to your application.
+In this example these files are used:
+- `key/localhost`
+- `config/simulation/local.json`
+- `config/session/local.json` 
+
+Then, when running it, you have to open the ports, for example executing:
+```
+sudo docker run -d -p 1999:1999 -p 2000:2000 -p 2001:2001 -it <streaming-server-image>
+```
