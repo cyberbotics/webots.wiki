@@ -43,6 +43,8 @@ brew install clang-format
 apm install clang-format
 ```
 
+... and to set `clang-format` into the `Atom / Preferences / Packages / Clang Format / Settings / Executable`.
+
 `cppcheck` is also very useful to check for both the style and possible programming errors.
 The latest version should be installed from http://cppcheck.sourceforge.net/ and it should be used (in Atom with the `linter-cppcheck` package) with all the possible options, except for `Enable Missing Include` which is difficult to setup (as it requires to define all the include paths) and `Enable Unused Function` which generate too many false positives if not testing the entire source code.
 
