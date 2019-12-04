@@ -13,6 +13,60 @@ sudo apt install apitrace apitrace-gui
 sudo ln -sf /usr/lib/x86_64-linux-gnu/qt5/plugins/platforms/ /usr/bin/
 ```
 
+QtWebEngine embedded in Webots (to display the robot windows and the offline documentation) may cause issues to interpret the apitrace results and/or imply crashes when running apitrace. Therefore, it is better to run Webots with the `--disable-gpu` argument, and to disable the initialization of QtWebEngine using the following patch:
+
+```diff
+diff --git a/src/webots/gui/WbDocumentation.cpp b/src/webots/gui/WbDocumentation.cpp
+index d091aba38..3b8034043 100644
+--- a/src/webots/gui/WbDocumentation.cpp
++++ b/src/webots/gui/WbDocumentation.cpp
+@@ -113,6 +113,8 @@ WbDocumentation::WbDocumentation(QWidget *parent) : WbDockWidget(parent), mWebVi
+   setTabbedTitle("Documentation");
+   setObjectName("Documentation");
+ 
++  return;
++
+   mWebView = new DocumentationWebView(this);
+   setWidget(mWebView);
+ 
+@@ -129,6 +131,7 @@ WbDocumentation::~WbDocumentation() {
+ }
+ 
+ void WbDocumentation::open(const QString &book, const QString &page, bool visible) {
++  return;
+   /*
+   // Debug code: uncomment to show a web inspector for QtWebKit.
+   static QWebInspector *inspector = NULL;
+diff --git a/src/webots/gui/WbMainWindow.cpp b/src/webots/gui/WbMainWindow.cpp
+index f42bc04af..c1e41fd82 100644
+--- a/src/webots/gui/WbMainWindow.cpp
++++ b/src/webots/gui/WbMainWindow.cpp
+@@ -97,7 +97,7 @@
+ #ifdef _WIN32
+ #include <QtWebKit/QWebSettings>
+ #else
+-#include <QtWebEngineWidgets/QWebEngineProfile>
++// #include <QtWebEngineWidgets/QWebEngineProfile>
+ #endif
+ 
+ #include <wren/gl_state.h>
+@@ -1291,7 +1291,7 @@ void WbMainWindow::updateAfterWorldLoading(bool reloading, bool firstLoad) {
+ #ifdef _WIN32
+   QWebSettings::globalSettings()->clearMemoryCaches();
+ #else
+-  QWebEngineProfile::defaultProfile()->clearHttpCache();
++  // QWebEngineProfile::defaultProfile()->clearHttpCache();
+ #endif
+   WbRenderingDeviceWindowFactory::reset();
+   restorePerspective(reloading, firstLoad, false);
+```
+
+Typical command to run apitrace:
+
+```
+apitrace trace ./bin/webots-bin --disable-gpu --mode=pause
+qapitrace webots-bin.1.trace
+```
 ### Windows
 
 Download the precompiled apitrace build from https://people.freedesktop.org/~jrfonseca/apitrace/apitrace-msvc-latest.7z and extract it in your `software` folder.
