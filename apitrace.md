@@ -64,6 +64,8 @@ index f42bc04af..c1e41fd82 100644
 Typical command to run apitrace:
 
 ```
+cd $WEBOTS_HOME
+export LD_LIBRARY_PATH=$(pwd)/lib/webots
 apitrace trace ./bin/webots-bin --disable-gpu --mode=pause
 qapitrace webots-bin.1.trace
 ```
