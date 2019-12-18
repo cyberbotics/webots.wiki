@@ -5,6 +5,7 @@
    - Create the Github milestone for the next release.
    - Assign remaining issues.
    - Assign testing OS for the QA tests.
+   - Create the QA issue based on this template: https://github.com/cyberbotics/webots/issues/1164
    - Make sure that the release procedure is followed.
    - Make sure that everything is ready before the actual release (blog post, announcement, etc.).
    - Know during the whole release process at any time who is doing what.
@@ -19,7 +20,7 @@
 3. Update the doc with `docs/guide/generate_objects_doc.py` and `docs/generate_thumbnails.py`.
 4. Update all the worlds using `src/packaging/update_all_worlds.py`.
 5. Make sure no released worlds produce unwanted warning by running the `tests/manual_tests/test_worlds_warnings.py` script (may take a long time).
-6. @omichel: Reset the [QA test](https://www.cyberbotics.com/task_manager/quality_assurance.php):
+6. If new robots/simulations are available, eventually improve the guided tour.
 7. **while (issues are reported)**
     1. Fix every [remaining issues](https://github.com/cyberbotics/webots/issues) having the corresponding milestone (eventually postpone the resolution of minor and the non-regressions issues)
     2. Sort ChangeLog entries in order of importance.
