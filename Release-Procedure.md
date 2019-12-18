@@ -58,27 +58,7 @@ make distrib -jX
 
 ### snap package
 
-The snap package should be created from the [webots-snap](https://github.com/cyberbotics/webots-snap) repo:
-```
-cd ~/webots-snap
-snapcraft
-```
-
-Once created, the snap package may be installed and tested locally:
-
-```
-snap install webots_R2019b-rev1_amd64.snap --dangerous
-```
-
-Then, it should be uploaded to the [snap store](https://snapcraft.io):
-
-```
-snapcraft login cyberbotics
-snapcraft push webots_R2019b-rev1_amd64.snap
-```
-
-Once uploaded on [snapcraft.io](https://snapcraft.io), it should be published in the release-candidate channel for QA testing. QA testing should happen on the latest LTS Ubuntu release, as well as on other Linux distributions: Fedora, ArchLinux, Mint, OpenSuse, etc. 
-
+The snap package should be created manually from the [webots-snap](https://github.com/cyberbotics/webots-snap) repo (check the wiki for instructions: https://github.com/cyberbotics/webots-snap/wiki#package-creation)
 
 # Release tasks
 
