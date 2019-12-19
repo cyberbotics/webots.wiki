@@ -19,6 +19,7 @@
   * [PROTO](/cyberbotics/webots/wiki/PROTO/)
 * [Continuous Integration](/cyberbotics/webots/wiki/Continuous-Integration)
 * [New Node and API Function](/cyberbotics/webots/wiki/Adding-New-Node-and-API-Function)
+* [Adding a New Robot](/cyberbotics/webots/wiki/Adding-a-New-Robot)
 * [3D Modelling & Material Design](/cyberbotics/webots/wiki/3D-Modelling-&-Material-Design:-A-Tutorial)
 * [Release Procedure](/cyberbotics/webots/wiki/Release-Procedure)
 ***
