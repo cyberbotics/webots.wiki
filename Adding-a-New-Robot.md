@@ -5,7 +5,7 @@ In order to illustrate this documentation, let say that the fictional robot to b
 
 ## Target Branch
 
-The branch containing the new robot can target the `revision` branch.
+The branch containing the new robot can target the `master` branch.
 
 ## General Considerations
 
