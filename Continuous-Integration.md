@@ -54,25 +54,25 @@ Launched on every push event, uses the `.appveyor.yml` configuration file and si
 
 Launched every night to perform a full source test on the develop branch. It uses the ` .appveyor-test-sources-scheduled.yml` configuration file.
 
-## webots-test-sources-revision
+## webots-test-sources-master
 
-Launched every night to perform a full source test on the revision branch. It uses the ` .appveyor-test-sources-scheduled.yml` configuration file.
+Launched every night to perform a full source test on the master branch. It uses the ` .appveyor-test-sources-scheduled.yml` configuration file.
 
 ## webots-tag
 
 Launched only on a tag push event. It creates a release and uploads it to GitHub Releases. It uses the `.appveyor-build-tag.yml` configuration file.
 
-## webots-nightly-revision
+## webots-nightly-master
 
-Launched every night. It creates a release from the current `revision` branch and uploads it to GitHub Releases. It uses the `.appveyor-build.yml` configuration file.
+Launched every night. It creates a release from the current `master` branch and uploads it to GitHub Releases. It uses the `.appveyor-build.yml` configuration file.
 
 ## webots-nightly-develop
 
 Launched every night. It creates a release from the current `develop` branch and uploads it to GitHub Releases. It uses the `.appveyor-build.yml` configuration file.
 
-## webots-test-suite-revision [not yet implemented]
+## webots-test-suite-master [not yet implemented]
 
-Launched every night to perform the test suite on the revision nightly build.
+Launched every night to perform the test suite on the master nightly build.
 
 ## webots-test-suite-develop [not yet implemented]
 
