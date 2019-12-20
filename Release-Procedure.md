@@ -63,7 +63,7 @@ The snap package should be created manually from the [webots-snap](https://githu
 # Release tasks
 
 1. Upload all the installer files to a GitHub release (if not done by Travis).
-2. @omichel: Update Cyberbotics's web site: go to `/home/michel/develop/webots/` and run `git fetch`, `git checkout master`, `git pull`, `git submodule update`, `git status`. Everything should be clean. Get root `sudo su -`, `cd /home/michel/src/bin/` and `./publish.sh <new-version> <old-version>`.
+2. Update Cyberbotics's web site: `webots_current_version.txt`
 3. Publish the snap package on the release channel on [snapcraft.io](https://snapcraft.io).
 
 
