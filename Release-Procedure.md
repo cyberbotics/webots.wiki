@@ -87,6 +87,7 @@ echo "Codename: binary-amd64" >> Release
 apt-ftparchive release . >> Release
 rm -f Release.gpg
 gpg -abs --batch --passphrase-file ~/.gnupg/passphrase.txt -o Release.gpg Release
+gpg --clearsign --output  InRelease Release
 ```
 
 # Post-release tasks
