@@ -65,7 +65,29 @@ The snap package should be created manually from the [webots-snap](https://githu
 1. Upload all the installer files to a GitHub release (if not done by Travis).
 2. Update Cyberbotics's web site: `webots_current_version.txt`
 3. Publish the snap package on the release channel on [snapcraft.io](https://snapcraft.io).
-
+4. Update the `debian` repository on [cyberbotics.com/debian](https://cyberbotics.com/debian) from a Linux machine, check [Cyberbotics passwords](https://github.com/omichel/cyberbotics/wiki/Passwords) for the GPG passphrase, do not upload the big `.deb` file to [cyberbotics.com/debian/binary-amd64](https://cyberbotics.com/debian/binary-amd64)
+```
+mkdir debian
+cd debian
+mkdir binary-amd64
+cd binary-amd64
+wget https://github.com/omichel/webots/releases/download/R2020a/webots_2020a_amd64.deb
+echo "RewriteRule ^(.*).deb$ https://github.com/omichel/webots/releases/download/R2020a/\$1.deb [R=301,L]" > .htaccess
+cd ..
+apt-ftparchive packages binary-amd64 > binary-amd64/Packages
+cd binary-amd64
+gzip -c Packages > Packages.gz
+bzip2 -c Packages > Packages.bz2
+echo "Archive: stable" > Release
+echo "Component: main" >> Relase
+echo "Origin: Cyberbotics Ltd." >> Release
+echo "Label: Cyberbotics Ltd. Debian repository" >> Release
+echo "Architecture: amd64" >> Release
+echo "Codename: binary-amd64" >> Release
+apt-ftparchive release . >> Release
+rm -f Release.gpg
+gpg -abs --batch --passphrase-file ~/.gnupg/passphrase.txt -o Release.gpg Release
+```
 
 # Post-release tasks
 
