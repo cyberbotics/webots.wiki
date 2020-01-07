@@ -29,12 +29,13 @@ This test can be triggered by setting the commit message to `travis_unit` or `tr
   - The test suite (except the `speaker` test).
   - The ros compilation and complete test.
 
-### Distribution Test (Ubuntu 16.04 / 18.04 with Python 2.7 / 3.7, macOS)
+### Release/Distribution Test (Ubuntu 16.04 / 18.04 with Python 2.7 / 3.7, macOS)
 
 This test can be triggered by setting the commit message to `travis_distrib` or `travis_distrib_only` (or manually in travis with this key), it tests:
   - The creation of the package (complete compilation in `make distrib` mode).
+  - The creation of a pre-release release on GitHub and the upload of the packages (use `travis_release` or `travis_release_only` instead to avoid this step).
 
-### Create a Draft Release (LUbuntu 16.04 / 18.04 with Python 2.7 / 3.7, macOS)
+### Create a Draft Release (Ubuntu 16.04 / 18.04 with Python 2.7 / 3.7, macOS)
 
 It is possible to create a draft release from any branch by tagging the desired commit (see the [release procedure](/cyberbotics/webots/wiki/Release-Procedure#create-the-package) for more information).
 
