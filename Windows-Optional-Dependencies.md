@@ -6,7 +6,7 @@ Some extra msys64 packages may be useful:
 - `mingw-w64-x86_64-boost` is needed to compile the ROS controller.
 - `mingw-w64-x86_64-opencv` is needed to compile the OpenCV howto demo.
 - `cmake` is needed to compile the Thymio II dashel library and associated controller.
-- `mingw-w64-i686-gcc`, `mingw-w64-i686-libtiff` and `mingw-w64-i686-libpng` are needed to recompile the 32 bit version of Controller.dll (used by SoftBank [naoqisim](https://github.com/cyberbotics/naoqisim) controller).
+- `mingw-w64-i686-gcc` is needed to recompile the 32 bit version of Controller.dll (used by SoftBank [naoqisim](https://github.com/cyberbotics/naoqisim) controller).
 
 These packages may be installed individually with the `pacman -S <package_name>` command line.
 Alternatively, you can install all of them from the following script:
