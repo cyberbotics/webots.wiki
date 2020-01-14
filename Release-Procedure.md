@@ -20,9 +20,8 @@
 3. Update the doc with `docs/guide/generate_objects_doc.py` and `docs/generate_thumbnails.py`.
 4. Update all the worlds using `src/packaging/update_all_worlds.py`.
 5. Make sure no released worlds produce unwanted warning by running the `tests/manual_tests/test_worlds_warnings.py` script (may take a long time).
-6. Update the translation files.
-7. If new robots/simulations are available, eventually improve the guided tour.
-8. **while (issues are reported)**
+6. If new robots/simulations are available, eventually improve the guided tour.
+7. **while (issues are reported)**
     1. Fix every [remaining issues](https://github.com/cyberbotics/webots/issues) having the corresponding milestone (eventually postpone the resolution of minor and the non-regressions issues)
     2. Sort ChangeLog entries in order of importance.
     3. Create and merge a PR:
