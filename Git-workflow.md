@@ -141,36 +141,23 @@ while (workingOnWebots) {
           continue
       }
 
-      if (webotsSourceCodeIsModified) {
-        -> Run a Jenkins test
-        if (testFail)
-          continue
-      }
-
       if (importantChanges) {
-        launch a Travis unit test manually from https://travis-ci.com:
+        launch a Travis unit test manually from https://travis-ci.com (https://github.com/cyberbotics/webots/wiki/Continuous-Integration):
         - More options -> Trigger build -> Select branch -> Type "travis_unit" in
           the CUSTOM COMMIT MESSAGE field.
       }
 
-      -> The developer can thumb up (":+1:") himself the PR to indicate to her
-         colleagues the PR is complete and ready for review.
-      -> If a travis_unit test was launched, the developer should add a ✔️
-         ":heavy_check_mark:" next to the thumb up 👍 to mean that the unit_test
-         passed successfully. 
-      -> The reviewer has to post a review icon (":eyes:") when he starts the review
-         (to avoid that multiple developers review at the same time).
-      -> Then, she can review the PR and comment or thumb up.
-      -> When the last comments include 2 thumb up (":+1:") and without any other text
-         except for review icons, then, the PR can be merged.
-      -> Alternatively, if the developer needs a specific reviewer or more than one
-         reviewer, she can add this information after the thumb up, e.g.,
-         :+1: 2 -> means "I need that two people review this critical PR"
-         :+1: @omichel -> means "I need that @omichel review this PR as he is
-              knowledgeable on this topic"
-         :+1: @fabienrohrer + 1 -> means "I need that @fabienrohrer and 1 other
-              developer review this PR"
-         In such cases, 3 or more thumbs are needed so that the PR can be merged.
+      -> The developer can mark the PR as ready for review (if the PR was a draft)
+         and ask for a review (to cyberbotics/development-team, or a specific developer)
+         when the PR is complete and ready for review.
+      -> If a Travis/AppVeyor test was launched, the developer should add a ✔️
+         ":heavy_check_mark:" next to the type of test (such as "travis_unit: :heavy_check_mark:") 
+         this indicate that the test passed successfully. 
+      -> The reviewer can post a review icon (":eyes:") when he starts the review
+         (to avoid that multiple developers review at the same time) and start the review.
+      -> When a PR is approved the author can merge it (if nobody else marked that he is reviewing the PR)
+      -> If more than one review is required, a comment should be posted asking for a second (or third reviewer)
+         Once the first reviewer accepted the PR.
       if (the PR can be merged) {
         # The developer has the responsibility to accept/delete the remote/local
           branches
@@ -190,11 +177,9 @@ while (workingOnWebots) {
             -> create a PR that merges into 'develop'
           }
 
-          -> The developer has to thumb up (":+1:") to ask her colleagues for a
-             review
-          -> The reviewer has to comment or thumb up (":+1:") the PR
-          -> Once two consecutive thumb up (":+1:") are issued, the develop can
-             merge the PR
+          -> The developer has to ask for a review to cyberbotics/development-team, or a specific developer.
+          -> The reviewer has to submit a review.
+          -> Once the PR is approved, the developer can merge it.
 
           if (newBranchWasCreated)
             -> The developer has to close and delete the
@@ -205,7 +190,7 @@ while (workingOnWebots) {
           # delete the remote branch (GitHub has also a button in the PR to do that)
           git push origin :<my-new-feature>
 
-          # Delete the the local branch
+          # Delete the local branch
           git checkout develop
           git branch -d <my-new-feature> # use '-D' instead of '-d' to delete an
                                          # un-merged branch
@@ -213,7 +198,7 @@ while (workingOnWebots) {
         }
       }
       else { // not accepted
-        The reviewer should explain what's wrong with the PR
+        The reviewer should explain what's wrong with the PR and use as much as possible 'change suggestions'.
       }
     }
   }
@@ -226,9 +211,9 @@ while (workingOnWebots) {
 `projects/robots/aldebaran` is a submodule (git repository `cyberbotics/aldebaran`)
 etc.
 
-These directory behave as a standalone git repository with their own branching/commit/push/etc. system.
+These directories behave as a standalone git repository with their own branching/commit/push/etc. system.
 
-`doc` or `projects/robots/aldebaran` can be see as a file containing the commit on which the checkout has to be done. Once synchronized, it behaves transparently.
+For example, `docs` can be seen as a file containing the commit on which the checkout has to be done. Once synchronized, it behaves transparently.
 
 When working on a pull request (PR) on the webots repository, one might need to change the contents of some submodules, such as the doc submodule. In that case, a PR for each submodule should be open, with the same branch name as the webots PR and the same target branch as the webots PR (`master` or `develop`). When the review of all the PRs is complete (including the webots PR and its sub-PRs), the developer should first merge the sub-PRs. Then, he should synchronize the webots PR with the merged sub-PRs (e.g., for the doc submodule: `cd doc ; git checkout master ; git fetch ; git pull ; cd .. ; git add doc ; git commit -m"sync with doc submodule master"`) before merging the webots PR.
 
