@@ -149,15 +149,15 @@ while (workingOnWebots) {
 
       -> The developer can mark the PR as ready for review (if the PR was a draft)
          and ask for a review (to cyberbotics/development-team, or a specific developer)
-         when the PR is complete and ready for review.
+         when the PR is completed and ready for review.
       -> If a Travis/AppVeyor test was launched, the developer should add a ✔️
          ":heavy_check_mark:" next to the type of test (such as "travis_unit: :heavy_check_mark:") 
-         this indicate that the test passed successfully. 
+         this indicates that the test passed successfully. 
       -> The reviewer can post a review icon (":eyes:") when he starts the review
          (to avoid that multiple developers review at the same time) and start the review.
-      -> When a PR is approved the author can merge it (if nobody else marked that he is reviewing the PR)
+      -> When a PR is approved, the author can merge it (if nobody else marked that he is reviewing the PR)
       -> If more than one review is required, a comment should be posted asking for a second (or third reviewer)
-         Once the first reviewer accepted the PR.
+         once the first reviewer accepted the PR.
       if (the PR can be merged) {
         # The developer has the responsibility to accept/delete the remote/local
           branches
