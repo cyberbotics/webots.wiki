@@ -142,22 +142,25 @@ while (workingOnWebots) {
       }
 
       if (importantChanges) {
-        launch a Travis unit test manually from https://travis-ci.com (https://github.com/cyberbotics/webots/wiki/Continuous-Integration):
+        launch a Travis unit test manually from https://travis-ci.com
+        (https://github.com/cyberbotics/webots/wiki/Continuous-Integration):
         - More options -> Trigger build -> Select branch -> Type "travis_unit" in
           the CUSTOM COMMIT MESSAGE field.
       }
 
       -> The developer can mark the PR as ready for review (if the PR was a draft)
-         and ask for a review (to a cyberbotics/development-team member, or a specific developer, or several specific developers)
-         when the PR is completed and ready for review.
+         and ask for a review (to a cyberbotics/development-team member, or a specific
+         developer, or several specific developers) when the PR is completed and ready
+         for review.
       -> If a Travis/AppVeyor test was launched, the developer should add a ✔️
-         ":heavy_check_mark:" next to the type of test (such as "travis_unit: :heavy_check_mark:") 
-         this indicates that the test passed successfully. 
+         ":heavy_check_mark:" next to the type of test (such as "travis_unit:
+         :heavy_check_mark:"). This indicates that the test passed successfully. 
       -> The reviewer can post a review icon (":eyes:") when he starts the review
          (to avoid that multiple developers review at the same time) and start the review.
-      -> When a PR is approved, the author can merge it (if nobody else marked that he is reviewing the PR)
-      -> If more than one review is required, a comment should be posted asking for a second (or third reviewer)
-         once the first reviewer accepted the PR.
+      -> When a PR is approved, the author can merge it (if nobody else marked that he
+         is reviewing the PR)
+      -> If more than one review is required, a comment should be posted asking for a
+         second (or third reviewer) once the first reviewer accepted the PR.
       if (the PR can be merged) {
         # The developer has the responsibility to accept/delete the remote/local
           branches
@@ -177,7 +180,8 @@ while (workingOnWebots) {
             -> create a PR that merges into 'develop'
           }
 
-          -> The developer has to ask for a review to a cyberbotics/development-team member, or a specific developer, or several specific developers
+          -> The developer has to ask for a review to a cyberbotics/development-team
+             member, or a specific developer, or several specific developers.
           -> The reviewer has to submit a review.
           -> Once the PR is approved, the developer can merge it.
 
@@ -198,7 +202,8 @@ while (workingOnWebots) {
         }
       }
       else { // not accepted
-        The reviewer should explain what's wrong with the PR and use as much as possible 'change suggestions'.
+        The reviewer should explain what's wrong with the PR and use as much as
+        possible 'change suggestions'.
       }
     }
   }
