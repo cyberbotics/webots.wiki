@@ -148,7 +148,7 @@ while (workingOnWebots) {
       }
 
       -> The developer can mark the PR as ready for review (if the PR was a draft)
-         and ask for a review (to cyberbotics/development-team, or a specific developer)
+         and ask for a review (to a cyberbotics/development-team member, or a specific developer, or several specific developers)
          when the PR is completed and ready for review.
       -> If a Travis/AppVeyor test was launched, the developer should add a ✔️
          ":heavy_check_mark:" next to the type of test (such as "travis_unit: :heavy_check_mark:") 
@@ -177,7 +177,7 @@ while (workingOnWebots) {
             -> create a PR that merges into 'develop'
           }
 
-          -> The developer has to ask for a review to cyberbotics/development-team, or a specific developer.
+          -> The developer has to ask for a review to a cyberbotics/development-team member, or a specific developer, or several specific developers
           -> The reviewer has to submit a review.
           -> Once the PR is approved, the developer can merge it.
 
