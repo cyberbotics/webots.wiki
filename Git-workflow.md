@@ -156,7 +156,8 @@ while (workingOnWebots) {
          ":heavy_check_mark:" next to the type of test (such as "travis_unit:
          :heavy_check_mark:"). This indicates that the test passed successfully. 
       -> The reviewer can post a review icon (":eyes:") when he starts the review
-         (to avoid that multiple developers review at the same time) and start the review.
+         (to avoid that multiple developers review at the same time) and start the
+         review.
       -> When a PR is approved, the author can merge it (if nobody else marked that he
          is reviewing the PR)
       -> If more than one review is required, a comment should be posted asking for a
