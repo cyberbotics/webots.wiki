@@ -28,6 +28,7 @@ Check the content of `src/install_scripts/bash_profile.mac` and append it at the
 
 ```shell
 cat src/install_scripts/bash_profile.mac >> ~/.bash_profile
+cat src/install_scripts/bash_profile.mac >> ~/.zprofile
 source ~/.bash_profile
 ```
 
