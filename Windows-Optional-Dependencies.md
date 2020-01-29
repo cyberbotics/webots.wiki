@@ -43,7 +43,7 @@ python -m pip install --upgrade pip
 
 This is needed only to run Webots as a web service (simulation_server.py in the cloud).
 
-Install Python 3.7 and the following modules:
+Install Python 3.8 and the following modules:
 
 ``` shell
 python -m pip install websocket-client
