@@ -59,7 +59,7 @@ python -m pip install requests
 
 This is needed only if you want to use the automobile tools (including the OpenStreetMap importer)
 
-Install Python 3.7 or 2.7  and follow the instructions here: https://www.cyberbotics.com/doc/automobile/openstreetmap-importer#windows
+Install Python and follow the instructions here: https://www.cyberbotics.com/doc/automobile/openstreetmap-importer#windows
 
 ## Java
 
