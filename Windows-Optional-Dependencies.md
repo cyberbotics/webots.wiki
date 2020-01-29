@@ -29,9 +29,9 @@ To install all these packages in addition to the previous ones, launch the scrip
 
 ## Python
 
-This is needed only if you want to run Python robot controllers such as the [SUMO](http://sumo.dlr.de/index.html) interface, or Python-based scripts such as the Webots web service or the [OSM](https://www.openstreetmap.org) importer. You must install the 64-bit version of Python 3.7 and/or Python 2.7 from https://www.python.org and install it for example in `C:\Python37` and/or `C:\Python27`. Then, you should update your `~/.bash_profile` file to set the `PYTHON37_HOME` and/or `PYTHON27_HOME` appropriately.
+This is needed only if you want to run Python robot controllers such as the [SUMO](http://sumo.dlr.de/index.html) interface, or Python-based scripts such as the Webots web service or the [OSM](https://www.openstreetmap.org) importer. You must install the 64-bit version of Python 3.8 and optionally Python 3.7 and/or Python 2.7 from https://www.python.org. We recommend to install Python for all users in `C:\Program Files\Python38` and optionally in `C:\Program Files\Python37` and/or `C:\Python27`. Then, you should update your `~/.bash_profile` file to set the `PYTHON38_HOME`, `PYTHON37_HOME` and/or `PYTHON27_HOME` appropriately.
 
-Pip is installed in `C:\Python37\Scripts` (respectively in `C:\Python27\Scripts`) and should be used to install Python modules. Updating it is recommended from a MSYS2 console running in Administrator mode:
+Pip is installed in `C:\Program Files\Python38\Scripts` (respectively in `C:\Program Files\Python37\Scripts` and `C:\Python27\Scripts`) and should be used to install Python modules. Updating it is recommended from a MSYS2 console running in Administrator mode:
 
 ![msys2_admin](https://user-images.githubusercontent.com/1264964/46080459-4580e680-c19a-11e8-843d-79c30ca805e5.png)
 
