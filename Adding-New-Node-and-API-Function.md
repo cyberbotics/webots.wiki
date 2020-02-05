@@ -6,7 +6,7 @@
    3. Add .cpp and .hpp files in `src/webots/nodes`, and add a new entry in `src/webots/Makefile`.
    4. Add an enum entry in `webots/include/controller/c/webots/nodes.h` and `webots/include/controller/cpp/webots/Node.hpp`.
    5. Add the node name in `wb_node_get_name()` function in `src/lib/Controller/api/node.c`.
-   6. Add a `gen_const()` entry in `webots/lib/matlab/mgenerate.py` and run it.
+   6. Add a `gen_const()` entry in `webots/lib/controller/matlab/mgenerate.py` and run it.
    7. Add the node in `src/webots/nodes/utils/WbConcreteNodeFactory.cpp`.
    8. Add the node in `src/webots/nodes/utils/WbNodeUtilities.cpp`.
    9. Add the node in `src/webots/core/WbLanguage.cpp`.
@@ -16,7 +16,7 @@
    3. Update `webots/docs/reference/nodes-and-keywords.md`.
    4. Add the new node in `webots/docs/reference/node-chart.md`.
 3. If the node is a device:
-   1. Add in `webots/lib/matlab/launcher.m` and `webots/lib/matlab/allincludes.h` the entries corresponding to the device node.
+   1. Add in `webots/lib/controller/matlab/launcher.m` and `webots/lib/controller/matlab/allincludes.h` the entries corresponding to the device node.
    2. If the node name is _newDevice_, declare and define `getNewDevice()` and `CreateNewDevice()` in `Robot.hpp` and `Robot.cpp` (#include<NewDevice> in Robot.hpp needed).
    3. If the node name is _new_device_, add `extern void wb_new_device_init(WbDevice *)` in `device.c` and add one more branch to the switch in `device.c::wb_device_init();`
    4. Add a corresponding robot window widget in `webots/resources/projects/plugins/robot_windows/generic/`.
@@ -35,7 +35,7 @@
 6. Add it in `webots/resources/languages/cpp/`.
 7. Add it in `webots/resources/languages/java/`, i.e. in Makefile and controller.i.
 8. Add it in `webots/resources/languages/python/` i.e. in Makefile and controller.i.
-9. Add it in `webots/lib/matlab/mgenerate.py` and run it.
+9. Add it in `webots/lib/controller/matlab/mgenerate.py` and run it.
 10. Add it in `src/webots/core/WbLanguage.cpp`.
 11. Add it in `webots/docs/reference/'device_name'.md`.
 13. Add a sample usage demo in `webots/projects/sample/`.
