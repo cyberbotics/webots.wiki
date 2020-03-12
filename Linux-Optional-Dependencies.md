@@ -14,10 +14,19 @@ sudo apt install openjdk-8-jdk
 
 ### Node.js
 
-Node.js npm is needed to build `webots.min.js`:
+A recent version (>= 10) of Node.js npm is needed to build `webots.min.js`:
 
+On Ubuntu 18.04, you can install it with this command:
 ```
 sudo apt-get install npm
+```
+
+On Ubuntu 16.04, please use:
+```
+curl -sL https://deb.nodesource.com/setup_12.x -o nodesource_setup.sh
+sudo bash nodesource_setup.sh
+sudo apt-get install nodejs
+rm nodesource_setup.sh
 ```
 
 ## Python 3.6/3.7/3.8 on Ubuntu 16.04/18.04
