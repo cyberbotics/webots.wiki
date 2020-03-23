@@ -5,7 +5,7 @@ This page explains how to recompile the [Assimp](http://www.assimp.org/) depende
 
 On Windows, assimp is provided as a MSYS2 pacman package and is automatically installed when installing the msys dependencies.
 
-# Linux
+# Linux & Mac
 
 ## Compilation of the latest Assimp version
 
@@ -15,28 +15,64 @@ cd assimp
 git checkout v5.0.1
 mkdir build
 cd build
-cmake -DASSIMP_NO_EXPORT=ON -DCMAKE_BUILD_TYPE=RELEASE -DASSIMP_BUILD_TESTS=OFF -DASSIMP_BUILD_STATIC_LIB=OFF ..
+cmake \
+-DCMAKE_BUILD_TYPE=RELEASE \
+-DASSIMP_BUILD_TESTS=OFF \
+-DASSIMP_BUILD_STATIC_LIB=OFF \
+-DASSIMP_NO_EXPORT=ON \
+-DASSIMP_BUILD_3DS_IMPORTER=ON \
+-DASSIMP_BUILD_BLEND_IMPORTER=ON \
+-DASSIMP_BUILD_DXF_IMPORTER=ON \
+-DASSIMP_BUILD_BVH_IMPORTER=ON \
+-DASSIMP_BUILD_COLLADA_IMPORTER=ON \
+-DASSIMP_BUILD_FBX_IMPORTER=ON \
+-DASSIMP_BUILD_STEP_IMPORTER=ON \
+-DASSIMP_BUILD_STL_IMPORTER=ON \
+-DASSIMP_BUILD_OBJ_IMPORTER=ON \
+-DASSIMP_BUILD_X3D_IMPORTER=ON \
+-DASSIMP_BUILD_AMF_IMPORTER=OFF \
+-DASSIMP_BUILD_AC_IMPORTER=OFF \
+-DASSIMP_BUILD_ASE_IMPORTER=OFF \
+-DASSIMP_BUILD_ASSBIN_IMPORTER=OFF \
+-DASSIMP_BUILD_ASSXML_IMPORTER=OFF \
+-DASSIMP_BUILD_B3D_IMPORTER=OFF \
+-DASSIMP_BUILD_CSM_IMPORTER=OFF \
+-DASSIMP_BUILD_HMP_IMPORTER=OFF \
+-DASSIMP_BUILD_IRRMESH_IMPORTER=OFF \
+-DASSIMP_BUILD_IRR_IMPORTER=OFF \
+-DASSIMP_BUILD_LWO_IMPORTER=OFF \
+-DASSIMP_BUILD_LWS_IMPORTER=OFF \
+-DASSIMP_BUILD_MD2_IMPORTER=OFF \
+-DASSIMP_BUILD_MD3_IMPORTER=OFF \
+-DASSIMP_BUILD_MD5_IMPORTER=OFF \
+-DASSIMP_BUILD_MDC_IMPORTER=OFF \
+-DASSIMP_BUILD_MDL_IMPORTER=OFF \
+-DASSIMP_BUILD_NFF_IMPORTER=OFF \
+-DASSIMP_BUILD_NDO_IMPORTER=OFF \
+-DASSIMP_BUILD_OFF_IMPORTER=OFF \
+-DASSIMP_BUILD_OGRE_IMPORTER=OFF \
+-DASSIMP_BUILD_OPENGEX_IMPORTER=OFF \
+-DASSIMP_BUILD_PLY_IMPORTER=OFF \
+-DASSIMP_BUILD_MS3D_IMPORTER=OFF \
+-DASSIMP_BUILD_COB_IMPORTER=OFF \
+-DASSIMP_BUILD_IFC_IMPORTER=OFF \
+-DASSIMP_BUILD_XGL_IMPORTER=OFF \
+-DASSIMP_BUILD_Q3D_IMPORTER=OFF \
+-DASSIMP_BUILD_Q3BSP_IMPORTER=OFF \
+-DASSIMP_BUILD_RAW_IMPORTER=OFF \
+-DASSIMP_BUILD_SIB_IMPORTER=OFF \
+-DASSIMP_BUILD_SMD_IMPORTER=OFF \
+-DASSIMP_BUILD_TERRAGEN_IMPORTER=OFF \
+-DASSIMP_BUILD_3D_IMPORTER=OFF \
+-DASSIMP_BUILD_X_IMPORTER=OFF \
+-DASSIMP_BUILD_GLTF_IMPORTER=OFF \
+-DASSIMP_BUILD_3MF_IMPORTER=OFF \
+-DASSIMP_BUILD_MMD_IMPORTER=OFF \
+-DASSIMP_BUILD_MMD_IMPORTER=OFF \
+-DASSIMP_BUILD_ASSIMP_TOOLS=OFF \
+-DASSIMP_BUILD_TESTS=OFF \
+..
 make -j4
-```
-
-# Mac
-
-## Compilation of the latest Assimp version
-
-Download Assimp
-
-```
-cd ~/software
-git clone https://github.com/assimp/assimp.git
-cd assimp
-mkdir build
-cd build
-cmake -DASSIMP_NO_EXPORT=ON -DCMAKE_BUILD_TYPE=RELEASE -DASSIMP_BUILD_TESTS=OFF -DASSIMP_BUILD_STATIC_LIB=OFF ..
-
-# Copy the generated lib files (they are in `build/code`) into `~/webots/lib`, for example, on macOS:
-cp code/libassimp.dylib ~/webots/lib
-
-make assimp -j X
 ```
 
 On macOS you will need to add to cmake:
@@ -48,6 +84,6 @@ install_name_tool -id @rpath/lib/libassimp.dylib dependencies/assimp/build/code/
 
 ### Create the package
 
-````
-tar -cvjSf assimp.tar.bz2 assimp/include/assimp assimp/build/include/assimp/config.h assimp/build/code/*dylib
-````
+```
+tar -cvjSf assimp.tar.bz2 assimp/include/assimp assimp/build/include/assimp/config.h assimp/build/code/*dylib assimp/build/code/*so
+```
