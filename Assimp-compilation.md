@@ -15,7 +15,7 @@ cd assimp
 git checkout v5.0.1
 mkdir build
 cd build
-cmake -D ASSIMP_NO_EXPORT=ON ..
+cmake -DASSIMP_NO_EXPORT=ON -DCMAKE_BUILD_TYPE=RELEASE -DASSIMP_BUILD_TESTS=OFF -DASSIMP_BUILD_STATIC_LIB=OFF ..
 make -j4
 ```
 
@@ -31,8 +31,7 @@ git clone https://github.com/assimp/assimp.git
 cd assimp
 mkdir build
 cd build
-
-cmake -D ASSIMP_NO_EXPORT=ON .. -G <your build environment>
+cmake -DASSIMP_NO_EXPORT=ON -DCMAKE_BUILD_TYPE=RELEASE -DASSIMP_BUILD_TESTS=OFF -DASSIMP_BUILD_STATIC_LIB=OFF ..
 
 # Copy the generated lib files (they are in `build/code`) into `~/webots/lib`, for example, on macOS:
 cp code/libassimp.dylib ~/webots/lib
