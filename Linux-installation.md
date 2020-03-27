@@ -4,7 +4,7 @@ The following Linux packages are needed and can easily be installed from the ter
 
 ``` shell
 sudo apt update
-sudo apt install git g++ cmake execstack libusb-dev swig python2.7-dev libglu1-mesa-dev libglib2.0-dev libfreeimage-dev libfreetype6-dev libxml2-dev libzzip-0-13 libboost-dev libavcodec-extra libgd-dev libssh-gcrypt-dev libzip-dev python-pip libreadline-dev libassimp-dev pbzip2 libpci-dev
+sudo apt install git g++ cmake execstack libusb-dev swig python2.7-dev libglu1-mesa-dev libglib2.0-dev libfreeimage-dev libfreetype6-dev libxml2-dev libzzip-0-13 libboost-dev libavcodec-extra libgd-dev libssh-gcrypt-dev libzip-dev python-pip libreadline-dev pbzip2 libpci-dev
 ```
 
 On Ubuntu 16.04:
@@ -17,6 +17,12 @@ On Ubuntu 18.04:
 
 ``` shell
 sudo apt install libssl1.0-dev ffmpeg python3.6-dev python3.7-dev
+```
+
+Before R2020b:
+
+```
+sudo apt install libassimp-dev
 ```
 
 ## Clone the Github Repository
