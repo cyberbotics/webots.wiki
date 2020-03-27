@@ -8,7 +8,6 @@ Note: using [Atom](https://atom.io/) with the [linter-flake8 linter](https://ato
 #### #CS101 Don't exceed 128 character for line of code
 
 Line size is limited to 128 characters (instead of 80 in PEP8).
-Note: this can be modified in the Atom Settings / Packages / linter-flake8 / Max Line Length.
 
 #### #CS102 Don't use PEP257 comments on all functions
 
