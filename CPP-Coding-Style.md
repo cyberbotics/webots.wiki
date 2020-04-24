@@ -65,7 +65,7 @@ apm install linter-cppcheck
 ```
 
 Unfortunately, the `linter-cppcheck` atom package seems to be currently broken and unsupported...
-It is used in the [CI sources tests](https://github.com/cyberbotics/webots/blob/master/tests/sources/test_cppcheck.py) with the following options:
+`cppcheck` is used in the [CI sources tests](https://github.com/cyberbotics/webots/blob/master/tests/sources/test_cppcheck.py) with the following options:
   - Enable Information
   - Enable Missing Include
   - Enable Performance
