@@ -39,12 +39,6 @@ sudo apt update
 sudo apt install python3.6-dev python3.7-dev python3.8-dev
 ```
 
-Set Python 3.8 as the default:
-```
-sudo update-alternatives --remove python /usr/bin/python2
-sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.8 10
-```
-
 ## Webots web service
 
 This is needed only to run Webots as a web service (simulation_server.py in the cloud).
