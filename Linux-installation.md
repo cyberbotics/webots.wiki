@@ -31,8 +31,11 @@ Create the development directory in your home directory and clone the repository
 
 *Note*: instead of cloning https://github.com/cyberbotics/webots.git, we recommend to create your own [fork](https://github.com/cyberbotics/webots/fork) and clone it, so that you can commit your changes directly on it.
 ``` shell
-cd ~
-git clone --recurse-submodules https://github.com/cyberbotics/webots.git
+git config --global credential.helper store
+git config --global user.email "you@example.com"
+git config --global user.name "Your Name"
+git config --global push.default simple
+git clone --recurse-submodules -j8 https://github.com/cyberbotics/webots.git
 cd webots
 ```
 
