@@ -49,7 +49,7 @@ feature-procedural-protos
 
 ``` shell
 # setup the git repository
-cd ~/develop
+cd ~
 git clone https://github.com/cyberbotics/webots.git
 cd webots
 git submodule init
