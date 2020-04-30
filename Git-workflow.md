@@ -1,19 +1,4 @@
-### Setting up your identity
-
-You need to setup your identity so that your pushes are correctly identified and appear under your name on github:
-
-``` bash
-git config --global user.email "me@here.com"
-git config --global user.name "Billy Everyteen"
-```
-additionally you can cache your username and password so that you don't have to type them every time you contact github:
-``` bash
-git config --global credential.helper cache
-```
-
-More information about set up git can be found at https://help.github.com/articles/set-up-git.
-
-### Adopted branching model
+### Branching model
 
 http://nvie.com/posts/a-successful-git-branching-model/
 
@@ -48,80 +33,64 @@ feature-procedural-protos
 ### Regular workflow
 
 ``` shell
-# setup the git repository
-cd ~
-git clone https://github.com/cyberbotics/webots.git
-cd webots
-git submodule init
-
 while (workingOnWebots) {
   if (hotfix) {
     # Bug fixes, optimizations, clean-up
     # Enter in the master branch
     git checkout master
-
     # Update the master branch
     git fetch origin
-    git merge origin/master [master]
-
+    git merge origin/master
     git submodule update
   } else {
     # New features, changes breaking binary compatibility, code refactoring, etc.
     # Enter in the develop branch
     git checkout develop
-
     # Update the develop branch
     git fetch origin
-    git merge origin/develop [develop]
-
+    git merge origin/develop
     git submodule update
   }
 
   # Create a new feature branch
   git checkout -b <my-new-feature>
-
   # verify the branches list
-  if (required)
-    git branch
+  git branch
 
   # modify and commit files
   while (required) {
-
     while (required) {
       -> modify files
-      git diff [<modified-files>]
+      git diff <modified-files>
       git status
     }
 
     # added files to the stage
-    git add [<modified-files>]
+    git add <modified-files>
 
     # monitor the already committed files
     if (required)
-      git diff --staged [<modified-files>]
+      git diff --staged <modified-files>
 
     # commit files
     # note: commits are local
     git commit [<modified-files>] -m "<My detailed comment>"
 
     # push the branch on the remote repository if required
-    if (someTimes or lastCommit) {
+    if (sometimes or lastCommit) {
       git push origin <my-new-feature>
-
-      -> Look through the modifications in the GitHub GUI
+      -> Check it was updated on GitHub
     }
 
     # Create the Pull Request (PR)
-    # this is can be done at an early development stage in order to open the
+    # This is can be done at an early development stage in order to open the
     # discussion with the colleagues, share a todo list and/or a description
     # of the aims. In such a case, the PR should be opened as a draft PR.
-    if (someTimes or lastCommit) {
-      -> From the GitHub GUI: find the "Compare and Pull Request" button
-      if (hotfix)
-        put origin/<my-new-feature> into origin/master
-      else
-        put origin/<my-new-feature> into origin/develop    
-    }
+    # From GitHub: find the "Compare and Pull Request" button
+      -> if (hotfix)
+           select base: master and compare: <my-new-feature>
+         else
+           select base: develop and compare: <my-new-feature>    
 
     if (lastCommit) {
       -> If the github "Merge" button is unavailable because GitHub detected
@@ -202,18 +171,6 @@ while (workingOnWebots) {
 }
 ```
 
-### submodules
-
-`doc` is a submodule (git repository `webots-doc`)
-`projects/robots/aldebaran` is a submodule (git repository `cyberbotics/aldebaran`)
-etc.
-
-These directories behave as a standalone git repository with their own branching/commit/push/etc. system.
-
-For example, `docs` can be seen as a file containing the commit on which the checkout has to be done. Once synchronized, it behaves transparently.
-
-When working on a pull request (PR) on the webots repository, one might need to change the contents of some submodules, such as the doc submodule. In that case, a PR for each submodule should be open, with the same branch name as the webots PR and the same target branch as the webots PR (`master` or `develop`). When the review of all the PRs is complete (including the webots PR and its sub-PRs), the developer should first merge the sub-PRs. Then, he should synchronize the webots PR with the merged sub-PRs (e.g., for the doc submodule: `cd doc ; git checkout master ; git fetch ; git pull ; cd .. ; git add doc ; git commit -m"sync with doc submodule master"`) before merging the webots PR.
-
 ### Release workflow
 
 ### Current release
@@ -222,6 +179,7 @@ When all the issues referring to the revision milestone are closed (or moved to 
 
 #### Major release
 The `develop` branch should always contain a stable version of the upcoming major release of Webots. When all the issues referring to a major release milestone are closed (or moved to another milestone), a new PR should be open to merge the `develop` branch into the `master` branch. The PR should contain a tick-box list for all the test needed before a release can be published, e.g, change log update, QA tests and test suite for all platforms. Once this PR is accepted, the release is published and the `develop` branch is merged in the `master` branch.
+
 
 ### Misc useful git tricks
 
@@ -236,7 +194,6 @@ git checkout <her-new-branch>
 -> apply the regular workflow
 ```
 
-
 #### Switch between branches
 
 It is highly recommended to commit (even simply locally) the changes before switching branches.
@@ -250,7 +207,6 @@ git checkout <expected-branch>
 ```
 
 More information there: http://www.gitguys.com/topics/switching-branches-without-committing/
-
 
 #### Git ignore
 
@@ -270,7 +226,6 @@ Ignoring files is managed by adding .gitignore files.
 ```
 
 Complete documentation: http://git-scm.com/docs/gitignore
-
 
 #### Revert a commit
 
