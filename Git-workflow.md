@@ -163,10 +163,15 @@ while (workingOnWebots) {
       -> If more than one review is required, a comment should be posted asking for a
          second (or third reviewer) once the first reviewer accepted the PR.
       if (the PR can be merged) {
-        # The developer has the responsibility to accept/delete the remote/local
-          branches
-        # The developer accepts the PR from the GitHub GUI
-
+        # The developer merges the PR from the GitHub GUI.
+        # GitHub will automatically delete the corresponding branch.
+        # The developer can delete her local branch if any.
+        # Delete the local branch
+          git checkout master
+          git fetch
+          git pull
+          git branch -d <my-new-feature>
+        }
         if (hotfix) {
           # update develop branch
           -> open a new PR from GitHub GUI (green button in 'Code' or
@@ -185,21 +190,7 @@ while (workingOnWebots) {
              member, or a specific developer, or several specific developers.
           -> The reviewer has to submit a review.
           -> Once the PR is approved, the developer can merge it.
-
-          if (newBranchWasCreated)
-            -> The developer has to close and delete the
-               <merge-master-into-develop> branch
-        }
-
-        if (wantToDelete) {
-          # delete the remote branch (GitHub has also a button in the PR to do that)
-          git push origin :<my-new-feature>
-
-          # Delete the local branch
-          git checkout develop
-          git branch -d <my-new-feature> # use '-D' instead of '-d' to delete an
-                                         # un-merged branch
-          break
+          -> if a branch was created, GitHub will automatically delete it.
         }
       }
       else { // not accepted
@@ -294,7 +285,7 @@ git push origin <my-feature>
 
 #### Prune your local fork
 
-When a branch is deleted in remote (typically after deleting a branch from GitHub), a *stale* branch can stay locally.
+When a branch is deleted in remote (typically after merging a PR or explicitly deleting a branch on GitHub), a *stale* branch can stay locally.
 This can be annoying when auto-completing, and using `git branch -a`.
 The following command allows to clean your local directory.
 
