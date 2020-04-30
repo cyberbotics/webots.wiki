@@ -173,15 +173,17 @@ while (workingOnWebots) {
 
 ### Release workflow
 
-### Current release
+#### Current release &rarr; `master`
+
 The `master` branch should always be ready to create a distribution of the current release.
 When all the issues referring to the revision milestone are closed (or moved to another milestone), a new PR should be open containing a tick-box list of all the tests needed before a release can be published, e.g, change log update, QA tests and test suite for all platforms. Once this PR is accepted and merged, the release can be published.
 
-#### Major release
+#### Major release &rarr; `develop`
+
 The `develop` branch should always contain a stable version of the upcoming major release of Webots. When all the issues referring to a major release milestone are closed (or moved to another milestone), a new PR should be open to merge the `develop` branch into the `master` branch. The PR should contain a tick-box list for all the test needed before a release can be published, e.g, change log update, QA tests and test suite for all platforms. Once this PR is accepted, the release is published and the `develop` branch is merged in the `master` branch.
 
 
-### Misc useful git tricks
+### Useful git tricks
 
 #### Branch with multiple developers
 
