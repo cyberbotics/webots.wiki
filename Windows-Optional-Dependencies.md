@@ -53,6 +53,7 @@ python -m pip install psutil
 python -m pip install wmi
 python -m pip install pypiwin32
 python -m pip install requests
+Python -m pip install distro
 ```
 
 ## Automobile tools
