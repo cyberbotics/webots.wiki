@@ -43,18 +43,11 @@ sudo apt install python3.6-dev python3.7-dev python3.8-dev
 
 This is needed only to run Webots as a web service (simulation_server.py in the cloud).
 
-Install the following modules for Python 2.7:
-
-```
-sudo pip install --upgrade pip
-sudo pip install websocket-client tornado nvidia-ml-py psutil requests
-```
-
-Or for Python 3:
+Install the following for Python 3:
 ```
 sudo apt install python3-pip
 sudo -H pip3 install --upgrade pip
-sudo -H pip3 install websocket-client tornado nvidia-ml-py3 psutil requests
+sudo -H pip3 install websocket-client tornado nvidia-ml-py3 psutil requests distro
 ```
 
 Install firejail 0.9.56.2.LTS from sources (default APT version 0.9.52 is buggy!):
