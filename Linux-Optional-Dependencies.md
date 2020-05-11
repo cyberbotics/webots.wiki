@@ -60,6 +60,11 @@ cd ..
 rm -r 0.9.56.2-LTS.tar.gz firejail-0.9.56.2-LTS
 ```
 
+Install `subversion` (used by `simulation_server.py` to checkout GitHub repositories):
+```
+apt-get install subversion
+```
+
 ## Automobile tools
 
 This is needed only if you want to use the automobile tools (including the OpenStreetMap importer)
