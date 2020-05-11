@@ -41,7 +41,7 @@ python -m pip install --upgrade pip
 
 ## Webots web service
 
-This is needed only to run Webots as a web service (simulation_server.py in the cloud).
+This is needed only to run Webots as a web service (*simulation_server.py* in the cloud).
 
 Install Python 3.8 and the following modules:
 
@@ -53,8 +53,13 @@ python -m pip install psutil
 python -m pip install wmi
 python -m pip install pypiwin32
 python -m pip install requests
-Python -m pip install distro
 ```
+
+Install `subversion` (needed by *simulation_server.py* to checkout GitHub repositories):
+```
+pacman -Syuu subversion
+```
+
 
 ## Automobile tools
 
