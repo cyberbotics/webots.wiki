@@ -43,7 +43,7 @@ Complex systems should be broken down into simpler systems. To design a complex 
 #### #CS22 Avoid dependencies
 
 Dependencies are evil:
-- They often rely on source code that suddently becomes not maintained anymore.
+- They often rely on source code that suddenly becomes not maintained anymore.
 - They are often overkill: we need only a few features of the dependency, all the rest is bloating us.
 
 ### #CS40 &rarr; #CS59 Code quality
@@ -56,9 +56,9 @@ Don't complexify algorithms or data structure for optimization reasons. Optimiza
 
 Don't declare or implement unused variables or functions, under the pretext they could be used later. Implement them only when you need them.
 
-#### #CS42 Don't polute namespace
+#### #CS42 Don't pollute namespace
 
-Use global static variables and static functions (C/C++) wherever needed to avoid poluting the global namespace.
+Use global static variables and static functions (C/C++) wherever needed to avoid polluting the global namespace.
 
 #### #CS43 Choose names wisely for function and variable
 
@@ -86,7 +86,7 @@ open_dvd_player(); // NOT: open_DVD_player();
 
 #### #CS46 No useless comments
 
-Don't comment unless stricly needed.
+Don't comment unless strictly needed.
 
 #### #CS47 Don't comment out code
 
