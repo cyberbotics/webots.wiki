@@ -27,23 +27,23 @@
 
 # Adding a new API function
 
-1. Add it in `webots/include/controller/c/webots/`.
-2. Add it in `src/lib/Controller/api/` (don't forget to include a "bad device tag" error message if the function takes a WbDeviceTag).
-3. Add it in `src/lib/Controller/Controller.def`.
-4. Add it in `src/webots/nodes/`.
-5. Add it in `webots/include/controller/cpp/webots/`.
-6. Add it in `webots/resources/languages/cpp/`.
-7. Add it in `webots/resources/languages/java/`, i.e. in Makefile and controller.i.
-8. Add it in `webots/resources/languages/python/` i.e. in Makefile and controller.i.
-9. Add it in `webots/lib/controller/matlab/mgenerate.py` and run it.
-10. Add it in `src/webots/core/WbLanguage.cpp`.
-11. Add it in `webots/docs/reference/'device_name'.md`.
-13. Add a sample usage demo in `webots/projects/sample/`.
-14. Add it in `webots/projects/default/controller/ros/`:
+1. Add it in `/include/controller/c/webots/`.
+2. Add it in `/src/lib/Controller/api/` (don't forget to include a "bad device tag" error message if the function takes a WbDeviceTag).
+3. Add it in `/src/lib/Controller/Controller.def`.
+4. Add it in `/src/webots/nodes/`.
+5. Add it in `/include/controller/cpp/webots/`.
+6. Add it in `/resources/languages/cpp/`.
+7. Add it in `/resources/languages/java/`, i.e. in Makefile and controller.i.
+8. Add it in `/resources/languages/python/` i.e. in Makefile and controller.i.
+9. Add it in `/lib/controller/matlab/mgenerate.py` and run it.
+10. Add it in `/src/webots/core/WbLanguage.cpp`.
+11. Add it in `/docs/reference/'device_name'.md`.
+13. Add a sample usage demo in `/projects/sample/`.
+14. Add it in `/projects/default/controller/ros/`:
     1. Create a service or message description file (if possible use an already existing one or a standard one) `include/srv/<function_name>.srv` or `include/msg/<function_name>.msg`.
     2. Add it in `Ros<Device>` class: define a function callback and a service server (for a service) or a topic (for a message).
     3. If the function corresponds to getting a value that changes at each step (e.g. sensor output) prefer a message/topic to a service.
     4. Try to use as much as possible [standard message types](http://docs.ros.org/api/std_msgs/html/index-msg.html), [sensor message types](http://docs.ros.org/api/sensor_msgs/html/index-msg.html) or [geometry message types](http://docs.ros.org/api/geometry_msgs/html/index-msg.html).
-    5. Add it in the `webots/projects/languages/ros/webots_ros/CMakeLists.txt` file.
-    6. Add a test in `webots/projects/languages/ros/webots_ros/src/complete_test.cpp`.
+    5. Add it in the `/projects/languages/ros/webots_ros/CMakeLists.txt` file.
+    6. Add a test in `/projects/languages/ros/webots_ros/src/complete_test.cpp`.
 15. Add a new API test in `https://github.com/cyberbotics/webots/tree/master/tests/api` (new world and controller).
