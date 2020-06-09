@@ -2,6 +2,11 @@
 
 To build the JAVA API you will need to install the Java Development Kit:
 
+&rarr; Ubuntu 20.04:
+```bash
+sudo apt install openjdk-14-jdk
+```
+
 &rarr; Ubuntu 18.04:
 ```bash
 sudo apt install openjdk-11-jdk
