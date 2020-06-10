@@ -40,7 +40,7 @@
 11. Add it in `/docs/reference/'device_name'.md`.
 13. Add a sample usage demo in `/projects/sample/`.
 14. Add it in `/projects/default/controller/ros/`:
-    1. Create a service or message description file (if possible use an already existing one or a standard one) `include/srv/<function_name>.srv` or `include/msg/<function_name>.msg`.
+    1. Create a service or message description file (if possible use an already existing one or a standard one) `include/srv/<function_name>.srv` or `include/msg/<function_name>.msg` and run `/projects/default/controllers/ros/headersGenerator.py` to generate headers.
     2. Add it in `Ros<Device>` class: define a function callback and a service server (for a service) or a topic (for a message).
     3. If the function corresponds to getting a value that changes at each step (e.g. sensor output) prefer a message/topic to a service.
     4. Try to use as much as possible [standard message types](http://docs.ros.org/api/std_msgs/html/index-msg.html), [sensor message types](http://docs.ros.org/api/sensor_msgs/html/index-msg.html) or [geometry message types](http://docs.ros.org/api/geometry_msgs/html/index-msg.html).
