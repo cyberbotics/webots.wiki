@@ -36,6 +36,8 @@ sudo ln -s /usr/bin/clang-format-6.0 /usr/bin/clang-format
 
 It may be needed to patch atom beautify with this: https://github.com/Glavin001/atom-beautify/issues/2290
 
+On Windows, simply type: `pacman -S mingw-w64-x86_64-clang` to install it under MSYS2.
+
 On macOS, simply type:
 
 ```
