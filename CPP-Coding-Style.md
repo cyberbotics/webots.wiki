@@ -36,8 +36,6 @@ sudo ln -s /usr/bin/clang-format-6.0 /usr/bin/clang-format
 
 It may be needed to patch atom beautify with this: https://github.com/Glavin001/atom-beautify/issues/2290
 
-On Windows, simply type: `pacman -S mingw-w64-x86_64-clang` to install it under MSYS2.
-
 On macOS, simply type:
 
 ```
@@ -57,7 +55,7 @@ make MATCHCOMPILER=yes FILESDIR=/usr/share/cppcheck HAVE_RULES=yes
 sudo make install FILESDIR=/usr/share/cppcheck/
 ```
 
-On Windows, the latest version of `cppcheck` is available as a MSYS64 package and is installed by the MSYS64 installer script: https://github.com/cyberbotics/webots/blob/master/src/install_scripts/msys64_installer.sh
+On Windows, the latest versions of `cppcheck` and `clang-format` are available in MSYS64 packages and are installed by the MSYS64 installer script: [msys64_installer.sh --dev](https://github.com/cyberbotics/webots/blob/master/src/install_scripts/msys64_installer.sh)
 
 On macOS, simply type:
 
