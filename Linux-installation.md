@@ -1,4 +1,4 @@
-## Prerequisites Packages
+## Prerequisites Packages [master]
 
 The following Linux packages are needed and can easily be installed from the terminal:
 
@@ -33,6 +33,11 @@ sudo apt install libassimp-dev
 
 ## Clone the Github Repository
 
+Install git:
+```
+sudo apt install git
+```
+
 Create the development directory in your home directory and clone the repository.
 
 *Note*: instead of cloning https://github.com/cyberbotics/webots.git, we recommend to create your own [fork](https://github.com/cyberbotics/webots/fork) and clone it, so that you can commit your changes directly on it.
@@ -43,6 +48,14 @@ git config --global user.name "Your Name"
 git config --global push.default simple
 git clone --recurse-submodules -j8 https://github.com/cyberbotics/webots.git
 cd webots
+```
+
+## Install Prerequisites Packages [develop]
+
+The Webots dependencies can be installed with the following script:
+
+```
+./src/install_scripts/linux_optional_compilation_dependencies.sh
 ```
 
 ## Setup your bash profile
