@@ -1,4 +1,11 @@
-## Java
+## Install Optional Packages [develop]
+
+The Webots optional dependencies can be installed with the following script:
+```
+src/install_scripts/linux_optional_compilation_dependencies.sh
+```
+
+## Java [master]
 
 To build the JAVA API you will need to install the Java Development Kit:
 
@@ -17,7 +24,7 @@ sudo apt install openjdk-11-jdk
 sudo apt install openjdk-8-jdk
 ```
 
-### Node.js
+### Node.js [master]
 
 A recent version (>= 10) of Node.js npm is needed to build `webots.min.js`:
 
@@ -34,7 +41,7 @@ sudo apt-get install nodejs
 rm nodesource_setup.sh
 ```
 
-## Python 3.6/3.7/3.8 on Ubuntu 16.04/18.04/20.04
+## Python 3.6/3.7/3.8 on Ubuntu 16.04/18.04/20.04 [master]
 
 To install Python 3.6, 3.7 and 3.8 on Ubuntu 16.04 (and Python 3.8 on Ubuntu 18.04), you will need to add a new PPA:
 
