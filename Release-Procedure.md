@@ -97,6 +97,12 @@ gpg --clearsign --output  InRelease Release
 3. Announce the release on Twitter/Discord/LinkedIn
 4. Announce the release privately to the users waiting for it.
 5. Update Wikipedia (at least the release): https://en.wikipedia.org/wiki/Webots
+6. Update the version on the `webots` repo.
+7. Update the other repos:
+   - https://github.com/cyberbotics/webots_ros
+   - https://github.com/cyberbotics/webots_ros2
+   - https://github.com/cyberbotics/urdf2webots
+   - https://github.com/cyberbotics/webots-snap
 
 Supplementary tasks in case of a In case of a major release:
 1. Announce the release on the robotics-worldwide and euron-dist mailing lists.
