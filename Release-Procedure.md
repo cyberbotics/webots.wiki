@@ -104,7 +104,7 @@ gpg --clearsign --output  InRelease Release
    - https://github.com/cyberbotics/urdf2webots
    - https://github.com/cyberbotics/webots-snap
 
-Supplementary tasks in case of a In case of a major release:
+Supplementary tasks in case of a major release:
 1. Announce the release on the robotics-worldwide and euron-dist mailing lists.
 2. Announce the release on the blog.
 3. Announce the release on the newsletter.
