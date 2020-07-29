@@ -75,7 +75,7 @@ cd binary-amd64
 gzip -c Packages > Packages.gz
 bzip2 -c Packages > Packages.bz2
 echo "Archive: stable" > Release
-echo "Component: main" >> Relase
+echo "Component: main" >> Release
 echo "Origin: Cyberbotics Ltd." >> Release
 echo "Label: Cyberbotics Ltd. Debian repository" >> Release
 echo "Architecture: amd64" >> Release
