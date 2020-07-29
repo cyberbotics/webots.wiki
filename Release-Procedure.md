@@ -56,10 +56,6 @@ make distrib -jX
 # the package is generated into `~/distribution/`.
 ```
 
-### snap package
-
-The snap package should be created manually from the [webots-snap](https://github.com/cyberbotics/webots-snap) repo (check the wiki for instructions: https://github.com/cyberbotics/webots-snap/wiki#package-creation)
-
 # Release tasks
 
 1. Upload all the installer files to a GitHub release (if not done by Travis).
