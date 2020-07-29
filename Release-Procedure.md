@@ -5,7 +5,7 @@
    - Create the Github milestone for the next release.
    - Assign remaining issues.
    - Assign testing OS for the QA tests.
-   - Create the QA issue based on this template: https://github.com/cyberbotics/webots/issues/1164
+   - Create the QA as a google docs spreadsheet based on this template: https://github.com/cyberbotics/webots/issues/1164
    - Make sure that the release procedure is followed.
    - Make sure that everything is ready before the actual release (blog post, announcement, etc.).
    - Know during the whole release process at any time who is doing what.
@@ -104,7 +104,7 @@ gpg --clearsign --output  InRelease Release
    - https://github.com/cyberbotics/urdf2webots
    - https://github.com/cyberbotics/webots-snap
 
-Supplementary tasks in case of a major release:
+Supplementary tasks in case of a In case of a major release:
 1. Announce the release on the robotics-worldwide and euron-dist mailing lists.
 2. Announce the release on the blog.
 3. Announce the release on the newsletter.
