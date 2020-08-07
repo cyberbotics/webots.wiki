@@ -30,8 +30,8 @@ cd webots
 Check the content of `src/install_scripts/bash_profile.mac` and append it at the end of your `~/.bash_profile`:
 
 ```shell
-cat src/install_scripts/bash_profile.mac >> ~/.bash_profile
-cat src/install_scripts/bash_profile.mac >> ~/.zprofile
+cat scripts/install/bash_profile.mac >> ~/.bash_profile
+cat scripts/install/bash_profile.mac >> ~/.zprofile
 source ~/.bash_profile
 ```
 
@@ -41,7 +41,7 @@ If needed, follow these [instructions](/cyberbotics/webots/wiki/macOS-Optional-D
 
 ## Build Webots
 
-Compile Webots and automatically download the required resources in the `depencencies` folder:
+Compile Webots and automatically download the required resources in the `dependencies` folder:
 
 `make -jX`
 
