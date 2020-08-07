@@ -2,7 +2,7 @@
 
 The Webots optional dependencies can be installed with the following script:
 ```
-src/install_scripts/linux_optional_compilation_dependencies.sh
+scripts/install/linux_optional_compilation_dependencies.sh
 ```
 
 ## Webots web service
