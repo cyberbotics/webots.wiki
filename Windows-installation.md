@@ -25,10 +25,10 @@ cd webots
 
 ## Setup your bash profile
 
-Append `src/install_scripts/bash_profile.windows` at the end of your `~/.bash_profile` and check and edit the result:
+Append `scripts/install/bash_profile.windows` at the end of your `~/.bash_profile` and check and edit the result:
 
 ```shell
-cat src/install_scripts/bash_profile.windows >> ~/.bash_profile
+cat scripts/install/bash_profile.windows >> ~/.bash_profile
 ```
 
 Restart MSYS2.
@@ -36,7 +36,7 @@ Restart MSYS2.
 ## Install the MSYS2 Dependencies
 
 ``` shell
-src/install_scripts/msys64_installer.sh
+scripts/install/msys64_installer.sh
 ```
 
 ## Install Optional Dependencies [ optional ]
@@ -45,7 +45,7 @@ If needed, follow these [instructions](/cyberbotics/webots/wiki/Windows-Optional
 
 ## Build Webots
 
-Compile Webots and automatically download the required resources in the `depencencies` folder:
+Compile Webots and automatically download the required resources in the `dependencies` folder:
 
 `make -jX`
 
