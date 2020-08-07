@@ -12,7 +12,7 @@ These packages may be installed individually with the `pacman -S <package_name>`
 Alternatively, you can install all of them from the following script:
 
 ``` shell
-./src/install_scripts/msys64_installer.sh --all
+./scripts/install/msys64_installer.sh --all
 ```
 
 ## Test and Debugging packages
@@ -24,7 +24,7 @@ Some extra msys64 packages are useful to contribute to the development:
 To install all these packages in addition to the previous ones, launch the script with the '--dev' argument instead:
 
 ``` shell
-./src/install_scripts/msys64_installer.sh --dev
+./scripts/install/msys64_installer.sh --dev
 ```
 
 ## Python
@@ -117,6 +117,6 @@ _Note: it may sometimes break Webots if an updated package is broken or incompat
 
 ```
 pacman -Syuu
-cd $WEBOTS_HOME/src/install_scripts/
+cd $WEBOTS_HOME/scripts/install/
 ./msys64_installer.sh
 ```
