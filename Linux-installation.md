@@ -22,15 +22,15 @@ cd webots
 The Webots dependencies can be installed with the following script:
 
 ```
-src/install_scripts/linux_compilation_dependencies.sh
+scripts/install/linux_compilation_dependencies.sh
 ```
 
 ## Setup your bash profile
 
-Check the content of `src/install_scripts/bashrc.linux` and append it at the end of your `~/.bashrc`:
+Check the content of `scripts/install/bashrc.linux` and append it at the end of your `~/.bashrc`:
 
 ```shell
-cat src/install_scripts/bashrc.linux >> ~/.bashrc
+cat scripts/install/bashrc.linux >> ~/.bashrc
 source ~/.bashrc
 ```
 
