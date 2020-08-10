@@ -5,7 +5,7 @@
    2. Add a .png image of size 128x128 pixels in `webots/resources/nodes/icons/`.
    3. Add .cpp and .hpp files in `src/webots/nodes`, and add a new entry in `src/webots/Makefile`.
    4. Add an enum entry in `webots/include/controller/c/webots/nodes.h` and `webots/include/controller/cpp/webots/Node.hpp`.
-   5. Add the node name in `wb_node_get_name()` function in `src/lib/Controller/api/node.c`.
+   5. Add the node name in `wb_node_get_name()` function in `src/Controller/api/node.c`.
    6. Add a `gen_const()` entry in `webots/lib/controller/matlab/mgenerate.py` and run it.
    7. Add the node in `src/webots/nodes/utils/WbConcreteNodeFactory.cpp`.
    8. Add the node in `src/webots/nodes/utils/WbNodeUtilities.cpp`.
@@ -28,8 +28,8 @@
 # Adding a new API function
 
 1. Add it in `/include/controller/c/webots/`.
-2. Add it in `/src/lib/Controller/api/` (don't forget to include a "bad device tag" error message if the function takes a WbDeviceTag).
-3. Add it in `/src/lib/Controller/Controller.def`.
+2. Add it in `/src/Controller/api/` (don't forget to include a "bad device tag" error message if the function takes a WbDeviceTag).
+3. Add it in `/src/Controller/Controller.def`.
 4. Add it in `/src/webots/nodes/`.
 5. Add it in `/include/controller/cpp/webots/`.
 6. Add it in `/resources/languages/cpp/`.
