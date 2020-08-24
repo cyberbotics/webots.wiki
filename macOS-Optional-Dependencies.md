@@ -31,7 +31,7 @@ npm install -g appdmg
 In order to launch Webots directly from Finder you could create a Webots.app directory with symbolic links to the Webots local repository content as following:
 
 ```
-cd ~/develop
+cd ~
 mkdir Webots.app
 cd Webots.app/
 ln -s ${WEBOTS_HOME}/Contents Contents
