@@ -100,6 +100,6 @@ gpg --clearsign --output  InRelease Release
    - https://github.com/cyberbotics/webots-snap
 
 [major releases only]:
-1. Announce the release on the robotics-worldwide and euron-dist mailing lists.
-2. Announce the release on the blog.
-3. Announce the release on the newsletter.
+8. Announce the release on the robotics-worldwide and euron-dist mailing lists.
+9. Announce the release on the blog.
+10. Announce the release on the newsletter.
