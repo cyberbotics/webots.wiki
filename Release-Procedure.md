@@ -6,19 +6,18 @@
    - Assign remaining issues.
    - Assign testing OS for the QA tests.
    - Create the QA as a [google docs spreadsheet](https://docs.google.com/spreadsheets) based on [this template](https://docs.google.com/spreadsheets/d/1PB5OqVs3sgloeNiavU90PZb_4fE_IJTwL-m1WLNlcfI/edit?usp=sharing)
-   - Make sure that the release procedure is followed.
-   - Make sure that everything is ready before the actual release (blog post, announcement, etc.).
+   - Make sure that everything is ready before the actual release (blog post [major releases only], announcement, etc.).
    - Know during the whole release process at any time who is doing what.
    - At least every day:
       - Check the progress of everyone.
       - Report overall release status to the whole team.
       - Re-assign remaining issues depending on progress.
-1. Write a blog post announcing the new release, see this [example](https://cyberbotics.com/doc/blog/Webots-2019-a-release), the newsletter and twitter/Discord/etc. announcement.
+1. [major releases only] Write a blog post announcing the new release, see this [example](https://cyberbotics.com/doc/blog/Webots-2019-a-release), the newsletter and twitter/Discord/etc. announcement.
 2. Make sure that all the [remaining issues](https://github.com/cyberbotics/webots/issues) corresponding to the release milestone are well sorted according to these rules:
     - Regressions and other important issues such as crashes should be fixed for the next release.
     - Depending on the urgency to release, eventually postpone the other issues and create new milestones.
 3. Update the doc with `docs/guide/generate_objects_doc.py` and `docs/generate_thumbnails.py`.
-4. Update all the worlds using `scripts/packaging/update_all_worlds.py`.
+4. [major releases only] Update all the worlds using `scripts/packaging/update_all_worlds.py`.
 5. Make sure no released worlds produce unwanted warning by running the `tests/manual_tests/test_worlds_warnings.py` script (may take a long time).
 6. If new robots/simulations are available, eventually improve the guided tour.
 7. **while (issues are reported)**
@@ -42,8 +41,8 @@ Then, create a tag with the last commit on the Webots repository. Example:
 cd ~/develop/webots
 git checkout master
 git pull origin master
-git tag -a R2018a -m "Webots R2018a"
-git push origin R2018a
+git tag -a R2021a -m "Webots R2021a"
+git push origin R2021a
 ```
 
 Travis will then create the packages and upload them to a new release.
@@ -67,8 +66,8 @@ mkdir debian
 cd debian
 mkdir binary-amd64
 cd binary-amd64
-wget https://github.com/cyberbotics/webots/releases/download/R2020a/webots_2020a_amd64.deb
-echo "RewriteRule ^(.*).deb$ https://github.com/cyberbotics/webots/releases/download/R2020a/\$1.deb [R=301,L]" > .htaccess
+wget https://github.com/cyberbotics/webots/releases/download/R2021a/webots_2021a_amd64.deb
+echo "RewriteRule ^(.*).deb$ https://github.com/cyberbotics/webots/releases/download/R2021a/\$1.deb [R=301,L]" > .htaccess
 cd ..
 apt-ftparchive packages binary-amd64 > binary-amd64/Packages
 cd binary-amd64
@@ -100,7 +99,7 @@ gpg --clearsign --output  InRelease Release
    - https://github.com/cyberbotics/urdf2webots
    - https://github.com/cyberbotics/webots-snap
 
-Supplementary tasks in case of a major release:
+[major releases only]:
 1. Announce the release on the robotics-worldwide and euron-dist mailing lists.
 2. Announce the release on the blog.
 3. Announce the release on the newsletter.
