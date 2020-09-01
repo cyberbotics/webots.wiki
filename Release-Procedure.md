@@ -6,18 +6,18 @@
    - Assign remaining issues.
    - Assign testing OS for the QA tests.
    - Create the QA as a [google docs spreadsheet](https://docs.google.com/spreadsheets) based on [this template](https://docs.google.com/spreadsheets/d/1PB5OqVs3sgloeNiavU90PZb_4fE_IJTwL-m1WLNlcfI/edit?usp=sharing)
-   - Make sure that everything is ready before the actual release (blog post [major releases only], announcement, etc.).
+   - Make sure that everything is ready before the actual release (blog post *[major releases only]*, announcement, etc.).
    - Know during the whole release process at any time who is doing what.
    - At least every day:
       - Check the progress of everyone.
       - Report overall release status to the whole team.
       - Re-assign remaining issues depending on progress.
-1. [major releases only] Write a blog post announcing the new release, see this [example](https://cyberbotics.com/doc/blog/Webots-2019-a-release), the newsletter and twitter/Discord/etc. announcement.
+1. *[major releases only]* Write a blog post announcing the new release, see this [example](https://cyberbotics.com/doc/blog/Webots-2019-a-release), the newsletter and twitter/Discord/etc. announcement.
 2. Make sure that all the [remaining issues](https://github.com/cyberbotics/webots/issues) corresponding to the release milestone are well sorted according to these rules:
     - Regressions and other important issues such as crashes should be fixed for the next release.
     - Depending on the urgency to release, eventually postpone the other issues and create new milestones.
 3. Update the doc with `docs/guide/generate_objects_doc.py` and `docs/generate_thumbnails.py`.
-4. [major releases only] Update all the worlds using `scripts/packaging/update_all_worlds.py`.
+4. *[major releases only]* Update all the worlds using `scripts/packaging/update_all_worlds.py`.
 5. Make sure no released worlds produce unwanted warning by running the `tests/manual_tests/test_worlds_warnings.py` script (may take a long time).
 6. If new robots/simulations are available, eventually improve the guided tour.
 7. **while (issues are reported)**
@@ -99,7 +99,7 @@ gpg --clearsign --output  InRelease Release
    - https://github.com/cyberbotics/urdf2webots
    - https://github.com/cyberbotics/webots-snap
 
-[major releases only]:
+*[major releases only]*:
 
 8. Announce the release on the robotics-worldwide and euron-dist mailing lists.
 9. Announce the release on the blog.
