@@ -5,7 +5,7 @@ To create a `webots_ros` package compatible with your branch, you have to compil
 cd $WEBOTS_HOME
 git submodule update
 cd ~/catkin_ws
-cp -r $WEBOTS_HOMEresources/webots_ros src/webots_ros
+cp -r $WEBOTS_HOME/resources/webots_ros src/webots_ros
 catkin_make
 ```
 
