@@ -29,7 +29,7 @@
 - [Valgrind](/cyberbotics/webots/wiki/Valgrind)
 - [apitrace](/cyberbotics/webots/wiki/apitrace)
 - [Docker](/cyberbotics/webots/wiki/Docker)
-- [Testing ROS controller](/cyberbotics/webots/wiki/Docker)
+- [Testing the ROS controller](/cyberbotics/webots/wiki/Testing-the-ROS-controller)
 
 ## Technical Docs
 
