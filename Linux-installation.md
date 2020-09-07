@@ -22,7 +22,7 @@ cd webots
 The Webots dependencies can be installed with the following script:
 
 ```
-scripts/install/linux_compilation_dependencies.sh
+sudo scripts/install/linux_compilation_dependencies.sh
 ```
 
 ## Setup your bash profile
