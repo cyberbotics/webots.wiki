@@ -55,6 +55,10 @@ make distrib -jX
 # the package is generated into `~/distribution/`.
 ```
 
+### Snap and Docker Releases
+
+The tag should be created on the [webots-snap](https://github.com/cyberbotics/webots-snap) and [webots-docker](https://github.com/cyberbotics/webots-docker) repositories too, this will create the corresponding packages.
+
 # Release tasks
 
 1. Upload all the installer files to a GitHub release (if not done by Travis).
