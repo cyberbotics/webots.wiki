@@ -98,6 +98,7 @@ gpg --clearsign --output  InRelease Release
    - https://github.com/cyberbotics/webots_ros2
    - https://github.com/cyberbotics/urdf2webots
    - https://github.com/cyberbotics/webots-snap
+   - https://github.com/cyberbotics/webots-docker
 
 *[major releases only]*:
 
