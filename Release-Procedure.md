@@ -103,6 +103,7 @@ gpg --clearsign --output  InRelease Release
    - https://github.com/cyberbotics/urdf2webots
    - https://github.com/cyberbotics/webots-snap
    - https://github.com/cyberbotics/webots-docker
+   - https://github.com/Homebrew/homebrew-cask/blob/master/Casks/webots.rb#L2-L3
 
 *[major releases only]*:
 
