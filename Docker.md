@@ -17,15 +17,29 @@ sudo docker run -it cyberbotics/webots:R2020b-rev1-ubuntu20.04 bash
 
 ### Start an Ubuntu 16.04/18.04 Docker Image in Bash Mode.
 
-A Ubuntu 16.04 image can be started with the following command (the image will be downloaded the first time):
-```
-sudo docker run -it ubuntu:16.04 bash
-```
+A Ubuntu image can be started with the following command (the image will be downloaded the first time):
+* Ubuntu 16.04
+    ```
+    sudo docker run -it ubuntu:16.04 bash
+    ```
+* Ubuntu 18.04
+    ```
+    sudo docker run -it ubuntu:18.04 /bin/bash
+    ```
 
-For Ubuntu 18.04 use instead:
-```
-sudo docker run -it ubuntu:18.04 /bin/bash
-```
+But if you want to run Webots with GUI and GPU acceleration, then you should consider starting one of [nvidia/cudagl](https://hub.docker.com/r/nvidia/cudagl)` Ubuntu images. For example:
+* Ubuntu 16.04
+    ```
+    sudo docker run -it nvidia/cudagl:10.0-devel-ubuntu16.04 bash
+    ```
+* Ubuntu 18.04
+    ```
+    sudo docker run -it nvidia/cudagl:10.0-devel-ubuntu18.04 /bin/bash
+
+* Ubuntu 20.04
+    ```
+    sudo docker run -it nvidia/cudagl:10.0-devel-ubuntu20.04 /bin/bash
+
 
 ### Get and Compile Webots
 
@@ -43,32 +57,36 @@ git submodule update
 Install the Webots dependencies running the scripts contained in the Webots repo:
 ```
 scripts/install/linux_optional_compilation_dependencies.sh
-export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64
 apt update && apt install -y unzip zip xvfb xserver-xorg-video-dummy xpra xorg-dev libgl1-mesa-dev mesa-utils libgl1-mesa-glx  
 ```
+
+If you didn't use the `nvidia/cudagl` Docker image, you should also install these additional packages:
+```
+apt update && apt install -y xserver-xorg-video-dummy xpra xorg-dev libgl1-mesa-dev mesa-utils libgl1-mesa-glx  
+```
+
+Setup the Java home path depending on the Ubuntu distribution:
+* Ubuntu 16.04
+    ```
+    export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64
+    ```
+* Ubuntu 18.04
+    ```
+    export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64
+    ```
+* Ubuntu 20.04
+    ```
+    export JAVA_HOME=/usr/lib/jvm/java-14-openjdk-amd64
+    ```
 
 Then, compile Webots:
 ```
 make -jX
 ```
 
-### Publish the Image
-
-You have to commit the current docker container:
-```
-sudo docker commit CONTAINER cyberbotics/webots:R2019b-rev1
-# replace 'CONTAINER' by the ID of the container, you can get it with: 'sudo docker container ls'
-```
-
-Then login to the cyberbotics account and publish it:
-```
-sudo docker login
-sudo docker push cyberbotics/webots:R2019b-rev1
-```
-
 ***
 
-## Run Webots
+## Run Webots Headless
 
 In order to run Webots you will need to start a virtual screen and set a few environmental variables:
 ```
@@ -80,15 +98,17 @@ Xvfb :99 -screen 0 1024x768x16 &
 cd ~/webots
 ```
 
-You can now start Webots (gui will not be visible), do not forget to start it with the `--stdout --stderr --batch --no-sandbox` options.
+You can now start Webots (GUI will not be visible), do not forget to start it with the `--stdout --stderr --batch --no-sandbox` options.
+
+Additional instructions to run Webots with the GUI could be found [here](https://cyberbotics.com/doc/guide/installation-procedure#installing-the-docker-image).
 
 ## Run Streaming Server in Docker Container
 
 You can easily reuse the cyberbotics/webots image to run a simulation server in Docker.
 Here is an example of Dockerfile :
 
-```FROM cyberbotics/webots:R2019b-rev1
-RUN apt install nano psmisc
+```FROM cyberbotics/webots:R2020b-rev1-ubuntu18.04
+RUN apt install nano psmisc python-pip
 RUN pip install websocket-client tornado nvidia-ml-py psutil requests
 ENV AUDIODEV=null
 ENV DEBIAN_FRONTEND=noninteractive
