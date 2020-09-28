@@ -20,26 +20,27 @@ sudo docker run -it cyberbotics/webots:R2020b-rev1-ubuntu20.04 bash
 A Ubuntu image can be started with the following command (the image will be downloaded the first time):
 * Ubuntu 16.04
     ```
-    sudo docker run -it ubuntu:16.04 bash
+    sudo docker run -it ubuntu:16.04 /bin/bash
     ```
 * Ubuntu 18.04
     ```
     sudo docker run -it ubuntu:18.04 /bin/bash
     ```
 
-But if you want to run Webots with GUI and GPU acceleration, then you should consider starting one of [nvidia/cudagl](https://hub.docker.com/r/nvidia/cudagl)` Ubuntu images. For example:
+But if you want to run Webots with GUI and GPU acceleration, then you should consider starting one of [nvidia/cudagl](https://hub.docker.com/r/nvidia/cudagl) Ubuntu images. For example:
 * Ubuntu 16.04
     ```
-    sudo docker run -it nvidia/cudagl:10.0-devel-ubuntu16.04 bash
+    sudo docker run -it nvidia/cudagl:10.0-devel-ubuntu16.04 /bin/bash
     ```
 * Ubuntu 18.04
     ```
     sudo docker run -it nvidia/cudagl:10.0-devel-ubuntu18.04 /bin/bash
+    ```
 
 * Ubuntu 20.04
     ```
     sudo docker run -it nvidia/cudagl:10.0-devel-ubuntu20.04 /bin/bash
-
+    ```
 
 ### Get and Compile Webots
 
