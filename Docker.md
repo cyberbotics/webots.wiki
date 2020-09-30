@@ -58,7 +58,7 @@ git submodule update
 Install the Webots dependencies running the scripts contained in the Webots repo:
 ```
 scripts/install/linux_optional_compilation_dependencies.sh
-apt update && apt install -y unzip zip xvfb xserver-xorg-video-dummy xpra xorg-dev libgl1-mesa-dev mesa-utils libgl1-mesa-glx  
+apt update && apt install -y unzip zip xvfb
 ```
 
 If you didn't use the `nvidia/cudagl` Docker image, you should also install these additional packages:
