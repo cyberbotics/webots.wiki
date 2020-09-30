@@ -108,20 +108,24 @@ Additional instructions to run Webots with the GUI could be found [here](https:/
 You can easily reuse the cyberbotics/webots image to run a simulation server in Docker.
 Here is an example of Dockerfile :
 
-```FROM cyberbotics/webots:R2020b-rev1-ubuntu18.04
-RUN apt install nano psmisc python-pip
-RUN pip install websocket-client tornado nvidia-ml-py psutil requests
+```
+FROM cyberbotics/webots:R2020b-rev1-ubuntu18.04
+
+RUN apt update
+RUN apt install -y nano psmisc python3-pip
+RUN pip3 install websocket-client tornado nvidia-ml-py psutil requests distro
+RUN pip3 install -U pynvml --user
 ENV AUDIODEV=null
 ENV DEBIAN_FRONTEND=noninteractive
 ENV DISPLAY=:99
 ENV LIBGL_ALWAYS_SOFTWARE=true
-ENV WEBOTS_HOME=/root/webots
+ENV WEBOTS_HOME=/usr/local/webots
 ENV QTWEBENGINE_DISABLE_SANDBOX=1
-ADD server/config /root/webots/resources/web/server/config
-ADD server/key /root/webots/resources/web/server/key
-ADD server.sh /root/server.sh
-RUN chmod 654 /root/server.sh
-CMD ["/root/server.sh", ""]
+COPY server/config /usr/local/webots/resources/web/server/config
+COPY server/key /usr/local/webots/resources/web/server/key
+COPY server.sh /usr/local/server.sh
+RUN chmod 654 /usr/local/server.sh
+CMD ["/usr/local/server.sh", ""]
 ```
 
 With the `server.sh` script:
@@ -133,13 +137,34 @@ cd $WEBOTS_HOME/resources/web/server
 while true; do sleep 1000; done
 ```
 
+
 Note that you need to copy the `config` and `key` files specific to your application.
 In this example these files are used:
 - `key/localhost`
-- `config/simulation/local.json`
-- `config/session/local.json` 
+- `config/simulation/local.json`, for example:
+    ```
+    {
+      "keyDir": "$WEBOTS_HOME/resources/web/server/key"
+    }
+    ```
+- `config/session/local.json`, for example:
+    ```
+    {
+      "port": 1999,
+      "server": "localhost",
+      "simulationServers": [
+        "localhost:2000"
+      ]
+    }
+    ``` 
+
+You can build your Docker image using the following instruction:
+```
+cd <Dockerfile-path>
+docker build -t <streaming-server-image> .
+```
 
 Then, when running it, you have to open the ports, for example executing:
 ```
-sudo docker run -d -p 1999:1999 -p 2000:2000 -p 2001:2001 -it <streaming-server-image>
+sudo docker run -p 1999-2100:1999-2100 -it <streaming-server-image>
 ```
