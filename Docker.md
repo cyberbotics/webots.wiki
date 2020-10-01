@@ -145,7 +145,7 @@ In this example these files are used:
 - `config/simulation/local.json`, for example:
     ```
     {
-      "keyDir": "$WEBOTS_HOME/resources/web/server/key"
+      "port": 2000
     }
     ```
 - `config/session/local.json`, for example:
