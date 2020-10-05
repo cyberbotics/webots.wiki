@@ -112,21 +112,18 @@ Here is an example of Dockerfile :
 FROM cyberbotics/webots:R2020b-rev1-ubuntu18.04
 
 RUN apt update
-RUN apt install -y nano psmisc firejail python3-pip
-RUN pip3 install websocket-client tornado nvidia-ml-py psutil requests distro
-RUN pip3 install -U pynvml --user
+RUN apt install -y python3-pip firejail
+RUN pip3 install tornado pynvml psutil requests distro
 ENV AUDIODEV=null
 ENV DEBIAN_FRONTEND=noninteractive
 ENV DISPLAY=:99
-ENV LIBGL_ALWAYS_SOFTWARE=true
 ENV WEBOTS_HOME=/usr/local/webots
 ENV QTWEBENGINE_DISABLE_SANDBOX=1
-RUN echo 'alias python=python3' >> ~/.bashrc
 COPY server/config /usr/local/webots/resources/web/server/config
 COPY server/key /usr/local/webots/resources/web/server/key
 COPY server.sh /usr/local/server.sh
 RUN chmod 654 /usr/local/server.sh
-CMD ["/usr/local/server.sh", ""]
+ENTRYPOINT ["/usr/local/server.sh", ""]
 ```
 
 With the `server.sh` script:
@@ -134,8 +131,8 @@ With the `server.sh` script:
 #!/bin/sh
 Xvfb :99 -screen 0 1024x768x16 &
 cd $WEBOTS_HOME/resources/web/server
-./server.sh start
-while true; do sleep 1000; done
+python3 simulation_server.py config/simulation/local.json >/dev/null &
+python3 session_server.py config/session/local.json >/dev/null
 ```
 
 
