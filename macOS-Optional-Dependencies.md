@@ -1,6 +1,6 @@
-### Python 3.7 and 3.8
+### Python 3.7, 3.8 and 3.9
 
-To use the Python API you will need to install the latest version of Python 3.7 and 3.8 from https://www.python.org
+To use the Python API you will need to install the latest version of Python 3.7, 3.8 and 3.9 from https://www.python.org
 
 ### Java
 
