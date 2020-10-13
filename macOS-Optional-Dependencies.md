@@ -1,6 +1,11 @@
 ### Python 3.7, 3.8 and 3.9
 
 To use the Python API you will need to install the latest version of Python 3.7, 3.8 and 3.9 from https://www.python.org
+And the brew version too:
+```
+brew update
+brew install python@3.7 python@3.8 python@3.9
+```
 
 ### Java
 
