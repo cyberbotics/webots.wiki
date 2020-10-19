@@ -127,6 +127,11 @@ while (workingOnWebots) {
       -> The reviewer can post a review icon (":eyes:") when he starts the review
          (to avoid that multiple developers review at the same time) and start the
          review.
+      -> If a PR is not any more ready for review (e.g., the developer is working on
+         it following up a comment), it should be set back to a draft.
+      -> When the PR is ready for review again, the developer must ensure this is clear
+         for reviewer: either a new review is explicitly requested or a message should
+         be posted answering the comment and saying the PR is ready for review again.
       -> When a PR is approved, the author can merge it (if nobody else marked that he
          is reviewing the PR)
       -> If more than one review is required, a comment should be posted asking for a
