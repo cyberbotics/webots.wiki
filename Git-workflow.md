@@ -128,7 +128,8 @@ while (workingOnWebots) {
          (to avoid that multiple developers review at the same time) and start the
          review.
       -> If a PR is not any more ready for review (e.g., the developer is working on
-         it following up a comment), it should be set back to a draft.
+         it following up a comment), it should be set back to a draft. Removing and
+         re-adding the reviewer(s) should be avoided.
       -> When the PR is ready for review again, the developer must ensure this is clear
          for reviewer: either a new review is explicitly requested or a message should
          be posted answering the comment and saying the PR is ready for review again.
