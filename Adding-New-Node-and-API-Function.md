@@ -46,5 +46,6 @@
     4. Try to use as much as possible [standard message types](http://docs.ros.org/api/std_msgs/html/index-msg.html), [sensor message types](http://docs.ros.org/api/sensor_msgs/html/index-msg.html) or [geometry message types](http://docs.ros.org/api/geometry_msgs/html/index-msg.html).
     5. Add it in the `/resources/webots_ros/CMakeLists.txt` and `/projects/languages/ros/webots_ros/CMakeLists.txt` file.
     6. Add a test in /resources/webots_ros/src/complete_test.cpp``and `/projects/languages/ros/webots_ros/src/complete_test.cpp`.
-    7. Commit changes to the `webots_ros` repository
+    7. Commit changes to the `webots_ros` repository.
+    8. Sync `webots_ros` submodule.
 15. Add a new API test in [`/tests/api`](https://github.com/cyberbotics/webots/tree/master/tests/api) (new world and controller).
