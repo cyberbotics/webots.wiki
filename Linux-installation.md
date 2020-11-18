@@ -25,6 +25,11 @@ The Webots dependencies can be installed with the following script:
 sudo scripts/install/linux_compilation_dependencies.sh
 ```
 
+If you are using a headless system, then you also have to install `xvfb` to compile and run Webots:
+```
+sudo apt install xvfb
+```
+
 ## Setup your bash profile
 
 Check the content of `scripts/install/bashrc.linux` and append it at the end of your `~/.bashrc`:
