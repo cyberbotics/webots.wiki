@@ -77,7 +77,7 @@ Install the 64-bit version of the Java SE 8 Development Kit (JDK) from the [orac
 
 Node.js is needed to create `webots.min.js`. It can be installed from the following script:
 ``` shell
-./src/install_scripts/nodejs_windows_installer.sh
+./scripts/install//nodejs_windows_installer.sh
 ```
 
 ## InnoSetup
@@ -87,7 +87,7 @@ This is needed only if you want to create a Webots binary setup package for dist
 Install InnoSetup version 6.0.2 or later from http://www.jrsoftware.org/isdl.php or from this script:
 
 ``` shell
-./src/install_scripts/inno_setup_installer.sh
+./scripts/install//inno_setup_installer.sh
 ```
 
 ## Atom
