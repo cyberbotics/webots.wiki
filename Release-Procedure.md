@@ -93,7 +93,7 @@ gpg --clearsign --output  InRelease Release
 
 1. Switch the Github tag from `draft` to `release`.
 2. Close the corresponding Github milestone.
-3. Announce the release on Twitter/Discord/LinkedIn
+3. Announce the release on Twitter/Discord/LinkedIn/HackerNews/Reddit/Email
 4. Announce the release privately to the users waiting for it.
 5. Update Wikipedia (at least the release): https://en.wikipedia.org/wiki/Webots
 6. Update the version on the `webots` repo.
