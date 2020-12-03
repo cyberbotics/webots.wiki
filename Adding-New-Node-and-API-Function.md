@@ -17,13 +17,14 @@
    4. Add the new node in `webots/docs/reference/node-chart.md`.
 3. If the node is a device:
    1. Add in `webots/lib/controller/matlab/launcher.m` and `webots/lib/controller/matlab/allincludes.h` the entries corresponding to the device node.
-   2. If the node name is _newDevice_, declare and define `getNewDevice()` and `CreateNewDevice()` in `Robot.hpp` and `Robot.cpp` (#include<NewDevice> in Robot.hpp needed).
-   3. If the node name is _new_device_, add `extern void wb_new_device_init(WbDevice *)` in `device.c` and add one more branch to the switch in `device.c::wb_device_init();`
-   4. Add a corresponding robot window widget in `webots/resources/projects/plugins/robot_windows/generic/`.
-   5. If the node name is _newDevice_, add `RosNewDevice.cpp` and `RosNewDevice.hpp` files in `webots/projects/default/controller/ros/` and add a new entry in `webots/projects/default/controller/ros/Makefile`. If the new device is a sensor with a ~getValue() function, creates a topic for it.
-   6. Add the `RosNewDevice` to the constructor of `Ros.cpp` in `webots/projects/default/controller/ros/`.
-   7. Go to [Adding a new API function](#adding-a-new-api-function) 
-   8. Add a demo featuring this new device in `webots/projects/samples/devices/` and add it in the `webots/projects/guided_tour.txt`.
+   2. Add the C++ controller class in `webots/resources/templates/cpp.vcxproj` and `cpp.vcxproj.filter`.
+   3. If the node name is _newDevice_, declare and define `getNewDevice()` and `CreateNewDevice()` in `Robot.hpp` and `Robot.cpp` (#include<NewDevice> in Robot.hpp needed).
+   4. If the node name is _new_device_, add `extern void wb_new_device_init(WbDevice *)` in `device.c` and add one more branch to the switch in `device.c::wb_device_init();`
+   5. Add a corresponding robot window widget in `webots/resources/projects/plugins/robot_windows/generic/`.
+   6. If the node name is _newDevice_, add `RosNewDevice.cpp` and `RosNewDevice.hpp` files in `webots/projects/default/controller/ros/` and add a new entry in `webots/projects/default/controller/ros/Makefile`. If the new device is a sensor with a ~getValue() function, creates a topic for it.
+   7. Add the `RosNewDevice` to the constructor of `Ros.cpp` in `webots/projects/default/controller/ros/`.
+   8. Go to [Adding a new API function](#adding-a-new-api-function) 
+   9. Add a demo featuring this new device in `webots/projects/samples/devices/` and add it in the `webots/projects/guided_tour.txt`.
 
 # Adding a new API function
 
@@ -32,10 +33,10 @@
 3. Add it in `/src/controller/c/Controller.def`.
 4. Add it in `/src/webots/nodes/`.
 5. Add it in `/include/controller/cpp/webots/`.
-6. Add it in `/resources/languages/cpp/`.
-7. Add it in `/resources/languages/java/`, i.e. in Makefile and controller.i.
-8. Add it in `/resources/languages/python/` i.e. in Makefile and controller.i.
-9. Add it in `/lib/controller/matlab/mgenerate.py` and run it.
+6. Add it in `/src/controller/cpp/`.
+7. Add it in `/src/controller/java/`, i.e. in Makefile and controller.i.
+8. Add it in `/src/controller/python/` i.e. in Makefile and controller.i.
+9. Add it in `/src/controller/matlab/mgenerate.py` and run it.
 10. Add it in `/src/webots/core/WbLanguage.cpp`.
 11. Add it in `/docs/reference/'device_name'.md`.
 13. Add a sample usage demo in `/projects/sample/`.
