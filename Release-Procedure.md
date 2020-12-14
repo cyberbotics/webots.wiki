@@ -16,7 +16,7 @@
 2. Make sure that all the [remaining issues](https://github.com/cyberbotics/webots/issues) corresponding to the release milestone are well sorted according to these rules:
     - Regressions and other important issues such as crashes should be fixed for the next release.
     - Depending on the urgency to release, eventually postpone the other issues and create new milestones.
-3. Update the doc with `docs/guide/generate_objects_doc.py` and `docs/generate_thumbnails.py`.
+3. Update the doc with `docs/generate_thumbnails.py` and `docs/guide/generate_objects_doc.py`.
 4. *[major releases only]* Update all the worlds using `scripts/packaging/update_all_worlds.py`.
 5. Make sure no released worlds produce unwanted warning by running the `tests/manual_tests/test_worlds_warnings.py` script (may take a long time).
 6. If new robots/simulations are available, eventually improve the guided tour.
