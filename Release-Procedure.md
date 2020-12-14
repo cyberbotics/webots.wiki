@@ -34,8 +34,6 @@
 ## Create the package
 
 Merge the release branch with master branch.
-
-First clear the Travis cache for all branches: https://travis-ci.com/cyberbotics/webots/caches
 Then, create a tag with the last commit on the Webots repository. Example:
 ```
 cd ~/develop/webots
@@ -45,7 +43,7 @@ git tag -a R2021a -m "Webots R2021a"
 git push origin R2021a
 ```
 
-Travis will then create the packages and upload them to a new release.
+GitHub Actions will then create the packages and upload them to a new release.
 Alternatively, you can create the package yourself:
 
 ```
@@ -61,7 +59,7 @@ The tag should be created on the [webots-snap](https://github.com/cyberbotics/we
 
 # Release tasks
 
-1. Upload all the installer files to a GitHub release (if not done by Travis).
+1. Upload all the installer files to a GitHub release (if not done by GitHub Actions).
 2. Update Cyberbotics's web site: `webots_current_version.txt`
 3. Publish the snap package on the release channel on [snapcraft.io](https://snapcraft.io).
 4. Update the `debian` repository on [cyberbotics.com/debian](https://cyberbotics.com/debian) from a Linux machine, check [Cyberbotics passwords](https://github.com/cyberbotics/cyberbotics/blob/master/wiki/Passwords.md) for the GPG passphrase, do not upload the big `.deb` file to [cyberbotics.com/debian/binary-amd64](https://cyberbotics.com/debian/binary-amd64)
