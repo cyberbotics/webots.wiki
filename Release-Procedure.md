@@ -62,7 +62,7 @@ The tag should be created on the [webots-snap](https://github.com/cyberbotics/we
 1. Upload all the installer files to a GitHub release (if not done by GitHub Actions).
 2. Update Cyberbotics's web site: `webots_current_version.txt`
 3. Publish the snap package on the release channel on [snapcraft.io](https://snapcraft.io).
-4. Update the `debian` repository on [cyberbotics.com/debian](https://cyberbotics.com/debian) from a Linux machine, check [Cyberbotics passwords](https://github.com/cyberbotics/cyberbotics/blob/master/wiki/Passwords.md) for the GPG passphrase, do not upload the big `.deb` file to [cyberbotics.com/debian/binary-amd64](https://cyberbotics.com/debian/binary-amd64)
+4. Update the `debian` repository on [cyberbotics.com/debian](https://cyberbotics.com/debian) from a Linux machine, update the content of `/debian/binary-amd64/Packages` with the correct version number (two instances), check [Cyberbotics passwords](https://github.com/cyberbotics/cyberbotics/blob/master/wiki/Passwords.md) for the GPG passphrase, do not upload the big `.deb` file to [cyberbotics.com/debian/binary-amd64](https://cyberbotics.com/debian/binary-amd64)
 ```
 mkdir debian
 cd debian
