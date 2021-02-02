@@ -12,10 +12,10 @@ Pick a feature from the list below or propose your own:
 
 # Optimizer
 
-Choose one [optimization](https://github.com/cyberbotics/webots/issues?q=is%3Aopen+is%3Aissue+label%3Aoptimization) to implement and/or propose your own.
-Please identify a precise list of optimizations in your proposal, that you plan to address.
+Choose one or several [optimizations](https://github.com/cyberbotics/webots/issues?q=is%3Aopen+is%3Aissue+label%3Aoptimization) to implement and/or propose your own.
+Please identify one or several optimizations in your proposal, that you plan to address.
 Don't be too ambitious.
-Depending on the optimizations, they may be easy to achieve (and hence you can have a long list of optimizations) or difficult to achieve (in that case, your list of optimizations should not be too long and could even include a single item).
+Depending on the optimizations, they may be easy to achieve (and hence you can have a list of optimizations) or difficult to achieve (in that case, you may want to address only a single optimization).
 
 # Enhancer
 
