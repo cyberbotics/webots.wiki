@@ -17,7 +17,7 @@ Please identify a precise list of optimizations in your proposal, that you plan 
 Don't be too ambitious.
 Depending on the optimizations, they may be easy to achieve (and hence you can have a long list of optimizations) or difficult to achieve (in that case, your list of optimizations should not be too long and could even include a single item).
 
-# Enhancements Implementer
+# Enhancer
 
 Implement a series of [desired enhancements](https://github.com/cyberbotics/webots/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement).
 Enhancements are low hanging fruit that should be fairly easy to implement.
