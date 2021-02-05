@@ -8,9 +8,9 @@ Pick a feature from the list below or propose your own:
 
 - Implement a walking library and demos for the simulated Boston Dynamics [Spot](https://cyberbotics.com/doc/guide/spot) robot in Webots. There are some open-source libraries available to make the Spot walk on flat surfaces and even climb-up stairs: A nice [blog article](https://www.softserveinc.com/en-us/blog/spot-simulation-tools) describes various possibilities. It seems the [MIT Cheetah control algorithm](https://dspace.mit.edu/handle/1721.1/85490) with [champ](https://github.com/chvmp/champ) can be used to make the robot walk on flat surface while [towr](https://github.com/ethz-adrl/towr) will allow the robot to walk on uneven surfaces, climb-up stairs, jump, etc.
 
-- Implement a model of a robot, a sensor or an actuator to the added to the Webots library. The chosen device should be a very popular one, so that it will benefit to a large number of users. It should rely on open-source material, so that it can distributed in Webots.
+- Implement a new model of a [robot](https://cyberbotics.com/doc/guide/robots), a [sensor](https://cyberbotics.com/doc/guide/sensors) or an [actuator](https://cyberbotics.com/doc/guide/actuators) to the added to the Webots library. The chosen device should be a very popular one, so that it will benefit to a large number of users. It should rely on open-source material, so that it can distributed in Webots.
 
-- Implement a series of nice 3D object models that could be useful in robotics scenarios. These objects should rely on open-source material, so that they can be distributed in Webots.
+- Implement a new series of nice 3D [object](https://cyberbotics.com/doc/guide/objects) models that could be useful in robotics scenarios. These objects should rely on open-source material, so that they can be distributed in Webots.
 
 # Optimizer
 
