@@ -1,4 +1,4 @@
-This page lists all the project ideas for Google Summer of Code 2021 corresponding to important milestones in the Webots roadmap.
+This page lists all the project ideas for Google Summer of Code 2021 corresponding to important milestones in the Webots roadmap. Feel free to propose your own ideas.
 
 # Feature Developer
 
