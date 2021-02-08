@@ -81,13 +81,13 @@ cd ~/webots/src/install_scripts
 
 # Mac
 
-## Install Qt 5.15.0 with QWebEngine
+## Install Qt 5.15.2 with QWebEngine
 
-Download Qt 5.15.0 for macOS (https://www.qt.io/download) and install it in $(HOME)/Qt5.15.0 (default directory) with at least these items selected:
+Download Qt 5.15.2 for macOS (https://www.qt.io/download) and install it in $(HOME)/Qt5.15.2 (default directory) with at least these items selected:
 
 ```
-- Qt 5.15.0
-| - Qt 5.15.0
+- Qt 5.15.2
+| - Qt 5.15.2
 | | - macOS
 | | - Qt WebEngine
 ```
@@ -95,7 +95,7 @@ Download Qt 5.15.0 for macOS (https://www.qt.io/download) and install it in $(HO
 ## Install in Webots and make installation package
 
 ```bash
-cd ~/webots/src/install_scripts/
+cd ~/webots/scripts/install/
 # Optional: edit the 2 first paths of ./qt_mac_installer.sh
 ./qt_mac_installer.sh
 ```
