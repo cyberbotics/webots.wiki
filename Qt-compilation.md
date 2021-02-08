@@ -69,7 +69,7 @@ make install
 ### Install and Create the Qt Package for Webots
 
 ```bash
-cd ~/webots/src/install_scripts
+cd ~/webots/scripts/install
 ./qt_linux_installer.sh
 ```
 
