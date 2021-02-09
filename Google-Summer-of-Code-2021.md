@@ -4,6 +4,8 @@ This page lists all the project ideas for Google Summer of Code 2021 correspondi
 
 Pick a feature from the list below or propose your own:
 
+- Improve the [webots2urdf](https://github.com/cyberbotics/urdf2webots) tool to facilitate the conversion of URDF files into Webots PROTO files. This includes the [re-use of mesh files](https://github.com/cyberbotics/urdf2webots/issues/89) instead of converting them, but also a wider compatibility with a large range of URDF files.
+
 - Implement the [Ghost](https://github.com/cyberbotics/webots/issues/2714) node in Webots.
 
 - Implement a native Python programming interface as a replacement of the existing [SWIG](http://www.swig.org/) Python interface. The new Python interface should be designed in a [pythonic](https://stackoverflow.com/questions/25011078/what-does-pythonic-mean) way with both a clean design and a good performance. Only Python 3.x should be supported (no Python 2.7). It should be complete to fully replace the SWIG Python interface. A strong experience with Python is needed for this idea.
