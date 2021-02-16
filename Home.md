@@ -49,5 +49,3 @@
   - [Pico](/cyberbotics/webots/wiki/Pico-Compilation)
   - [Qt](/cyberbotics/webots/wiki/Qt-compilation)
   - [SUMO](/cyberbotics/webots/wiki/SUMO-compilation)
-
- 
