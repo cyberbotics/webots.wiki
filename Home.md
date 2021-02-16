@@ -1,3 +1,4 @@
+
 ## Installation of the Webots Development Environment:
 
 - [Windows](/cyberbotics/webots/wiki/Windows-installation/)
