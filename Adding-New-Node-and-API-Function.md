@@ -45,7 +45,7 @@
     2. Add it in `Ros<Device>` class: define a function callback and a service server (for a service) or a topic (for a message).
     3. If the function corresponds to getting a value that changes at each step (e.g. sensor output) prefer a message/topic to a service.
     4. Try to use as much as possible [standard message types](http://docs.ros.org/api/std_msgs/html/index-msg.html), [sensor message types](http://docs.ros.org/api/sensor_msgs/html/index-msg.html) or [geometry message types](http://docs.ros.org/api/geometry_msgs/html/index-msg.html).
-    5. Add it in the `/resources/webots_ros/CMakeLists.txt` and `/projects/languages/ros/webots_ros/CMakeLists.txt` file.
+    5. Add it in the `/resources/webots_ros/CMakeLists.txt` file.
     6. Add a test in /resources/webots_ros/src/complete_test.cpp``and `/projects/languages/ros/webots_ros/src/complete_test.cpp`.
     7. Commit changes to the `webots_ros` repository.
     8. Sync `webots_ros` submodule.
