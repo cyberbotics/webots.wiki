@@ -1,3 +1,12 @@
+# Guidelines
+
+## Where to ask a question or report a problem?
+- [GitHub Issue](https://github.com/cyberbotics/webots/issues/new/choose): Create an issue if you are confident there is a bug in Webots or there is a missing feature.
+- [GitHub Discussion](https://github.com/cyberbotics/webots/discussions/new): Create a discussion if you struggle to solve a problem related to Webots simulation.
+- [Discord](https://discordapp.com/invite/nTWbN9m): Similar to the discussions, but for simple issues that need to be quickly resolved.
+
+## How to ask a question?
+
 When asking a question about a bug in a simulation, please create a Minimal Reproducible Example (MRE).
 
 ### What is MRE?  
@@ -17,4 +26,4 @@ By creating the minimal reproducible example you significantly reduce the time t
 - The simulation has to be as simple as possible, it should only depict the bug.
 - Create a new simulation from scratch that only depicts the bug.
 - Never send the simulation you are working on. Your simulation is typically complex and it will cause confusion.
-- Never use an external hosting service. Upload it to the [official Discord channel](https://discordapp.com/invite/nTWbN9m) or include it in a [GitHub issue or PR](https://docs.github.com/en/github/managing-your-work-on-github/file-attachments-on-issues-and-pull-requests).
+- Never use an external hosting service. Upload it to the [official Discord channel](https://discordapp.com/invite/nTWbN9m) or include it in a [GitHub Discussion](https://github.com/cyberbotics/webots/discussions/new).
