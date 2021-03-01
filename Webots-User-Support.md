@@ -1,5 +1,3 @@
-# Guidelines
-
 ## Where to ask a question or report a problem?
 - [GitHub Issue](https://github.com/cyberbotics/webots/issues/new/choose): Create an issue if you are confident there is a bug in Webots or there is a missing feature.
 - [GitHub Discussion](https://github.com/cyberbotics/webots/discussions/new): Create a discussion if you struggle to solve a problem related to Webots simulation.
