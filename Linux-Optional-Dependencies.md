@@ -37,7 +37,7 @@ This is needed only if you want to use the automobile tools (including the OpenS
 
 Follow the instructions here: https://www.cyberbotics.com/doc/automobile/openstreetmap-importer
 
-### Web interface with wren.js [work in progress for [#2769](https://github.com/cyberbotics/webots/pull/2769)]
+## Web interface with wren.js [work in progress for [#2769](https://github.com/cyberbotics/webots/pull/2769)]
 To be able to compile the streaming-viewer, you need python 3, pyclibrary and Emscripten
 
 #### pyclibrary
