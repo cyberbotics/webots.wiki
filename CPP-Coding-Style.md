@@ -82,8 +82,8 @@ Names representing types must be in `PascalCase` notation: mixed case starting w
 Line, SavingsAccount
 ```
 
-#### #CS302 Camel case for variable names
-C++ Variable names must be in `camelCase`: mixed case starting with lower case.
+#### #CS302 Lower camel case for variable names
+C++ Variable names must be in `lowerCamelCase`: camel case starting with lower case.
 ```
 int line;
 SavingsAccount savingsAccount;
