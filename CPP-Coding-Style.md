@@ -114,7 +114,7 @@ static const int MAX_ITERATIONS;
 enum { RED, GREEN, BLUE };
 ```
 
-#### #CS306 Names representing methods or functions must be written in mixed case starting with lower case.
+#### #CS306 Names representing methods or functions must be written in lower camel case.
 ```
 QString name();
 double computeTotalWidth();
