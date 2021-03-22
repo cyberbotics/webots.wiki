@@ -7,7 +7,7 @@ Note: When installing Brew, the XCode Command Line Tools are also installed.
 
 And then install the following packages:
 ```
-brew install cmake swig wget
+brew install cmake swig wget protobuf
 ```
 
 ## Clone the Github Repository
