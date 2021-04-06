@@ -21,7 +21,7 @@ typeof data === 'undefined'
 
 #### #CS404 Use ES6 features
 
-Use [ES6](es6-features.org) features in the code. For example:
+Use [ES6](http://es6-features.org) features in the code. For example:
 * OOP-style class instead of prototypes
 * arrow functions
 * constants
