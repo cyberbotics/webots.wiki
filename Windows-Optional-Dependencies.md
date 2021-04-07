@@ -120,3 +120,37 @@ pacman -Syuu
 cd $WEBOTS_HOME/scripts/install/
 ./msys64_installer.sh
 ```
+
+## Web interface with wren.js [work in progress for [#2769](https://github.com/cyberbotics/webots/pull/2769)]
+To be able to compile the streaming-viewer, you need python 3, pyclibrary and Emscripten
+
+#### pyclibrary
+
+Enter the following command in a msys2 terminal:
+```
+pacman -S python3-pip
+pip3 install --upgrade pip
+pip install pyclibrary
+```
+
+#### Emscripten
+Run the following commands in a terminal:
+```
+# Get the emsdk repo
+git clone https://github.com/emscripten-core/emsdk.git
+
+# Enter that directory
+cd emsdk
+
+# Download and install the latest SDK tools.
+emsdk install latest
+
+# Make the "latest" SDK "active" for the current user. (writes .emscripten file)
+emsdk activate latest
+```
+Then uncomment the line ```$HOME/emsdk/emsdk_env.bat >/dev/null 2>&1``` in ```bash_profile.windows``` that is in ```webots/script/install```.
+
+Run the following commands from Webots home folder:
+```
+cat scripts/install/bash_profile.windows >> ~/.bash_profile
+```
