@@ -128,9 +128,7 @@ To be able to compile the streaming-viewer, you need python 3, pyclibrary and Em
 
 Enter the following command in a msys2 terminal:
 ```
-pacman -S python3-pip
-pip3 install --upgrade pip
-pip install pyclibrary
+
 ```
 
 #### Emscripten
@@ -148,7 +146,7 @@ emsdk install latest
 # Make the "latest" SDK "active" for the current user. (writes .emscripten file)
 emsdk activate latest
 ```
-Then uncomment the line ```$HOME/emsdk/emsdk_env.bat >/dev/null 2>&1``` in ```bash_profile.windows``` that is in ```webots/script/install```.
+Then uncomment the line ```source $HOME/emsdk/emsdk_env.sh >/dev/null 2>&1``` in ```bash_profile.windows``` that is in ```webots/script/install```.
 
 Run the following commands from Webots home folder:
 ```
