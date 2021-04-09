@@ -126,13 +126,13 @@ To be able to compile the streaming-viewer, you need python 3.8, pyclibrary and 
 
 #### pyclibrary
 
-Enter the following command in a classic terminal:
+Once you have configured python 3.8 for msys2, enter the following command in a msys2 terminal:
 ```
 python -m pip install pyclibrary
 ```
 
 #### Emscripten
-Run the following commands in a terminal:
+Run the following commands in a msys2 terminal:
 ```
 # Get the emsdk repo
 git clone https://github.com/emscripten-core/emsdk.git
