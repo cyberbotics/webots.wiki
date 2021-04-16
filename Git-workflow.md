@@ -2,7 +2,7 @@
 
 http://nvie.com/posts/a-successful-git-branching-model/
 
-The git tagging system allows to freeze efficiently instant where to create packages (and release candidate to test).
+The git tagging system allows us to freeze efficiently instant where we need to create packages (and release candidate to test).
 
 Every commit to the `develop` or `master` branch should be done through a moderated Pull Request.
 
@@ -12,7 +12,7 @@ Here is what can be committed to the different branches:
 - `master` may receive bug fixes, optimizations, clean-up that doesn't break the binary compatibility and documentation improvements that refer to the current release and which will be immediately published on [Cyberbotics's web site](https://cyberbotics.com) as soon as they are merged.
 
 #### Branch naming
-New branches should be named according to the following syntax: `<prefix>-<subject>` where `prefix` should be one the following:
+New branches should be named according to the following syntax: `<prefix>-<subject>` where `prefix` should be one of the following:
 ```
 hotfix: for a urgent enhancement/fix/doc/feature fix
 fix: for a bug fix
@@ -83,7 +83,7 @@ while (workingOnWebots) {
     }
 
     # Create the Pull Request (PR)
-    # This is can be done at an early development stage in order to open the
+    # This is can be done at an early development stage to open the
     # discussion with the colleagues, share a todo list and/or a description
     # of the aims. In such a case, the PR should be opened as a draft PR.
     # From GitHub: find the "Compare and Pull Request" button
@@ -93,7 +93,7 @@ while (workingOnWebots) {
            select base: develop and compare: <my-new-feature>    
 
     if (lastCommit) {
-      -> If the github "Merge" button is unavailable because GitHub detected
+      -> If the Github "Merge" button is unavailable because GitHub detected
          a merge conflict, the developer should fix it:
       if (mergeButtonDisabled)
         continue
@@ -102,7 +102,7 @@ while (workingOnWebots) {
          the risk of bugs arising from possible logic conflicts (as opposed to merge
          conflicts which are well managed by GitHub ).
       if (developerUnsureAboutPossibleLogicConflict) {
-        -> The developer should merge the current develop with her branch:
+        -> The developer should merge the current `develop` with her branch:
         git merge origin/develop
         git push origin <my-new-feature>
         -> and test her code again, if the test fails, she should fix the problems.
@@ -131,7 +131,7 @@ while (workingOnWebots) {
          it following up a comment), it should be set back to a draft. Removing and
          re-adding the reviewer(s) should be avoided.
       -> When the PR is ready for review again, the developer must ensure this is clear
-         for reviewer: either a new review is explicitly requested or a message should
+         for the reviewer: either a new review is explicitly requested or a message should
          be posted answering the comment and saying the PR is ready for review again.
       -> When a PR is approved, the author can merge it (if nobody else marked that he
          is reviewing the PR)
@@ -205,7 +205,7 @@ git checkout <her-new-branch>
 #### Switch between branches
 
 It is highly recommended to commit (even simply locally) the changes before switching branches.
-Otherwise a conflict has to be managed (the conflict is simply that the uncommitted files are also present to the target branch)
+Otherwise, a conflict has to be managed (the conflict is simply that the uncommitted files are also present to the target branch)
 
 ``` shell
 # list the branches
@@ -214,7 +214,7 @@ git branch
 git checkout <expected-branch>
 ```
 
-More information there: http://www.gitguys.com/topics/switching-branches-without-committing/
+More information here: http://www.gitguys.com/topics/switching-branches-without-committing/
 
 #### Git ignore
 
@@ -238,7 +238,7 @@ Complete documentation: http://git-scm.com/docs/gitignore
 #### Revert a commit
 
 ``` shell
-# to get the commit id, either look at the PR commits, or type
+# to get the commit id, either look at the PR commits or type
 git log
 
 git revert dd61ab32
@@ -250,13 +250,13 @@ git push origin <my-feature>
 
 When a branch is deleted in remote (typically after merging a PR or explicitly deleting a branch on GitHub), a *stale* branch can stay locally.
 This can be annoying when auto-completing, and using `git branch -a`.
-The following command allows to clean your local directory.
+The following command allows you to clean your local directory.
 
 ``` shell
 git remote prune origin
 ```
 
-Using regularly the `-p` argument when fetching the remote repository allows to avoid this issue:
+Using regularly the `-p` argument when fetching the remote repository allows us to avoid this issue:
 
 ``` shell
 git fetch -p
