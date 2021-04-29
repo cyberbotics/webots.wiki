@@ -39,14 +39,18 @@
 9. Add it in `/src/controller/matlab/mgenerate.py` and run it.
 10. Add it in `/src/webots/core/WbLanguage.cpp`.
 11. Add it in `/docs/reference/'device_name'.md`.
-13. Add a sample usage demo in `/projects/sample/`.
-14. Add it in `/projects/default/controller/ros/` controller and `webots_ros` repository:
-    1. Create a service or message description file (if possible use an already existing one or a standard one) `/resources/webots_ros/srv/<function_name>.srv` or `/resources/webots_ros/msg/<function_name>.msg`.
-    2. Add it in `Ros<Device>` class: define a function callback and a service server (for a service) or a topic (for a message).
-    3. If the function corresponds to getting a value that changes at each step (e.g. sensor output) prefer a message/topic to a service.
-    4. Try to use as much as possible [standard message types](http://docs.ros.org/api/std_msgs/html/index-msg.html), [sensor message types](http://docs.ros.org/api/sensor_msgs/html/index-msg.html) or [geometry message types](http://docs.ros.org/api/geometry_msgs/html/index-msg.html).
-    5. Add it in the `/resources/webots_ros/CMakeLists.txt` file.
-    6. Add a test in /resources/webots_ros/src/complete_test.cpp``and `/projects/languages/ros/webots_ros/src/complete_test.cpp`.
-    7. Commit changes to the `webots_ros` repository.
-    8. Sync `webots_ros` submodule.
-15. Add a new API test in [`/tests/api`](https://github.com/cyberbotics/webots/tree/master/tests/api) (new world and controller).
+12. Add a sample usage demo in `/projects/sample/`.
+13. Add it in ROS default controller and examples:
+    1. In `webots_ros` repository:
+        1. Check if existing messages or standard ROS messages can be used for the new API function.
+        2. If not, create a service or message description file `/resources/webots_ros/srv/<function_name>.srv` or `/resources/webots_ros/msg/<function_name>.msg`.
+        3. Try to use as much as possible [standard message types](http://docs.ros.org/api/std_msgs/html/index-msg.html), [sensor message types](http://docs.ros.org/api/sensor_msgs/html/index-msg.html) or [geometry message types](http://docs.ros.org/api/geometry_msgs/html/index-msg.html).
+        4. Add it in the `/resources/webots_ros/CMakeLists.txt` file.
+    2. In `/projects/default/controller/ros/` controller:
+        1. Add it in `Ros<Device>` class: define a function callback and a service server (for a service) or a topic (for a message).
+        2. If the function corresponds to getting a value that changes at each step (e.g. sensor output) prefer a message/topic to a service.
+    3. In `webots_ros` repository:
+        1. Add a test in `/resources/webots_ros/src/complete_test.cpp` and `/projects/languages/ros/webots_ros/src/complete_test.cpp`.
+    4. Commit changes to the `webots_ros` repository.
+    5. Sync `webots_ros` submodule.
+14. Add a new API test in [`/tests/api`](https://github.com/cyberbotics/webots/tree/master/tests/api) (new world and controller).
