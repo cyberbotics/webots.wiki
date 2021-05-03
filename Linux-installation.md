@@ -26,7 +26,7 @@ sudo scripts/install/linux_compilation_dependencies.sh
 ```
 
 Note that this installation script is guarantee to work only on the two latest Ubuntu LTS releases.
-Webots compilation works on other Linux distributions, but it may be necessary to modify the installation script and skip some packages not available on your distribution and manually install some missing dependencies.
+For error on other Linux distributions please refer to [this](#building-on-a-system-different-than-ubuntu-lts) section. 
 
 If you are using a headless system, then you also have to install `xvfb` to compile and run Webots:
 ```
@@ -57,3 +57,11 @@ Compile Webots and automatically download the required resources in the `depende
 `make help` displays additional targets for debugging, profiling, cleaning, etc.
 
 Once compiled, type `./webots` to launch it.
+
+## Building on a system different than Ubuntu LTS
+
+All the provided dependencies installation scripts are guarantee to work only on the two latest Ubuntu LTS.
+If you are using a different Linux distribution, you should carefully check the error messages: it may be necessary to modify the installation script to skip some packages not available on your distribution and manually install other missing dependencies.
+
+In particular, the compilation would automatically try to build the Python API for all the Python versions found on the system and it may be necessary to manually install the corresponding `pythonX-dev` packages or manually disable the compilation in the [`src/controller/Makefile`](https://github.com/cyberbotics/webots/blob/master/src/controller/Makefile).
+
