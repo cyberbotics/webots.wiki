@@ -35,7 +35,7 @@ sudo apt install xvfb
 
 ## Setup your bash profile
 
-Check the content of `scripts/install/bashrc.linux`, adapt the paths to match your system setup, and append it at the end of your `~/.bashrc`.
+Check the content of `scripts/install/bashrc.linux`, adapt the paths to match your system setup, and append it at the end of your `~/.bashrc`:
 
 ```shell
 cat scripts/install/bashrc.linux >> ~/.bashrc
