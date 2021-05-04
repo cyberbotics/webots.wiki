@@ -9,9 +9,11 @@ To compile Wrenjs, you will need:
 
 ### Linux
 
-On Linux you can either:
-* Install the dependencies automatically with ```sudo ./scripts/install/linux_optional_compilation_dependencies.sh``` from webots home.
-* Install them manually. To do so, follow these instructions:
+On Linux there is two solutions.
+In both cases you need to restart the terminal before continuing.
+
+1. Install the dependencies automatically with ```sudo ./scripts/install/linux_optional_compilation_dependencies.sh``` from webots home.
+2. Install them manually. To do so, follow these instructions:
 
 #### pyclibrary
 Enter the following command in a terminal: ```pip install pyclibrary```
@@ -35,8 +37,6 @@ cd emsdk
 
 Add the following line in your .bashrc ```source "path_to_emsdk_folder/emsdk_env.sh" >/dev/null 2>&1```.
 
-In both cases you need to restart the terminal before continuing.
-
 ### Windows
 
 Follow the instructions in the [Optional Dependencies](https://github.com/cyberbotics/webots/wiki/Windows-optional-dependencies#web-interface-with-wrenjs-work-in-progress-for-2769) for Windows.
@@ -51,7 +51,7 @@ Wrenjs is automatically compiled when you execute ```make``` either in Webots ho
 
 Warning: if you already ```make``` Webots before installing the dependencies needed for Wrenjs, you will need to ```make clean``` either in Webots home or in ```webots/src/wren``` in order for Wrenjs to be built the next time you execute ```make```.
 
-## Testing
+## Testing locally
 
 ### Streaming viewer
 To test the streaming viewer:
@@ -66,7 +66,7 @@ To test the animation player you have two solutions
 
 #### With everything on a single local server
 * Change the links in ```animation_file_name.html``` to point towards the local files. The links to change are: wwi.css, enum.js, Wrenjs/, wrenjs.js and init_animation.js.
-* Create a local http server with these [instructions](https://cyberbotics.com/doc/guide/web-scene#remarks-on-the-used-technologies-and-their-limitations). The server should be able to reach webots/resources/web/wwi but also the places where the animations files are.
+* Create a local http server with these [instructions](https://cyberbotics.com/doc/guide/web-scene#remarks-on-the-used-technologies-and-their-limitations). The server should be able to reach webots/resources/web/wwi but also the place where the animations files are.
 * Open animation_file_name.html in the local server.
 
 #### With only the animation player on a local server
