@@ -62,6 +62,3 @@ Once compiled, type `./webots` to launch it.
 
 All the provided dependencies installation scripts are guarantee to work only on the two latest Ubuntu LTS.
 If you are using a different Linux distribution, you should carefully check the error messages: it may be necessary to modify the installation script to skip some packages not available on your distribution and manually install other missing dependencies.
-
-In particular, the compilation would automatically try to build the Python API for all the Python versions found on the system and it may be necessary to manually install the corresponding `pythonX-dev` packages or manually disable the compilation in the [`src/controller/Makefile`](https://github.com/cyberbotics/webots/blob/master/src/controller/Makefile).
-
