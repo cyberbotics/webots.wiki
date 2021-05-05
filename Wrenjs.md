@@ -10,7 +10,7 @@ To compile Wrenjs, you will need:
 ### Linux
 
 On Linux there is two solutions.
-In both cases you need to restart the terminal before continuing.
+In both cases you need to restart the terminal after installing the dependencies but before compiling Wrenjs.
 
 1. Install the dependencies automatically with ```sudo ./scripts/install/linux_optional_compilation_dependencies.sh``` from webots home.
 2. Install them manually. To do so, follow these instructions:
