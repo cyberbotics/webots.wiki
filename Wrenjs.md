@@ -56,7 +56,7 @@ Warning: if you already ```make``` Webots before installing the dependencies nee
 ### Streaming viewer
 To test the streaming viewer:
 * Launch webots with --stream option
-* Change the links in ```webots/resources/web/streaming_viewer/index.html``` to point towards the local files. The links to change are: wwi.css, enum.js, Wrenjs/, wrenjs.js and setup_viewer.js.
+* Change the links in ```webots/resources/web/streaming_viewer/index.html``` to point towards the local files. The links to change are: wwi.css, enum.js, Wrenjs/, wrenjs.js and setup_viewer.js. Those files are located in ```webots/resources/web/wwi/```.
 * Create a local http server with these [instructions](https://cyberbotics.com/doc/guide/web-scene#remarks-on-the-used-technologies-and-their-limitations). The server should be able to reach webots/resources/web/wwi and webots/resources/web/streaming_viewer.
 * Open webots/resources/web/streaming_viewer/index.html in the local server.
 
@@ -64,7 +64,7 @@ To test the streaming viewer:
 To test the animation player you have two solutions
 
 #### With everything on a single local server
-* Change the links in ```animation_file_name.html``` to point towards the local files. The links to change are: wwi.css, enum.js, Wrenjs/, wrenjs.js and init_animation.js.
+* Change the links in ```animation_file_name.html``` to point towards the local files. The links to change are: wwi.css, enum.js, Wrenjs/, wrenjs.js and init_animation.js. Those files are located in ```webots/resources/web/wwi/```.
 * Create a local http server with these [instructions](https://cyberbotics.com/doc/guide/web-scene#remarks-on-the-used-technologies-and-their-limitations). The server should be able to reach webots/resources/web/wwi but also the place where the animations files are.
 * Open animation_file_name.html in the local server.
 
@@ -82,5 +82,5 @@ class CORSRequestHandler (SimpleHTTPRequestHandler):
 if __name__ == '__main__':
     test(CORSRequestHandler, HTTPServer, port=int(sys.argv[1]) if len(sys.argv) > 1 else 8000)
 ```
-* Change the links in ```animation_file_name.html``` to point towards the files on the local server. The links to change are: wwi.css, enum.js, Wrenjs/, wrenjs.js and init_animation.js.
+* Change the links in ```animation_file_name.html``` to point towards the files on the local server. The links to change are: wwi.css, enum.js, Wrenjs/, wrenjs.js and init_animation.js. Those files are located in ```webots/resources/web/wwi/```.
 * Open animation_file_name.html. You may need to change the configuration of your browser ([instructions here](https://cyberbotics.com/doc/guide/web-scene#remarks-on-the-used-technologies-and-their-limitations))
