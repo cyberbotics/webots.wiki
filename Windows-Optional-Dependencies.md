@@ -99,9 +99,9 @@ Get it from [here](https://atom.io/).
 
 ## Microsoft Visual C++
 
-This is needed only if you want to compile robot controllers with Visual C++, including [naoqisim](https://github.com/cyberbotics/naoqisim).
+This is needed only if you want to compile robot controllers with Visual C++.
 
-Install [Microsoft Visual C++ 2010 Express](http://download.microsoft.com/download/1/D/9/1D9A6C0E-FC89-43EE-9658-B9F0E3A76983/vc_web.exe) in order to generate Microsoft Visual C++ .lib files and compile Webots robot controllers with Microsoft Visual C++. The 2010 version is required if you want to compile the [naoqisim](https://github.com/cyberbotics/naoqisim) controller as it has dependencies on this version. You should also update your `~/.bash_profile` file to set the `VISUAL_STUDIO_PATH` appropriately.
+Install [Microsoft Visual C++ Build Tools 2017](https://community.chocolatey.org/packages/visualcpp-build-tools) in order to generate Microsoft Visual C++ .lib files and compile Webots robot controllers with Microsoft Visual C++. You should also update your `~/.bash_profile` file to set the `VISUAL_STUDIO_PATH` appropriately.
 
 ## MATLAB
 
