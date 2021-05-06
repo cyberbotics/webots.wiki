@@ -70,7 +70,8 @@ To test the animation player you have two solutions
 
 #### With only the animation player on a local server
 * Create a local http server with CORS support that should be able to reach webots/resources/web/wwi. Code example:
-```from http.server import HTTPServer, SimpleHTTPRequestHandler, test
+```
+from http.server import HTTPServer, SimpleHTTPRequestHandler, test
 import sys
 
 class CORSRequestHandler (SimpleHTTPRequestHandler):
