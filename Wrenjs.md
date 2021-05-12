@@ -56,7 +56,8 @@ Warning: if you already ```make``` Webots before installing the dependencies nee
 ### Streaming viewer
 To test the streaming viewer:
 * Launch webots with --stream option
-* Change the links in ```webots/resources/web/streaming_viewer/index.html``` to point towards the local files. The links to change are: wwi.css, enum.js, Wrenjs/, wrenjs.js and setup_viewer.js. Those files are located in ```webots/resources/web/wwi/```.
+* Change the link to `https://cyberbotics.com/wwi/wrenjs/WebotsStreaming.js` in `webots/resources/web/streaming_viewer/index.html` to point towards the local file. This file is located in `webots/resources/web/wwi/`.
+* Change the links in `webots/resources/web/wwi/WebotsStreaming.js` to point towards the local files. The links to change are: wwi.css, enum.js, Wrenjs/, wrenjs.js. Those files are located in ```webots/resources/web/wwi/```.
 * Create a local http server with these [instructions](https://cyberbotics.com/doc/guide/web-scene#remarks-on-the-used-technologies-and-their-limitations). The server should be able to reach webots/resources/web/wwi and webots/resources/web/streaming_viewer.
 * Open webots/resources/web/streaming_viewer/index.html in the local server.
 
