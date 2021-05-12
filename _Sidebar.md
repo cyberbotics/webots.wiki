@@ -16,6 +16,7 @@
   * [Javascript](/cyberbotics/webots/wiki/Javascript-Coding-Style/)
   * [HTML](http://www.w3schools.com/html/html5_syntax.asp)
   * [Lua](http://lua-users.org/wiki/LuaStyleGuide)
+  * [PROTO](https://www.cyberbotics.com/doc/reference/proto-design-guidelines?version=develop)
 * [Continuous Integration](/cyberbotics/webots/wiki/Continuous-Integration)
 * [New Node and API Function](/cyberbotics/webots/wiki/Adding-New-Node-and-API-Function)
 * [Adding a New Robot](/cyberbotics/webots/wiki/Adding-a-New-Robot)
