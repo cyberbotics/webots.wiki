@@ -18,15 +18,19 @@ Use the following syntax to check for an undefined variable:
 ```javascript
 typeof data === 'undefined'
 ```
+#### #CS404 Naming of private variables and functions
 
-#### #CS404 Use ES6 features
+The names of private variables and functions must begin with a _.
+
+#### #CS405 Use ES6 features
 
 Use [ES6](http://es6-features.org) features in the code. For example:
 * OOP-style class instead of prototypes
 * arrow functions
 * constants
 * blocked scoped variables
+* let and const instead of var
 
-#### #CS405 Use ESLint linter (atom package: linter-eslint)
+#### #CS406 Use ESLint linter (atom package: linter-eslint)
 
 All the errors reported by ESLint based on the https://github.com/cyberbotics/webots/blob/master/.eslintrc.json configuration file should be fixed. Warnings may be accepted.
