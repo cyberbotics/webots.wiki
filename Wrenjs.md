@@ -65,7 +65,8 @@ To test the streaming viewer:
 To test the animation player you have two solutions
 
 #### With everything on a single local server
-* Change the links in ```animation_file_name.html``` to point towards the local files. The links to change are: wwi.css, enum.js, Wrenjs/, wrenjs.js and init_animation.js. Those files are located in ```webots/resources/web/wwi/```.
+* Change the link to `WebotsAnimation` in `animation_file_name.html` to point towards the local files. This file is located in `webots/resources/web/wwi/`.
+* Change the links in `webots/resources/web/wwi/WebotsAnimation.js` to point towards the local files. The links to change are: animation.css, enum.js, Wrenjs/, wrenjs.js and init_animation.js. Those files are located in `webots/resources/web/wwi/`. 
 * Create a local http server with these [instructions](https://cyberbotics.com/doc/guide/web-scene#remarks-on-the-used-technologies-and-their-limitations). The server should be able to reach webots/resources/web/wwi but also the place where the animations files are.
 * Open animation_file_name.html in the local server.
 
