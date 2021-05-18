@@ -62,28 +62,8 @@ To test the streaming viewer:
 * Open webots/resources/web/streaming_viewer/index.html in the local server.
 
 ### Animations
-To test the animation player you have two solutions
 
-#### With everything on a single local server
 * Change the link to `WebotsAnimation` in `animation_file_name.html` to point towards the local files. This file is located in `webots/resources/web/wwi/`.
 * Change the links in `webots/resources/web/wwi/WebotsAnimation.js` to point towards the local files. The links to change are: animation.css, enum.js, Wrenjs/, wrenjs.js and init_animation.js. Those files are located in `webots/resources/web/wwi/`. 
 * Create a local http server with these [instructions](https://cyberbotics.com/doc/guide/web-scene#remarks-on-the-used-technologies-and-their-limitations). The server should be able to reach webots/resources/web/wwi but also the place where the animations files are.
 * Open animation_file_name.html in the local server.
-
-#### With only the animation player on a local server
-* Create a local http server with CORS support that should be able to reach webots/resources/web/wwi. Code example:
-```
-from http.server import HTTPServer, SimpleHTTPRequestHandler, test
-import sys
-
-class CORSRequestHandler (SimpleHTTPRequestHandler):
-    def end_headers (self):
-        self.send_header('Access-Control-Allow-Origin', '*')
-        SimpleHTTPRequestHandler.end_headers(self)
-
-if __name__ == '__main__':
-    test(CORSRequestHandler, HTTPServer, port=int(sys.argv[1]) if len(sys.argv) > 1 else 8000)
-```
-* Change the link to `WebotsAnimation` in `animation_file_name.html` to point towards the file on the local server. This file is located in `webots/resources/web/wwi/`. So the resulting link will be for example:`http://localhost:8000/wwi/WebotsAnimation.js`
-* Change the links in `webots/resources/web/wwi/WebotsAnimation.js` to point towards the files on the local server. The links to change are: animation.css, enum.js, Wrenjs/, wrenjs.js and init_animation.js. Those files are located in `webots/resources/web/wwi/`. So the resulting links will be for example:`http://localhost:8000/wwi/wrenjs.js`
-* Open animation_file_name.html. You may need to change the configuration of your browser ([instructions here](https://cyberbotics.com/doc/guide/web-scene#remarks-on-the-used-technologies-and-their-limitations))
