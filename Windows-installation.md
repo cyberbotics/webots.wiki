@@ -63,7 +63,7 @@ In order to proceed, type `pacman -Syuu` and if some Qt5 packages get upgraded, 
 
 ## Running Extern Robot Controllers
 
-Environment variables specified on the [Running Extern Robot Controllers](https://cyberbotics.com/doc/guide/running-extern-robot-controllers) page differ from environment variables you should use in the development environment:
+Environment variables specified on the [Running Extern Robot Controllers](https://cyberbotics.com/doc/guide/running-extern-robot-controllers) page differ from the environment variables you should use in the development environment:
 
 | Environment Variable                | Typical Value                                                             |
 |-------------------------------------|---------------------------------------------------------------------------|
