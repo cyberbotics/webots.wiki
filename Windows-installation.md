@@ -60,3 +60,13 @@ Once compiled, type `webots` to launch it.
 
 Regularly, you may need to update the MSYS2 packages as new versions of these packages become available.
 In order to proceed, type `pacman -Syuu` and if some Qt5 packages get upgraded, re-run the `qt_windows_installer.sh` script to ensure Webots will use them.
+
+## Running Extern Robot Controllers
+
+Environment variables specified on the [Running Extern Robot Controllers](https://cyberbotics.com/doc/guide/running-extern-robot-controllers) page differ from environment variables you should use in the development environment:
+
+| Environment Variable                | Typical Value                                                             |
+|-------------------------------------|---------------------------------------------------------------------------|
+| WEBOTS\_HOME                        | `C:\tools\msys64\home\username\webots`                                    |
+| Path (all controllers)              | add `%WEBOTS_HOME%\lib\controller` and `%WEBOTS_HOME%\msys64\mingw64\bin` |
+| MSYS\_HOME (for Python controllers) | `C:\msys64`   
