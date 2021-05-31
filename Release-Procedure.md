@@ -101,6 +101,7 @@ gpg --clearsign --output  InRelease Release
    - https://github.com/cyberbotics/urdf2webots (major releases only: the header line of the proto files should refer to the new version of Webots, a new tag will publish the updated pip package)
    - https://github.com/cyberbotics/webots-snap
    - https://github.com/cyberbotics/webots-docker (several references to the current version)
+   - https://github.com/cyberbotics/webots-projects: add release tag
    - https://github.com/Homebrew/homebrew-cask/blob/master/Casks/webots.rb#L2-L3
 
 *[major releases only]*:
