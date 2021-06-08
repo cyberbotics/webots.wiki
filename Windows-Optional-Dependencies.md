@@ -141,10 +141,10 @@ git clone https://github.com/emscripten-core/emsdk.git
 cd emsdk
 
 # Download and install the latest SDK tools.
-emsdk install latest
+./emsdk install latest
 
 # Make the "latest" SDK "active" for the current user. (writes .emscripten file)
-emsdk activate latest
+./emsdk activate latest
 ```
 Then uncomment the line ```source $HOME/emsdk/emsdk_env.sh >/dev/null 2>&1``` in ```bash_profile.windows``` that is in ```webots/script/install```.
 
