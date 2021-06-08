@@ -121,7 +121,7 @@ cd $WEBOTS_HOME/scripts/install/
 ./msys64_installer.sh
 ```
 
-## Web interface with wren.js [work in progress for [#2769](https://github.com/cyberbotics/webots/pull/2769)]
+## Web interface with wren.js
 To be able to compile the streaming-viewer, you need python 3.8, pyclibrary and Emscripten
 
 #### pyclibrary
