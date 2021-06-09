@@ -75,7 +75,8 @@ Install the 64-bit version of the Java SE 8 Development Kit (JDK) from the [orac
 
 ## Node.js
 
-Node.js is needed to create `webots.min.js`. It can be installed from the following script:
+Node.js is needed to create `webots.min.js`, on the `master` branch only. 
+It can be installed from the following script:
 ``` shell
 ./scripts/install/nodejs_windows_installer.sh
 ```
