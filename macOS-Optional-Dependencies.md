@@ -14,7 +14,7 @@ http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.h
 
 ### Node.js
 
-**This dependency is required to build the `webots.min.js` file, on the `develop` branch only.**
+**This dependency is required to build the `webots.min.js` file, on the `master` branch only.**
 
 Install it with `brew`:
 
