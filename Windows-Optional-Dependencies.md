@@ -102,7 +102,9 @@ Get it from [here](https://atom.io/).
 
 This is needed only if you want to compile robot controllers with Visual C++.
 
-Install [Microsoft Visual C++ Build Tools 2017](https://community.chocolatey.org/packages/visualcpp-build-tools) in order to generate Microsoft Visual C++ .lib files and compile Webots robot controllers with Microsoft Visual C++. You should also update your `~/.bash_profile` file to set the `VISUAL_STUDIO_PATH` appropriately.
+Install [Chocolatey](https://chocolatey.org/install) in PowerShell and then [Microsoft Visual C++ Build Tools 2017](https://community.chocolatey.org/packages/visualcpp-build-tools) by typing `choco install -y visualcpp-build-tools` (note the `-y` option).
+This is needed in order to generate Microsoft Visual C++ .lib files and compile Webots robot controllers with Microsoft Visual C++.
+You should also update your `~/.bash_profile` file to set the `VISUAL_STUDIO_PATH` appropriately.
 
 ## MATLAB
 
