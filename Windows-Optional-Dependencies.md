@@ -85,7 +85,7 @@ It can be installed from the following script:
 
 This is needed only if you want to create a Webots binary setup package for distribution on Windows.
 
-Install InnoSetup version 6.0.2 or later from http://www.jrsoftware.org/isdl.php or from this script:
+Install InnoSetup version 6.2.0 or later from http://www.jrsoftware.org/isdl.php or from this script:
 
 ``` shell
 ./scripts/install/inno_setup_installer.sh
