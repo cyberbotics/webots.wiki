@@ -19,6 +19,13 @@ cd webots
 
 ## Install Prerequisites Packages
 
+If you didn't clone Webots with the `--recurse-submodules` option, you need to initialize the submodules used by Webots:
+
+```bash
+git submodule init
+git submodule update
+```
+
 The Webots dependencies can be installed with the following script:
 
 ```
