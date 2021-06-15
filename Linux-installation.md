@@ -17,7 +17,7 @@ git clone --recurse-submodules -j8 https://github.com/cyberbotics/webots.git
 cd webots
 ```
 
-## Git submodules
+## Git Submodules
 
 If you cloned Webots with the `--recurse-submodules` option, you can skip this step.
 Otherwise, you need to initialize the submodules used by Webots:
