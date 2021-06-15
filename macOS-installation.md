@@ -25,6 +25,16 @@ git clone --recurse-submodules -j8 https://github.com/cyberbotics/webots.git
 cd webots
 ```
 
+## Git submodules
+
+If you cloned Webots with the `--recurse-submodules` option, you can skip this step.
+Otherwise, you need to initialize the submodules used by Webots:
+
+```bash
+git submodule init
+git submodule update
+```
+
 ## Setup your bash profile
 
 Check the content of `src/install_scripts/bash_profile.mac` and append it at the end of your `~/.bash_profile`:
