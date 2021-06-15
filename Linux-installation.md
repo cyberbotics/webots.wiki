@@ -17,14 +17,17 @@ git clone --recurse-submodules -j8 https://github.com/cyberbotics/webots.git
 cd webots
 ```
 
-## Install Prerequisites Packages
+## Git submodules
 
-If you didn't clone Webots with the `--recurse-submodules` option, you need to initialize the submodules used by Webots:
+If you cloned Webots with the `--recurse-submodules` option, you can skip this step.
+Otherwise, you need to initialize the submodules used by Webots:
 
 ```bash
 git submodule init
 git submodule update
 ```
+
+## Install Prerequisites Packages
 
 The Webots dependencies can be installed with the following script:
 
