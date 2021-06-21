@@ -6,7 +6,7 @@
    3. Add .cpp and .hpp files in `src/webots/nodes`, and add a new entry in `src/webots/Makefile`.
    4. Add an enum entry in `webots/include/controller/c/webots/nodes.h` and `webots/include/controller/cpp/webots/Node.hpp`.
    5. Add the node name in `wb_node_get_name()` function in `webots/src/controller/c/node.c`.
-   6. Add a `gen_const()` entry in `webots/src/controller/matlab/mgenerate.py` and run it.
+   6. Add a `gen_const()` entry in `webots/src/controller/matlab/mgenerate.py` and run it with the `-update` option.
    7. Add the node in `src/webots/nodes/utils/WbConcreteNodeFactory.cpp`.
    8. Add the node in `src/webots/nodes/utils/WbNodeUtilities.cpp`.
    9. Add the node in `src/webots/core/WbLanguage.cpp`.
@@ -36,7 +36,7 @@
 6. Add it in `/src/controller/cpp/`.
 7. Add it in `/src/controller/java/`, i.e. in Makefile and controller.i.
 8. Add it in `/src/controller/python/` i.e. in Makefile and controller.i.
-9. Add it in `/src/controller/matlab/mgenerate.py` and run it.
+9. Add it in `/src/controller/matlab/mgenerate.py` and run it with the `-update` option.
 10. Add it in `/src/webots/core/WbLanguage.cpp`.
 11. Add it in `/docs/reference/'device_name'.md`.
 12. Add a sample usage demo in `/projects/sample/`.
