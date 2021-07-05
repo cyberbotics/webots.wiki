@@ -73,14 +73,6 @@ This is needed only if you want to compile and run Webots Java controllers.
 
 Install the 64-bit version of the Java SE 8 Development Kit (JDK) from the [oracle web site](https://www.oracle.com/technetwork/java/javase/downloads/index.html) (assuming version 1.8.0_291). Then, you should update your `~/.bash_profile` file to set the `JAVA_HOME` appropriately.
 
-## Node.js
-
-Node.js is needed to create `webots.min.js`, on the `master` branch only. 
-It can be installed from the following script:
-``` shell
-./scripts/install/nodejs_windows_installer.sh
-```
-
 ## InnoSetup
 
 This is needed only if you want to create a Webots binary setup package for distribution on Windows.
