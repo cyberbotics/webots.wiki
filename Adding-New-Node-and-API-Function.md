@@ -50,7 +50,7 @@
         1. Add it in `Ros<Device>` class: define a function callback and a service server (for a service) or a topic (for a message).
         2. If the function corresponds to getting a value that changes at each step (e.g. sensor output) prefer a message/topic to a service.
     3. In `webots_ros` repository:
-        1. Add a test in `/resources/webots_ros/src/complete_test.cpp` and `/projects/languages/ros/webots_ros/src/complete_test.cpp`.
+        1. Add a test in `/resources/webots_ros/src/complete_test.cpp`.
     4. Commit changes to the `webots_ros` repository.
     5. Sync `webots_ros` submodule.
 14. Add a new API test in [`/tests/api`](https://github.com/cyberbotics/webots/tree/master/tests/api) (new world and controller).
