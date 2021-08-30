@@ -71,7 +71,7 @@ Install Python and follow the instructions here: https://www.cyberbotics.com/doc
 
 This is needed only if you want to compile and run Webots Java controllers.
 
-Install the 64-bit version of the Java SE 8 Development Kit (JDK) from the [oracle web site](https://www.oracle.com/technetwork/java/javase/downloads/index.html) (assuming version 1.8.0_291). Then, you should update your `~/.bash_profile` file to set the `JAVA_HOME` appropriately.
+Install the 64-bit version of the Java SE 16 Development Kit (JDK) from the [oracle web site](https://www.oracle.com/technetwork/java/javase/downloads/index.html) (assuming version 16.0.2). Then, you should update your `~/.bash_profile` file to set the `JAVA_HOME` appropriately.
 
 ## InnoSetup
 
