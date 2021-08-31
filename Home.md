@@ -19,7 +19,6 @@
   - HTML: Use the [w3school HTML5 syntax](http://www.w3schools.com/html/html5_syntax.asp).
   - Lua: Use the [Lua Style Guide](http://lua-users.org/wiki/LuaStyleGuide).
   - [PROTO](https://www.cyberbotics.com/doc/reference/proto-design-guidelines?version=develop)
-- [Continuous Integration](/cyberbotics/webots/wiki/Continuous-Integration)
 - [Adding New Node and API Function](/cyberbotics/webots/wiki/Adding-New-Node-and-API-Function/)
 - [Adding New Robot](/cyberbotics/webots/wiki/Adding-a-New-Robot/)
 - [3D Modelling & Material Design: A Tutorial](/cyberbotics/webots/wiki/3D-Modelling-&-Material-Design:-A-Tutorial)
