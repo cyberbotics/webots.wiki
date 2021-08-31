@@ -67,12 +67,6 @@ This is needed only if you want to use the automobile tools (including the OpenS
 
 Install Python and follow the instructions here: https://www.cyberbotics.com/doc/automobile/openstreetmap-importer#windows
 
-## Java
-
-This is needed only if you want to compile and run Webots Java controllers.
-
-Install the 64-bit version of the Java SE 16 Development Kit (JDK) from the [oracle web site](https://www.oracle.com/technetwork/java/javase/downloads/index.html) (assuming version 16.0.2). Then, you should update your `~/.bash_profile` file to set the `JAVA_HOME` appropriately.
-
 ## InnoSetup
 
 This is needed only if you want to create a Webots binary setup package for distribution on Windows.
@@ -97,6 +91,12 @@ This is needed only if you want to compile robot controllers with Visual C++.
 Install [Chocolatey](https://chocolatey.org/install) in PowerShell and then [Microsoft Visual C++ Build Tools 2017](https://community.chocolatey.org/packages/visualcpp-build-tools) by typing `choco install -y visualcpp-build-tools` (note the `-y` option).
 This is needed in order to generate Microsoft Visual C++ .lib files and compile Webots robot controllers with Microsoft Visual C++.
 You should also update your `~/.bash_profile` file to set the `VISUAL_STUDIO_PATH` appropriately.
+
+## Java
+
+This is needed only if you want to compile and run Webots Java controllers.
+
+Install the 64-bit version of the [Java SE 16 Development Kit (JDK)](https://community.chocolatey.org/packages/openjdk) (assuming version 16.0.2) from an administrator PowerShell with `choco install -y openjdk`. Then, you should update your `~/.bash_profile` file to set the `JAVA_HOME` appropriately.
 
 ## MATLAB
 
