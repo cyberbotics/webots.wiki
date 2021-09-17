@@ -96,7 +96,7 @@ You should also update your `~/.bash_profile` file to set the `VISUAL_STUDIO_PAT
 
 This is needed only if you want to compile and run Webots Java controllers.
 
-Install the 64-bit version of the [Java SE 16 Development Kit (JDK)](https://community.chocolatey.org/packages/openjdk) (assuming version 16.0.2) from an administrator PowerShell with `choco install -y openjdk`. Then, you should update your `~/.bash_profile` file to set the `JAVA_HOME` appropriately.
+Install the 64-bit version of the [Java SE 17 Development Kit (JDK)](https://community.chocolatey.org/packages/openjdk17) from an administrator PowerShell with `choco install -y openjdk17`. Then, you should update your `~/.bash_profile` file to set the `JAVA_HOME` appropriately.
 
 ## MATLAB
 
