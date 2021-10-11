@@ -23,6 +23,11 @@ git clone --recurse-submodules -j8 https://github.com/cyberbotics/webots.git
 cd webots
 ```
 
+## Create a SSH key (if not done already)
+
+Follow the instructions at https://github.com/settings/keys to create a SSH key.
+This will allow you to push commits back to the GitHub upstream, using your SSH token as a password.
+
 ## Git submodules
 
 If you cloned Webots with the `--recurse-submodules` option, you can skip this step.
