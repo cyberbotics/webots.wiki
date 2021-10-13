@@ -83,4 +83,4 @@ Environment variables specified on the [Running Extern Robot Controllers](https:
 |-------------------------------------|---------------------------------------------------------------------------|
 | WEBOTS\_HOME                        | `C:\msys64\home\username\webots`                                    |
 | Path (all controllers)              | add `%WEBOTS_HOME%\lib\controller` and `%WEBOTS_HOME%\msys64\mingw64\bin` |
-| MSYS\_HOME (for Python controllers) | `C:\msys64`   
+| MSYS\_HOME and MSYS2\_HOME (for Python controllers) | `C:\msys64`   
