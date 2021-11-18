@@ -141,9 +141,16 @@ cd emsdk
 # Make the "latest" SDK "active" for the current user. (writes .emscripten file)
 ./emsdk activate latest
 ```
+
 Then uncomment the line ```source $HOME/emsdk/emsdk_env.sh >/dev/null 2>&1``` in ```bash_profile.windows``` that is in ```webots/script/install```.
 
 Run the following commands from Webots home folder:
 ```
 cat scripts/install/bash_profile.windows >> ~/.bash_profile
+```
+
+If you encounter an error like `[WinError 2] The system cannot find the file specified: '\\\\?\\C:/'`, replace the first line of `fix_potentially_long_windows_pathname` from `emsdk.py` by:
+```
+def fix_potentially_long_windows_pathname(pathname):
+  if MSYS or not WINDOWS:
 ```
