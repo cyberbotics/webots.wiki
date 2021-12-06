@@ -106,6 +106,9 @@ gpg --clearsign --output  InRelease Release
    - https://github.com/cyberbotics/webots-docker (several references to the current version)
    - https://github.com/cyberbotics/webots-projects: add release tag
    - https://github.com/Homebrew/homebrew-cask/blob/master/Casks/webots.rb#L2-L3
+8. Update the online demos to work with the new version: 
+   - https://cyberbotics1.epfl.ch/open-roberta/
+   - https://www.cyberbotics.com/animations/soccer_example/soccer.html
 
 *[major releases only]*:
 
