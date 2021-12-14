@@ -23,22 +23,22 @@ In any case, it is important to understand how Webots nodes are affected by the 
 
 | Node | Required rotation to preserve the old behavior | Strategy code |
 |---|:---:|:---:|
-| [Cylinder](reference/cylinder.md) | (-$\frac{\pi}{2}$, 0, 0) | B1 |
-| [Capsule](reference/capsule.md) | (-$\frac{\pi}{2}$, 0, 0) | B1 |
-| [ElevationGrid](reference/elevationgrid.md) | (-$\frac{\pi}{2}$, 0, 0) | B1 |
-| [Cone](reference/cone.md) | (-$\frac{\pi}{2}$, 0, 0) | B1 |
-| [Plane](reference/plane.md) | (-$\frac{\pi}{2}$, 0, 0) | B1 |
-| [Camera](reference/camera.md) | (-$\frac{\pi}{2}$, 0, $\frac{\pi}{2}$) | A2 |
-| [Lidar](reference/lidar.md) | (-$\frac{\pi}{2}$, 0, $\frac{\pi}{2}$) | A2 |
-| [Radar](reference/radar.md) | (-$\frac{\pi}{2}$, 0, $\frac{\pi}{2}$) | A2 |
-| [Viewpoint](reference/viewpoint.md) | (-$\frac{\pi}{2}$, 0, $\frac{\pi}{2}$) | A1 |
-| [Track](reference/track.md) | (-$\frac{\pi}{2}$, 0, $\frac{\pi}{2}$) | A2 |
-| [Pen](reference/camera.md) | (-$\frac{\pi}{2}$, 0, 0) | A2 |
-| [Emitter](reference/emitter.md) | (-$\frac{\pi}{2}$, 0, -$\frac{\pi}{2}$) | A2 |
-| [Receiver](reference/receiver.md) | (-$\frac{\pi}{2}$, 0, -$\frac{\pi}{2}$) | A2 |
-| [Connector](reference/connector.md) | (-$\frac{\pi}{2}$, 0, -$\frac{\pi}{2}$) | A2 |
-| [TouchSensor](reference/touchsensor.md) | (-$\frac{\pi}{2}$, 0, -$\frac{\pi}{2}$) | A2 |
-| Webots PROTOs | (-$\frac{\pi}{2}$, 0, $\frac{\pi}{2}$), but there are numerous exceptions to this rule as we haven't followed any specific convention | C |
+| [Cylinder](reference/cylinder.md) | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, 0)">| B1 |
+| [Capsule](reference/capsule.md) | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, 0)"> | B1 |
+| [ElevationGrid](reference/elevationgrid.md) | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, 0)"> | B1 |
+| [Cone](reference/cone.md) | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, 0)"> | B1 |
+| [Plane](reference/plane.md) | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, 0)"> | B1 |
+| [Camera](reference/camera.md) | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, \frac{\pi}{2})"> | A2 |
+| [Lidar](reference/lidar.md) | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, \frac{\pi}{2})"> | A2 |
+| [Radar](reference/radar.md) | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, \frac{\pi}{2})"> | A2 |
+| [Viewpoint](reference/viewpoint.md) | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, \frac{\pi}{2})"> | A1 |
+| [Track](reference/track.md) | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, \frac{\pi}{2})"> | A2 |
+| [Pen](reference/camera.md) | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, 0)"> | A2 |
+| [Emitter](reference/emitter.md) | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, -\frac{\pi}{2})"> | A2 |
+| [Receiver](reference/receiver.md) | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, -\frac{\pi}{2})"> | A2 |
+| [Connector](reference/connector.md) | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, -\frac{\pi}{2})"> | A2 |
+| [TouchSensor](reference/touchsensor.md) | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, -\frac{\pi}{2})"> | A2 |
+| Webots PROTOs | <img src="https://render.githubusercontent.com/render/math?math=(-\frac{\pi}{2}, 0, \frac{\pi}{2})">, but there are numerous exceptions to this rule as we haven't followed any specific convention | C |
 
 ## Automatic conversion to ENU FLU
 
