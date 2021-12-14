@@ -17,7 +17,7 @@ Nevertheless, the mechanism has limited capabilities and it is likely you will n
 
 * If your world or PROTO does not contain too many objects, you should simply adapt them as wanted using the interface and save it.
 
-* If your world or PROTO is too complex to be handled by hand, you should directly use the script to convert it to ENU/FLU (see [automatic conversion to ENU/FLU](#automatic-conversion-to-ENU/FLU)).
+* If your world or PROTO is too complex to be handled by hand, you should directly use the script to convert it to ENU/FLU (see [automatic conversion to ENU FLU](#automatic-conversion-to-enu-flu)).
 
 In any case, it is important to understand how Webots nodes are affected by the update and how they should be rotated to preserve the old behavior:
 
@@ -40,7 +40,7 @@ In any case, it is important to understand how Webots nodes are affected by the 
 | [TouchSensor](reference/touchsensor.md) | (-$\frac{\pi}{2}$, 0, -$\frac{\pi}{2}$) | A2 |
 | Webots PROTOs | (-$\frac{\pi}{2}$, 0, $\frac{\pi}{2}$), but there are numerous exceptions to this rule as we haven't followed any specific convention | C |
 
-## Automatic conversion to ENU/FLU
+## Automatic conversion to ENU FLU
 
 This script [convert_nue_to_enu_rub_to_flu.py](https://github.com/cyberbotics/webots/blob/master/scripts/converter/convert_nue_to_enu_rub_to_flu.py) intends to help you to adapt your world or PROTOs from an old version to the new version of Webots.
 You can find detailed explication into the script (dependencies, usage, limitations and conversion process).
