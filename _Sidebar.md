@@ -21,6 +21,7 @@
 * [Adding a New Robot](/cyberbotics/webots/wiki/Adding-a-New-Robot)
 * [3D Modelling & Material Design](/cyberbotics/webots/wiki/3D-Modelling-&-Material-Design:-A-Tutorial)
 * [Release Procedure](/cyberbotics/webots/wiki/Release-Procedure)
+* [FLU and ENU conversion guide](/cyberbotics/webots/wiki/FLU-and-ENU-conversion-guide)
 ***
 #### Debugging Tools
 * [Valgrind](/cyberbotics/webots/wiki/Valgrind)
