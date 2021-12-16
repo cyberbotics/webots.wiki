@@ -43,7 +43,7 @@ In any case, it is important to understand how Webots nodes are affected by the 
 ## Automatic conversion to ENU FLU
 
 This script [convert_nue_to_enu_rub_to_flu.py](https://github.com/cyberbotics/webots/blob/master/scripts/converter/convert_nue_to_enu_rub_to_flu.py) intends to help you to adapt your world or PROTOs from an old version to the new version of Webots.
-You can find detailed explication into the script (dependencies, usage, limitations and conversion process).
+You can find detailed explanations into the script (dependencies, usage, limitations and conversion process).
 
 | ![village_realistic.png](https://user-images.githubusercontent.com/48200998/145968884-a52c67b0-056c-480b-9a62-d40057b9a01f.png) | ![village_realistic_converted.png](https://user-images.githubusercontent.com/48200998/145969111-507bfca1-0470-4d03-91e4-5e227645ddb9.png) |  
 |:--:|:--:| 
