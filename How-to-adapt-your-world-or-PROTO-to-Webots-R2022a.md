@@ -17,7 +17,7 @@ Nevertheless, the mechanism has limited capabilities and it is likely you will n
 
 * If your world or PROTO does not contain too many objects, you should simply adapt them as wanted using the interface and save it.
 
-* If your world or PROTO is too complex to be handled by hand, you should directly use the script to convert it to _ENU/FLU_ (see [automatic conversion to ENU FLU](#automatic-conversion-to-enu-flu)). Instead of the backward compatibility algorithm, this script can perform in nodes conversion and takes in charge some of the Webots PROTOs which can be useful to avoid to rotate them by hand.
+* If your world or PROTO is too complex to be handled by hand, you should directly use the script to convert it to _ENU/FLU_ (see [automatic conversion to ENU FLU](#automatic-conversion-to-enu-flu)). Instead of the backward compatibility algorithm, this script can perform children nodes conversion and takes in charge some of the Webots PROTOs which can be useful to avoid to rotate them by hand.
 
 In any case, it is important to understand how Webots nodes are affected by the update and how they should be rotated to preserve the old behavior:
 
@@ -59,11 +59,18 @@ python3 convert_nue_to_enu_rub_to_flu.py /your_path_to_your_projects/worlds/my_w
 If your PROTO is _RUB_ (x-**R**ight, y-**U**p, z-**B**ack) and does not contain JavaScript or Lua code, you can convert it to _FLU_ using the same script. You may have to rotate some parts of your PROTOs by hand.
 
 **Notes:** check that the conversion went successfully by displaying the different renderings `View/Optional rendering`. In addition, we advise you to check the differences of your `.wbt` or `.proto` before and after the script with a text comparator.
-# New axis system recommendations
 
-As of Webots R2022a, we recommend the _FLU_ (x-**F**orward, y-**L**eft, and z-**U**p) axis orientation for objects and _ENU_ (x-**E**ast, y-**N**orth, and z-**U**p, see [Axes conventions
+## Convert forest to FLU
+
+To meet the [Forest.proto](https://github.com/cyberbotics/webots/blob/master/projects/objects/trees/protos/Forest.proto) R2022a version, you need to convert your `.forest` files. you can use the script [convert_forest_flu.py](https://github.com/cyberbotics/webots/blob/master/scripts/converter/convert_forest_flu.py):
+```
+python convert_forest_flu.py /path/to/forest/file.forest
+```
+
+# New axis system recommendations (Optional)
+
+Once the world and PROTOs have the desired behavior in Webots R2022a, you can change the object axis system to _FLU_ and the world axis system to _ENU_. Indeed, as of Webots R2022a, we recommend the _FLU_ (x-**F**orward, y-**L**eft, and z-**U**p) axis orientation for objects and _ENU_ (x-**E**ast, y-**N**orth, and z-**U**p, see [Axes conventions
 ](https://en.wikipedia.org/wiki/Axes_conventions)) for worlds.
-Once the world and PROTOs have the desired behavior in Webots R2022a then you can change the object axis system to _FLU_ and the world axis system to _ENU_.
 
 ## Convert PROTOs to FLU
 
@@ -77,11 +84,4 @@ python scripts/converter/convert_proto.py /path/to/PROTO/file.PROTO
 You can use the script [convert_nue_to_enu.py](https://github.com/cyberbotics/webots/blob/master/scripts/converter/convert_nue_to_enu.py) to convert _NUE_ worlds to _ENU_ axis system:
 ```
 python scripts/converter/convert_nue_to_enu.py /path/to/world/file.wbt
-```
-
-## Convert forest to FLU
-
-To meet the [Forest.proto](https://github.com/cyberbotics/webots/blob/master/projects/objects/trees/protos/Forest.proto) R2022a version, you need to convert your `.forest` files. you can use the script [convert_forest_flu.py](https://github.com/cyberbotics/webots/blob/master/scripts/converter/convert_forest_flu.py):
-```
-python convert_forest_flu.py /path/to/forest/file.forest
 ```
