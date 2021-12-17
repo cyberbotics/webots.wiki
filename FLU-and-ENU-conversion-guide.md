@@ -12,7 +12,7 @@ If your Webots world uses Webots geometries, devices, and PROTOs then you will p
 
 ## Backward compatibility mechanism
 We introduced a backward compatibility mechanism (see [#3619](https://github.com/cyberbotics/webots/pull/3619)) to adapt worlds automatically.
-This mechanism will be launched when you open a world in the R2022a version.
+This mechanism will be launched when you open a world in the R2022a version. It will keep the same axis orientation and objects axis system you had before but it will rotate the geometries and devices to retrieve the old behaviour.
 Nevertheless, the mechanism has limited capabilities and it is likely you will need to assist the world adaptation. 
 
 * If your world or PROTO does not contain too many objects, you should simply adapt them as wanted using the interface and save it.
