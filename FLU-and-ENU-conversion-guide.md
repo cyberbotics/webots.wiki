@@ -12,12 +12,12 @@ If your Webots world uses Webots geometries, devices, and PROTOs then you will p
 
 ## Backward compatibility mechanism
 We introduced a backward compatibility mechanism (see [#3619](https://github.com/cyberbotics/webots/pull/3619)) to adapt worlds automatically.
-This mechanism will be launched when you open a world in the R2022a version. It will keep the same axis orientation and objects axis system you had before but it will rotate the geometries and devices to retrieve the old behaviour.
+This mechanism will be launched when you open a world in the R2022a version. It will keep the same axis orientation and objects axis system you had before but it will rotate the geometries and devices to retrieve the old behavior.
 Nevertheless, the mechanism has limited capabilities and it is likely you will need to assist the world adaptation. 
 
 * If your world or PROTO does not contain too many objects, you should simply adapt them as wanted using the interface and save it.
 
-* If your world or PROTO is too complex to be handled by hand, you should directly use the script to convert it to _ENU/FLU_ (see [automatic conversion to ENU FLU](#automatic-conversion-to-enu-flu)).
+* If your world or PROTO is too complex to be handled by hand, you should directly use the script to convert it to _ENU/FLU_ (see [automatic conversion to ENU FLU](#automatic-conversion-to-enu-flu)). Instead of the backward compatibility algorithm, this script can perform in nodes conversion and takes in charge some of the Webots PROTOs which can be useful to avoid to rotate them by hand.
 
 In any case, it is important to understand how Webots nodes are affected by the update and how they should be rotated to preserve the old behavior:
 
