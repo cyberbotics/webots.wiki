@@ -72,7 +72,6 @@ cd debian
 mkdir binary-amd64
 cd binary-amd64
 wget https://github.com/cyberbotics/webots/releases/download/R2021a/webots_2021a_amd64.deb
-echo "RewriteRule ^(.*).deb$ https://github.com/cyberbotics/webots/releases/download/R2021a/\$1.deb [R=301,L]" > .htaccess
 cd ..
 apt-ftparchive packages binary-amd64 > binary-amd64/Packages
 cd binary-amd64
