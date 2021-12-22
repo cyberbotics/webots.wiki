@@ -34,7 +34,7 @@
 
 ## Technical Docs
 
-- [Webots Simulation Server](/cyberbotics/webots/wiki/Simulation-Server)
+- [Webots Simulation Server](https://github.com/cyberbotics/webots-cloud/wiki)
 - [WREN Shadow Volumes](/cyberbotics/webots/wiki/WREN-Shadows-Volume)
 - **Dependency Compilation:** These dependencies are are automatically downloaded during the build process, these instruction are useful only in case you specifically need to rebuild them.
   - [Assimp](/cyberbotics/webots/wiki/Assimp-compilation)
