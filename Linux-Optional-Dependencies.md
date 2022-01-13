@@ -10,7 +10,7 @@ Restart the terminal.
 
 ## Webots web service
 
-This is needed only to run Webots as a web service (simulation_server.py in the cloud).
+This is needed only to run Webots as a web service.
 
 Install the following for Python 3:
 ```
@@ -19,12 +19,12 @@ sudo -H pip3 install --upgrade pip
 sudo -H pip3 install websocket-client tornado nvidia-ml-py3 psutil requests distro
 ```
 
-Install *docker* (used by *simulation_server-py* to launch Webots):
+Install *docker* (used by `simulation_server.py` to launch Webots):
 ```
 sudo apt install docker
 ```
 
-Install *subversion* (used by *simulation_server.py* to checkout GitHub repositories):
+Install *subversion* (used by `simulation_server.py` to checkout GitHub repositories):
 ```
 sudo apt install subversion
 ```
