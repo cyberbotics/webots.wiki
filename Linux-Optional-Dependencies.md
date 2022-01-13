@@ -19,9 +19,14 @@ sudo -H pip3 install --upgrade pip
 sudo -H pip3 install websocket-client tornado nvidia-ml-py3 psutil requests distro
 ```
 
+Install *docker* (used by *simulation_server-py* to launch Webots):
+```
+sudo apt install docker
+```
+
 Install *subversion* (used by *simulation_server.py* to checkout GitHub repositories):
 ```
-apt-get install subversion
+sudo apt install subversion
 ```
 
 ## Automobile tools
