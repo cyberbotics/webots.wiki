@@ -111,10 +111,7 @@ while (workingOnWebots) {
       }
 
       if (importantChanges) {
-        launch a Travis unit test manually from https://travis-ci.com
-        (https://github.com/cyberbotics/webots/wiki/Continuous-Integration):
-        - More options -> Trigger build -> Select branch -> Type "travis_unit" in
-          the CUSTOM COMMIT MESSAGE field.
+        launch a test suite test manually by adding the "test suite" tag to the PR
       }
 
       -> The developer can mark the PR as ready for review (if the PR was a draft)
