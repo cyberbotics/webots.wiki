@@ -1,4 +1,4 @@
-It is possible to compile and run Webots in a Docker image. This setting is really close to the one of the Travis tests.
+It is possible to compile and run Webots in a Docker image.
 
 ## Install Docker
 
