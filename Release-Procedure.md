@@ -97,7 +97,8 @@ gpg --clearsign --output  InRelease Release
 4. Announce the release privately to the users waiting for it.
 5. Update Wikipedia (at least the release): https://en.wikipedia.org/wiki/Webots
 6. Update the version on the `webots` repo.
-7. Update the other repos:
+7. In `master` update the urls that are not updated by `scripts/new_version/new_version.sh` (commented files).
+8. Update the other repos:
    - https://github.com/cyberbotics/webots_ros
    - https://github.com/cyberbotics/webots_ros2
    - https://github.com/cyberbotics/urdf2webots (major releases only: the header line of the proto files should refer to the new version of Webots, create a new release with a new tag will publish the updated pip package)
@@ -105,12 +106,12 @@ gpg --clearsign --output  InRelease Release
    - https://github.com/cyberbotics/webots-docker (several references to the current version)
    - https://github.com/cyberbotics/webots-projects: add release tag
    - https://github.com/Homebrew/homebrew-cask/blob/master/Casks/webots.rb#L2-L3
-8. Update the online demos to work with the new version: 
+9. Update the online demos to work with the new version: 
    - https://cyberbotics1.epfl.ch/open-roberta/
    - https://www.cyberbotics.com/animations/soccer_example/soccer.html
 
 *[major releases only]*:
 
-8. Announce the release on the robotics-worldwide and euron-dist mailing lists.
-9. Announce the release on the blog.
-10. Announce the release on the newsletter.
+10. Announce the release on the robotics-worldwide and euron-dist mailing lists.
+11. Announce the release on the blog.
+12. Announce the release on the newsletter.
