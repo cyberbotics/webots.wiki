@@ -100,7 +100,7 @@ gpg --clearsign --output  InRelease Release
 7. In `master` update the urls that are not updated by `scripts/new_version/new_version.sh` (commented files).
 8. Update the other repos:
    - https://github.com/cyberbotics/webots_ros
-   - https://github.com/cyberbotics/webots_ros2 (In the `develop` branch: update the libcontroller in the `webots` folder inside [webots_ros2_driver](https://github.com/cyberbotics/webots_ros2/tree/master/webots_ros2_driver) to the new version and update the tag for the [CI tests](https://github.com/cyberbotics/webots_ros2/blob/master/scripts/ci_before_init_embed.bash#L3))
+   - https://github.com/cyberbotics/webots_ros2 (In the `develop` branch: update the libcontroller in the `webots` folder inside [webots_ros2_driver](https://github.com/cyberbotics/webots_ros2/tree/master/webots_ros2_driver) to the new version and update the tag for the CI tests on [master](https://github.com/cyberbotics/webots_ros2/blob/master/scripts/ci_before_init_embed.bash#L3) and [develop](https://github.com/cyberbotics/webots_ros2/blob/develop/scripts/ci_before_init_embed.bash#L3))
    - https://github.com/cyberbotics/urdf2webots (major releases only: the header line of the proto files should refer to the new version of Webots, create a new release with a new tag will publish the updated pip package)
    - https://github.com/cyberbotics/webots-snap
    - https://github.com/cyberbotics/webots-docker (several references to the current version)
