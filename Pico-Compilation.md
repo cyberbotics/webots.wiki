@@ -6,9 +6,38 @@ This page explains how to recompile the [Pico TTS](https://en.wikipedia.org/wiki
 git clone https://android.googlesource.com/platform/external/svox
 ```
 
-## Fix the C++17 compliance
+## Apply fixes
+
+### Fix the C++17 compliance
 
 - remove the `register ` keyword from `include/libpico/picodata.h` and `include/libpico/picoknow.h`.
+
+### Fix warning about PCOFFTSG_H_
+
+In `picofftsg.h` there is a typo, `PCOFFTSG_H_`is used instead of `PICOFFTSG_H_`
+
+### Add include file
+If you get a compilation error because of `uintptr_t` you may need to add `#include <stdint.h>` in:
+  - picoapi.c
+  - picoctrl.c
+  - picopr.c
+  - picorsrc.c
+
+### Fix "this" usage
+Pico is using `this` for various function arguments, this is problematic when compiling with g++, you can simply rename them with:
+```
+cd svox/pico/lib
+sed -i -- 's/this/that/g' *.h
+```
+
+### Fix macOS compilation
+On macOS, the `EXP` function/macro is not working as expected, it should be replaced by the `exp` function from math.h in `picosig.c` and `picosig2.c`:
+
+```
+cd svox/pico/lib
+sed -i -- 's/EXP/exp/g' picosig2.c
+sed -i -- 's/EXP/exp/g' picosig.c
+```
 
 ## Compile the library with this Makefile:
 ```
@@ -91,34 +120,9 @@ webots/resources/pico/lang/PicoLangDefaultInSystem.mk
 webots/lib/libpico.so # libpico.dll / libpico.dylib
 ```
 
-## Patch
-If you get compilation issue because of `uintptr_t` you may need to add `#include <stdint.h>` in:
-  - picoapi.c
-  - picoctrl.c
-  - picopr.c
-  - picorsrc.c
-
-Pico is using `this` for various function arguments, this is problematic when compiling with g++, you can simply rename them with:
-```
-cd svox/pico/lib
-sed -i -- 's/this/that/g' *.h
-```
-
-### Mac OSX
-The `EXP` function/macro is not working as expected, it should be replaced by the `exp` function from math.h in `picosig.c` and `picosig2.c`:
-
-```
-cd svox/pico/lib
-sed -i -- 's/EXP/exp/g' picosig2.c
-sed -i -- 's/EXP/exp/g' picosig.c
-```
-
-Complete the installation by fixing the installation path:
+## macOS: complete the installation by fixing the installation path:
 
 ```
 cd ~/webots
 install_name_tool -id @rpath/lib/libpico.dylib lib/libpico.dylib
 ```
-
-### Warning about PCOFFTSG_H_ (optional)
-In `picofftsg.h` there is a typo, `PCOFFTSG_H_`is used instead of `PICOFFTSG_H_
