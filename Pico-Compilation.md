@@ -6,6 +6,10 @@ This page explains how to recompile the [Pico TTS](https://en.wikipedia.org/wiki
 git clone https://android.googlesource.com/platform/external/svox
 ```
 
+## Fix the C++17 compliance
+
+- remove the `register ` keyword from `include/libpico/picodata.h` and `include/libpico/picoknow.h`.
+
 ## Compile the library with this Makefile:
 ```
 CC       = gcc
