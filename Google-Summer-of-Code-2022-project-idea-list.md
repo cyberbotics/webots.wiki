@@ -4,7 +4,7 @@ This page lists all the project ideas for Google Summer of Code corresponding to
 
 Pick a feature from the list below or propose your own:
 
-- Improve the [webots2urdf](https://github.com/cyberbotics/urdf2webots) tool to facilitate the conversion of URDF files into Webots PROTO files. This includes the [re-use of mesh files](https://github.com/cyberbotics/urdf2webots/issues/89) instead of converting them, but also a wider compatibility with a large range of URDF files.
+- Improve the [webots2urdf](https://github.com/cyberbotics/urdf2webots) tool to facilitate the conversion of URDF files into Webots PROTO files. This includes a wider compatibility with a large range of URDF files.
 
 - Implement the [Ghost](https://github.com/cyberbotics/webots/issues/2714) node in Webots.
 
@@ -20,22 +20,19 @@ Pick a feature from the list below or propose your own:
 
 # Optimizer
 
-Choose one or several [optimizations](https://github.com/cyberbotics/webots/issues?q=is%3Aopen+is%3Aissue+label%3Aoptimization) to implement and/or propose your own.
-Please identify one or several optimizations in your proposal, that you plan to address.
-Don't be too ambitious.
-Depending on the optimizations, they may be easy to achieve (and hence you can have a list of optimizations) or difficult to achieve (in that case, you may want to address only a single optimization).
+- Optimize the performance of [webots.cloud](https://github.com/cyberbotics/webots-cloud): our beta version of Webots running in the cloud from the web.
+
+- Choose one or several [optimizations](https://github.com/cyberbotics/webots/issues?q=is%3Aopen+is%3Aissue+label%3Aoptimization) to implement and/or propose your own. Please identify one or several optimizations in your proposal, that you plan to address. Depending on the optimizations, they may be easy to achieve (and hence you can have a list of optimizations) or difficult to achieve (in that case, you may want to address only a single optimization).
 
 # Enhancer
 
 Implement a series of [desired enhancements](https://github.com/cyberbotics/webots/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement).
 Enhancements are low hanging fruit that should be fairly easy to implement.
 Please identify a precise list of enhancements in your proposal, that you plan to address.
-Don't be too ambitious.
 Depending on the enhancements, they may be easy to achieve (and hence you can have a long list of enhancements) or difficult to achieve (in that case, your list of enhancements should not be too long and could even include a single item).
 
 # Bug Hunter
 
 Fix a series of [known bugs](https://github.com/cyberbotics/webots/issues?q=is%3Aopen+is%3Aissue+label%3Abug).
 Please identify a precise list of bugs in your proposal, that you plan to address and hopefully fix.
-Don't be too ambitious.
 Depending on the bugs, they may be easy to fix (and hence you can have a long list of easy bugs) or difficult to fix (in that case, your list of bugs should not be too long and could even include a single item).
