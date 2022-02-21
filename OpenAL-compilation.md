@@ -1,5 +1,5 @@
 This page explains how to recompile the [OpenAL](https://www.openal.org/) dependency on Windows and Linux.
-On macOS, we are using the system version of OpenAL.
+On macOS, we are using the system version of OpenAL, so there is no need to compile anything.
 [OpenAL](https://www.openal.org/) is used internally by Webots as a sound engine.
 
 ### Get package
