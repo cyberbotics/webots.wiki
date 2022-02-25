@@ -4,7 +4,9 @@ This page lists all the project ideas for Google Summer of Code corresponding to
 
 Pick a feature from the list below or propose your own:
 
-- Improve the [webots2urdf](https://github.com/cyberbotics/urdf2webots) tool to facilitate the conversion of URDF files into Webots PROTO files. This includes a wider compatibility with a large range of URDF files.
+## Improve the [webots2urdf](https://github.com/cyberbotics/urdf2webots) tool [350 h]
+The goal is to facilitate the conversion of URDF files into Webots PROTO files, including a wider compatibility with a large range of URDF files.
+
 
 - Implement the [Ghost](https://github.com/cyberbotics/webots/issues/2714) node in Webots.
 
