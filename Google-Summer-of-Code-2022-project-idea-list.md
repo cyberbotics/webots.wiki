@@ -2,8 +2,6 @@ This page lists all the project ideas for Google Summer of Code corresponding to
 
 # Feature Developer
 
-Pick a feature from the list below or propose your own:
-
 ## Improve the [webots2urdf](https://github.com/cyberbotics/urdf2webots) tool
 The goal is to facilitate the conversion of URDF files into Webots PROTO files.
 It should include a wider compatibility with a large range of URDF files.
@@ -47,7 +45,6 @@ The new Python interface should be designed in a [pythonic](https://stackoverflo
 **Expected size of project**: 350 hour.
 
 **Difficulty**: medium.
-
 
 ## Develop a bridge between [Autoware.Auto](https://www.autoware.auto/) and Webots.
 As a part of an effort to bring Webots closer to the automotive and [ROS 2](https://index.ros.org/doc/ros2/) community, we want to develop Autoware.Auto integration based on [vehicle_interface](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/tree/master/src/drivers/vehicle_interface) (see [example](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/tree/master/src/drivers/lgsvl_interface)). Besides the integration, the student should develop a few simple examples of autonomous cars utilizing the Autoware.Auto bridge. The package will be integrated into the [webots_ros2](https://github.com/cyberbotics/webots_ros2/) package and published as a part of [Foxy](https://index.ros.org/doc/ros2/Installation/Foxy/), [Galactic](https://index.ros.org/doc/ros2/Releases/Release-Galactic-Geochelone/), and [Rolling](https://index.ros.org/doc/ros2/Installation/Rolling/) ROS 2 distributions. 
@@ -106,6 +103,7 @@ Each object expose a number of parameters that could be modified by the user: co
 
 **Difficulty**: easy.
 
+
 # Optimizer
 
 ## Optimize the performance of [webots.cloud](https://github.com/cyberbotics/webots-cloud)
@@ -121,7 +119,6 @@ Performance may be improved at the server level (python and C++) or client level
 **Expected size of project**: 175 or 350 hour.
 
 **Difficulty**: hard.
-
 
 ## Optimize the performance of Webots
 Choose one or several [optimizations](https://github.com/cyberbotics/webots/issues?q=is%3Aopen+is%3Aissue+label%3Aoptimization) to implement and/or propose your own. Please identify one or several optimizations in your proposal, that you plan to address. Depending on the optimizations, they may be easy to achieve (and hence you can have a list of optimizations) or difficult to achieve (in that case, you may want to address only a single optimization).
@@ -153,6 +150,7 @@ Depending on the enhancements, they may be easy to achieve (and hence you can ha
 **Expected size of project**: 175 or 350 hour.
 
 **Difficulty**: easy.
+
 
 # Bug Hunter
 
