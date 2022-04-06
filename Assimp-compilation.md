@@ -71,8 +71,11 @@ cmake \
 -DASSIMP_BUILD_MMD_IMPORTER=OFF \
 -DASSIMP_BUILD_ASSIMP_TOOLS=OFF \
 -DASSIMP_BUILD_TESTS=OFF \
-..
-make -j4
+-S .. -B .
+```
+then
+```
+make -j12
 ```
 
 On macOS you will need to add to cmake:
@@ -87,3 +90,20 @@ install_name_tool -id @rpath/lib/libassimp.dylib dependencies/assimp/build/code/
 ```
 tar -cvjSf assimp.tar.bz2 assimp/include/assimp assimp/build/include/assimp/config.h assimp/build/code/*dylib assimp/build/code/*so
 ```
+
+### Troubleshooting
+
+If the compilation fails due to zlib, the following [patch](https://github.com/assimp/assimp/issues/4334) might be necessary.
+Return to assimp's root folder and run:
+
+```
+patch -ulbf code/Common/ZipArchiveIOSystem.cpp << EOF
+@@ -198,3 +198,5 @@
+     mapping.zopen_file = (open_file_func)open;
++#ifdef ZOPENDISK64
+     mapping.zopendisk_file = (opendisk_file_func)opendisk;
++#endif
+     mapping.zread_file = (read_file_func)read;
+EOF
+```
+Then follow the above procedure once more.
