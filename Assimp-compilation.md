@@ -71,6 +71,7 @@ cmake \
 -DASSIMP_BUILD_MMD_IMPORTER=OFF \
 -DASSIMP_BUILD_ASSIMP_TOOLS=OFF \
 -DASSIMP_BUILD_TESTS=OFF \
+-DASSIMP_BUILD_ZLIB=TRUE \
 -S .. -B .
 ```
 then
@@ -81,8 +82,9 @@ make -j12
 On macOS you will need to add to cmake:
 
 ```
--DCMAKE_OSX_ARCHITECTURES=x86_64 -DCMAKE_OSX_SYSROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX12.1.sdk -DCMAKE_OSX_DEPLOYMENT_TARGET=11
-install_name_tool -id @rpath/lib/libassimp.dylib dependencies/assimp/build/code/libassimp.dylib
+-DCMAKE_OSX_ARCHITECTURES=x86_64 \
+-DCMAKE_OSX_SYSROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX12.1.sdk \
+-DCMAKE_OSX_DEPLOYMENT_TARGET=11 \
 ```
 
 ### Create the package
