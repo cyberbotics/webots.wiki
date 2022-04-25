@@ -15,6 +15,7 @@
    2. Update `webots/docs/reference/supervisor.md`.
    3. Update `webots/docs/reference/nodes-and-keywords.md`.
    4. Add the new node in `webots/docs/reference/node-chart.md`.
+   5. Update `webots/docs/reference/nodes-and-api-functions.md`.
 3. If the node is a device:
    1. Add in `webots/lib/controller/matlab/launcher.m` and `webots/lib/controller/matlab/allincludes.h` the entries corresponding to the device node.
    2. Add the C++ controller class in `webots/resources/templates/cpp.vcxproj` and `cpp.vcxproj.filter`.
