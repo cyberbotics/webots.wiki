@@ -29,9 +29,9 @@ Note that no warnings are printed and the beautify has to be executed manually o
 On Ubuntu, `clang-format` 10 can be installed from APT and then you have to install `clang-format` Atom package:
 
 ```
-sudo apt remove clang-format clang-format-3.8  # if required
-sudo apt install clang-format-10
-sudo ln -s /usr/bin/clang-format-10 /usr/bin/clang-format
+sudo apt remove clang-format clang-format-10 clang-format-11  # if needed
+sudo apt install clang-format-12
+sudo ln -s /usr/bin/clang-format-12 /usr/bin/clang-format
 ```
 
 It may be needed to patch atom beautify with this: https://github.com/Glavin001/atom-beautify/issues/2290
