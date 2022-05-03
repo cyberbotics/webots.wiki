@@ -3,6 +3,7 @@ This page explains how to recompile the openSSL dependency on every platforms.
 
 
 Download `openssl-1.0.2.tar.gz` from https://www.openssl.org/source/ into `~/software`.
+On Ubuntu 20.04/22.04 download version `openssl-1.1.1.tar.gz`.
 
 ```
 cd software
