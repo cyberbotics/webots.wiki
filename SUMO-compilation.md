@@ -8,18 +8,15 @@ Get Sumo 1.10.0 from precompiled package and create the target package: [https:/
 Reference: http://sumo.dlr.de/wiki/Installing
 
 ```
-# Recommended: sudo apt-get autoremove libxerces-c3.1 libxerces-c-dev libfox-1.6-0 libfox-1.6-dev
+# Recommended: sudo apt-get autoremove libxerces-c3.2 libxerces-c-dev libfox-1.6-0 libfox-1.6-dev
 sudo add-apt-repository ppa:sumo/stable
 sudo apt-get update
 sudo apt-get install sumo sumo-tools
 
 Note: The following additional packages will be installed:
-  fastjar jarwrapper libaec0 libarmadillo6 libarpack2 libblas-common libblas3 libdap17v5
-  libdapclient6v5 libepsilon1 libfox-1.6-0 libfreexl1 libgdal1i libgeos-3.5.0 libgeos-c1v5
-  libgfortran3 libgl2ps0 libhdf4-0-alt libhdf5-10 libjs-openlayers libkmlbase1 libkmldom1
-  libkmlengine1 liblapack3 libminizip1 libmysqlclient20 libnetcdf11 libodbc1 libogdi3.2 libpq5
-  libproj9 libspatialite7 libsuperlu4 libsz2 liburiparser1 libxerces-c3.1 mysql-common odbcinst
-  odbcinst1debian2 proj-bin proj-data
+  fastjar jarwrapper libfox-1.6-0 libjs-openlayers libjs-underscore
+  libspatialindex-c6 libspatialindex-dev libspatialindex6 python3-pyproj
+  python3-rtree sumo sumo-tools
 
 cd $HOME/software
 mkdir sumo
@@ -78,7 +75,7 @@ cp -R /usr/share/sumo/tools/sumolib .
 sudo apt-get autoremove sumo sumo-tools
 
 cd $HOME/software
-tar -cvjSf sumo-0.28.0.tar.bz2 sumo
+tar -cvjSf sumo-1.1.0.tar.bz2 sumo
 ```
 
 # Mac
