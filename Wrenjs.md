@@ -53,17 +53,9 @@ Warning: if you already ```make``` Webots before installing the dependencies nee
 
 ## Testing locally
 
-### Streaming viewer
-To test the streaming viewer:
-* Launch webots with --stream option
-* Change the link to `https://cyberbotics.com/wwi/wrenjs/WebotsStreaming.js` in `webots/resources/web/streaming_viewer/index.html` to point towards the local file. This file is located in `webots/resources/web/wwi/`.
-* Change the links in `webots/resources/web/wwi/WebotsStreaming.js` to point towards the local files. The links to change are: wwi.css, enum.js, Wrenjs/, wrenjs.js. Those files are located in ```webots/resources/web/wwi/```.
-* Create a local http server with these [instructions](https://cyberbotics.com/doc/guide/web-scene#remarks-on-the-used-technologies-and-their-limitations). The server should be able to reach webots/resources/web/wwi and webots/resources/web/streaming_viewer.
-* Open webots/resources/web/streaming_viewer/index.html in the local server.
-
-### Animations
-
-* Change the link to `WebotsAnimation` in `animation_file_name.html` to point towards the local files. This file is located in `webots/resources/web/wwi/`.
-* Change the links in `webots/resources/web/wwi/WebotsAnimation.js` to point towards the local files. The links to change are: animation.css, enum.js, Wrenjs/, wrenjs.js and init_animation.js. Those files are located in `webots/resources/web/wwi/`. 
-* Create a local http server with these [instructions](https://cyberbotics.com/doc/guide/web-scene#remarks-on-the-used-technologies-and-their-limitations). The server should be able to reach webots/resources/web/wwi but also the place where the animations files are.
-* Open animation_file_name.html in the local server.
+* Only for streaming viewer: Launch webots with the --stream option
+* Change the link to `https://cyberbotics.com/wwi/R2022b/WebotsView.js` in `webots/resources/web/streaming_viewer/index.html` (for testing the streaming viewer) or in `animation_file_name.html` (to test an animation) to point towards the local file. This file is located in `webots/resources/web/wwi/`.
+* If you made some changes in the css, change the link `https://cyberbotics.com/wwi/R2022b/css/toolbar.css` in `webots/resources/web/wwi/WebotsView.js` to point toward the local file in ```webots/resources/web/wwi/css```
+* If you made some changes in `wrenjs.js` (so in the WebAssembly part), change the links in `webots/resources/web/wwi/WebotsView.js` to point towards the local files. The links to change are: `https://cyberbotics.com/wwi/R2022b/`, `https://cyberbotics.com/wwi/R2022b/wrenjs.js` and `https://cyberbotics.com/wwi/R2022b/enum.js`. Those files are located in ```webots/resources/web/wwi/```.
+* Create a local http server with these [instructions](https://cyberbotics.com/doc/guide/web-scene#remarks-on-the-used-technologies-and-their-limitations). The server should be able to reach `webots/resources/web/wwi/` and `webots/resources/web/streaming_viewer` or you animation file.
+* Open `webots/resources/web/streaming_viewer/index.html` or your `animation_file_name.html` in the local server.
