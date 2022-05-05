@@ -50,7 +50,7 @@ cp -R /usr/share/sumo/data/xsd data/
 sudo apt-get autoremove sumo sumo-tools
 
 cd $HOME/software
-tar -cvjSf sumo-1.10.0-Ubuntu_22.04.tar.bz2 sumo
+tar -cvjSf sumo-1.13-Ubuntu_22.04.tar.bz2 sumo
 ```
 
 # Mac
