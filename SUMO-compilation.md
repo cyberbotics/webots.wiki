@@ -7,16 +7,12 @@ Get Sumo 1.10.0 from precompiled package and create the target package: [https:/
 
 Reference: http://sumo.dlr.de/wiki/Installing
 
+Ubuntu 22.04
 ```
 # Recommended: sudo apt-get autoremove libxerces-c3.2 libxerces-c-dev libfox-1.6-0 libfox-1.6-dev
 sudo add-apt-repository ppa:sumo/stable
 sudo apt-get update
 sudo apt-get install sumo sumo-tools
-
-Note: The following additional packages will be installed:
-  fastjar jarwrapper libfox-1.6-0 libjs-openlayers libjs-underscore
-  libspatialindex-c6 libspatialindex-dev libspatialindex6 python3-pyproj
-  python3-rtree sumo sumo-tools
 
 cd $HOME/software
 mkdir sumo
@@ -28,54 +24,33 @@ cp /usr/bin/netedit .
 cp /usr/bin/sumo .
 cp /usr/bin/sumo-gui .
 
-mkdir lib
 
-cp /usr/lib/x86_64-linux-gnu/libFOX-1.6.so.0* lib/
-cp /usr/lib/libgdal.so.1* lib/
-cp /usr/lib/libgl2ps.so.0* lib/
-cp /usr/lib/x86_64-linux-gnu/libproj.so.9* lib/
-cp /usr/lib/x86_64-linux-gnu/libxerces-c-3.1.so* lib/
+# other dependencies
+cp /usr/bin/activitygen bin/
+cp /usr/bin/dfrouter bin/
+cp /usr/bin/emissionsDrivingCycle bin/
+cp /usr/bin/emissionsMap bin/
+cp /usr/bin/jtrrouter bin/
+cp /usr/bin/marouter bin/
+cp /usr/bin/netgenerate bin/
+cp /usr/bin/od2trips bin/
+cp /usr/bin/polyconvert bin/
 
-cp /usr/lib/libarmadillo.so.6* lib/
-cp /usr/lib/x86_64-linux-gnu/libdapclient.so.6* lib/
-cp /usr/lib/x86_64-linux-gnu/libdap.so.17* lib/
-cp /usr/lib/libdfalt.so.0* lib/
-cp /usr/lib/x86_64-linux-gnu/libepsilon.so.1* lib/
-cp /usr/lib/x86_64-linux-gnu/libfreexl.so.1* lib/
-cp /usr/lib/x86_64-linux-gnu/libgeos_c.so.1* lib/
-cp /usr/lib/x86_64-linux-gnu/libhdf5_serial.so.10* lib/
-cp /usr/lib/x86_64-linux-gnu/libkmlbase.so.1* lib/
-cp /usr/lib/x86_64-linux-gnu/libkmldom.so.1* lib/
-cp /usr/lib/x86_64-linux-gnu/libkmlengine.so.1* lib/
-cp /usr/lib/libmfhdfalt.so.0* lib/
-cp /usr/lib/x86_64-linux-gnu/libmysqlclient.so.20* lib/
-cp /usr/lib/x86_64-linux-gnu/libnetcdf.so.11* lib/
-cp /usr/lib/x86_64-linux-gnu/libodbcinst.so.2* lib/
-cp /usr/lib/x86_64-linux-gnu/libodbc.so.2* lib/
-cp /usr/lib/libogdi.so.3.2* lib/
-cp /usr/lib/x86_64-linux-gnu/libpq.so.5* lib/
-cp /usr/lib/x86_64-linux-gnu/libspatialite.so.7* lib/
+mkdir tools
+cp -R /usr/share/sumo/tools/traci tools/
+cp -R /usr/share/sumo/tools/sumolib tools/
+cp /usr/share/sumo/tools/randomTrips.py tools/
 
-cp /usr/lib/libarpack.so.2* lib/
-cp /usr/lib/libblas.so.3* lib/
-cp /usr/lib/x86_64-linux-gnu/libgeos-3.5.0.so* lib/
-cp /usr/lib/x86_64-linux-gnu/libhdf5_serial_hl.so.10* lib/
-cp /usr/lib/liblapack.so.3* lib/
-cp /usr/lib/x86_64-linux-gnu/libminizip.so.1* lib/
-cp /usr/lib/x86_64-linux-gnu/libsuperlu.so.4* lib/
-cp /usr/lib/x86_64-linux-gnu/libsz.so.2* lib/
-cp /usr/lib/x86_64-linux-gnu/liburiparser.so.1* lib/
-
-cp /usr/lib/x86_64-linux-gnu/libaec.so.0* lib/
-cp /usr/lib/x86_64-linux-gnu/libgfortran.so.3* lib/
-
-cp -R /usr/share/sumo/tools/traci .
-cp -R /usr/share/sumo/tools/sumolib .
+mkdir data
+cp -R /usr/share/sumo/data/3D data/
+cp -R /usr/share/sumo/data/emissions data/
+cp -R /usr/share/sumo/data/typemap data/
+cp -R /usr/share/sumo/data/xsd data/
 
 sudo apt-get autoremove sumo sumo-tools
 
 cd $HOME/software
-tar -cvjSf sumo-1.1.0.tar.bz2 sumo
+tar -cvjSf sumo-1.1.0-Ubuntu_22.04-linux64.tar.bz2 sumo
 ```
 
 # Mac
