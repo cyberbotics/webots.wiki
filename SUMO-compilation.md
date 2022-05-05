@@ -15,8 +15,8 @@ sudo apt-get update
 sudo apt-get install sumo sumo-tools
 
 cd $HOME/software
-mkdir sumo
-cd sumo
+mkdir sumo-1.13-Ubuntu_22.04
+cd sumo-1.13-Ubuntu_22.04
 
 cp /usr/bin/duarouter .
 cp /usr/bin/netconvert .
@@ -50,7 +50,7 @@ cp -R /usr/share/sumo/data/xsd data/
 sudo apt-get autoremove sumo sumo-tools
 
 cd $HOME/software
-tar -cvjSf sumo-1.13-Ubuntu_22.04.tar.bz2 sumo
+tar -cvjSf sumo-1.13-Ubuntu_22.04.tar.bz2 sumo-1.13-Ubuntu_22.04
 ```
 
 # Mac
