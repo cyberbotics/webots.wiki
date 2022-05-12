@@ -7,7 +7,7 @@ Get Sumo 1.13 from precompiled package and create the target package: [https://s
 
 Reference: http://sumo.dlr.de/wiki/Installing
 
-Ubuntu 22.04
+Ubuntu 20.04
 ```
 # Recommended: sudo apt-get autoremove libxerces-c3.2 libxerces-c-dev libfox-1.6-0 libfox-1.6-dev
 sudo add-apt-repository ppa:sumo/stable
@@ -15,8 +15,8 @@ sudo apt-get update
 sudo apt-get install sumo sumo-tools
 
 cd $HOME/software
-mkdir sumo-1.13-Ubuntu_22.04
-cd sumo-1.13-Ubuntu_22.04
+mkdir sumo-1.13-Ubuntu_20.04
+cd sumo-1.13-Ubuntu_20.04
 
 mkdir bin
 cp /usr/bin/duarouter bin/
@@ -37,6 +37,21 @@ cp /usr/bin/netgenerate bin/
 cp /usr/bin/od2trips bin/
 cp /usr/bin/polyconvert bin/
 
+# To make it work on Ubuntu 22.04 we also need these libraries
+cp /usr/lib/libarmadillo.so.9 bin/
+cp /usr/lib/x86_64-linux-gnu/libcfitsio.so.8 bin/
+cp /usr/lib/x86_64-linux-gnu/libcrypto.so.1.1  bin/
+cp /usr/lib/x86_64-linux-gnu/libdap.so.25 bin/
+cp /usr/lib/x86_64-linux-gnu/libdapclient.so.6 bin/
+cp /usr/lib/x86_64-linux-gnu/libepsilon.so.1 bin/
+cp /usr/lib/x86_64-linux-gnu/libjson-c.so.4 bin/
+cp /usr/lib/x86_64-linux-gnu/libnetcdf.so.15 bin/
+cp /usr/lib/x86_64-linux-gnu/libpoppler.so.97 bin/
+cp /usr/lib/x86_64-linux-gnu/libproj.so.15 bin/
+cp /usr/lib/x86_64-linux-gnu/libqhull.so.7 bin/
+cp /usr/lib/x86_64-linux-gnu/libwebp.so.6 bin/
+cp /usr/lib/libgdal.so.26 bin/
+
 mkdir tools
 cp -R /usr/share/sumo/tools/traci tools/
 cp -R /usr/share/sumo/tools/sumolib tools/
@@ -51,7 +66,7 @@ cp -R /usr/share/sumo/data/xsd data/
 sudo apt-get autoremove sumo sumo-tools
 
 cd $HOME/software
-tar -cvjSf sumo-1.13-Ubuntu_22.04.tar.bz2 sumo-1.13-Ubuntu_22.04
+tar -cvjSf sumo-1.13-Ubuntu_20.04.tar.bz2 sumo-1.13-Ubuntu_20.04
 ```
 
 # Mac
