@@ -18,11 +18,12 @@ cd $HOME/software
 mkdir sumo-1.13-Ubuntu_22.04
 cd sumo-1.13-Ubuntu_22.04
 
-cp /usr/bin/duarouter .
-cp /usr/bin/netconvert .
-cp /usr/bin/netedit .
-cp /usr/bin/sumo .
-cp /usr/bin/sumo-gui .
+mkdir bin
+cp /usr/bin/duarouter bin/
+cp /usr/bin/netconvert bin/
+cp /usr/bin/netedit bin/
+cp /usr/bin/sumo bin/
+cp /usr/bin/sumo-gui bin/
 
 
 # other dependencies
