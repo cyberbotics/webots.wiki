@@ -51,7 +51,7 @@ cp /usr/lib/x86_64-linux-gnu/libnetcdf.so.15 bin/
 cp /usr/lib/x86_64-linux-gnu/libpoppler.so.97 bin/
 cp /usr/lib/x86_64-linux-gnu/libproj.so.15 bin/
 cp /usr/lib/x86_64-linux-gnu/libqhull.so.7 bin/
-cp /usr/lib/x86_64-linux-gnu//libspatialite.so.7 bin/
+cp /usr/lib/x86_64-linux-gnu/libspatialite.so.7 bin/
 cp /usr/lib/x86_64-linux-gnu/libwebp.so.6 bin/
 cp /usr/lib/libgdal.so.26 bin/
 
