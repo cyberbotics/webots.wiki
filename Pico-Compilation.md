@@ -19,13 +19,6 @@ If you get a compilation error because of `uintptr_t` you may need to add `#incl
   - picopr.c
   - picorsrc.c
 
-### Fix "this" usage
-Pico is using `this` for various function arguments, this is problematic when compiling with g++, you can simply rename them with:
-```
-cd svox/pico/lib
-sed -i -- 's/this/that/g' *.h
-```
-
 ### Fix macOS compilation
 On macOS, the `EXP` function/macro is not working as expected, it should be replaced by the `exp` function from math.h in `picosig.c` and `picosig2.c`:
 
