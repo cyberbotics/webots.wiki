@@ -119,4 +119,4 @@ This can be done by following this procedure:
 - As this is a fork, check if we want to fetch the upstream.
 - Checkout the assimp submodule to the desired version.
 - Follow this instructions https://github.com/cyberbotics/assimpjs/blob/main/README.md#how-to-build-on-windows (step 1 to 3).
-- Copy the generated `assimpjs.js` and `assimpjs.wasm` from the dist folder to `$WEBOTS_HOME/resources/web/wwi/dependencies`.
+- Copy the generated `assimpjs.js` and `assimpjs.wasm` from the `dist` folder to `$WEBOTS_HOME/resources/web/wwi/dependencies`.
