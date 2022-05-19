@@ -24,14 +24,14 @@ You need to edit the `src/Makefile` in order to create a dynamic version of libl
 < MYCFLAGS=
 < MYLDFLAGS=
 ---
-> MYCFLAGS= -mmacosx-version-min=10.7
-> MYLDFLAGS= -mmacosx-version-min=10.7
+> MYCFLAGS= -mmacosx-version-min=11
+> MYLDFLAGS= -mmacosx-version-min=11
 31c31
 < LUA_A=	liblua.a
 ---
 > LUA_A=	liblua.dylib
 60a61
-> 	$(CC) -dynamiclib -o liblua.dylib $^
+> 	$(CC) -dynamiclib -lreadline -o liblua.dylib $^
 63c64,65
 < 	$(CC) -o $@ $(LDFLAGS) $(LUA_O) $(LUA_A) $(LIBS)
 ---
