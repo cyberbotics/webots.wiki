@@ -110,7 +110,7 @@ EOF
 ```
 Then follow the above procedure once more.
 
-#WebotsJS
+# WebotsJS
 
 When upgrading the version of assimp, it is also important to recompile assimpjs.
 
