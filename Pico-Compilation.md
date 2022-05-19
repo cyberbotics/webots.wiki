@@ -12,10 +12,6 @@ git clone https://android.googlesource.com/platform/external/svox
 
 - remove the `register ` keyword from `include/libpico/picodata.h` and `include/libpico/picoknow.h`.
 
-### Fix warning about PCOFFTSG_H_
-
-In `picofftsg.h` there is a typo, `PCOFFTSG_H_`is used instead of `PICOFFTSG_H_`
-
 ### Add include file
 If you get a compilation error because of `uintptr_t` you may need to add `#include <stdint.h>` in:
   - picoapi.c
