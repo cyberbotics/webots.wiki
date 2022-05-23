@@ -45,6 +45,7 @@ Complex systems should be broken down into simpler systems. To design a complex 
 Dependencies are evil:
 - They often rely on source code that suddenly becomes not maintained anymore.
 - They are often overkill: we need only a few features of the dependency, all the rest is bloating us.
+- Web frameworks are painful to maintain, learn, and debug. Most of them can be avoided.
 
 ### #CS40 &rarr; #CS59 Code quality
 
@@ -109,3 +110,66 @@ In headers of files, comments do **not** include:
 - modifications (it is difficult to maintain and it is redundant with the change log)
 - file name (it is redundant with the file name)
 - date (we don' care about it)
+
+#### #CS50 Avoid double initialization
+
+This is bad:
+```C
+  int a = 0;
+  if (c)
+    a = 1;
+```
+And should be replace with:
+```
+  const int a = c ? 1 : 0;
+```
+The benefits are:
+- constness (makes the code easier to understand).
+- compactness (makes the code easier to read).
+- performance (minor in this case).
+
+Sometimes constness cannot be achieved easily, however, double initialization should still be avoided, for example, this is bad:
+```C
+  int a = 0;
+  if (c) {
+    a = 1;
+    call_my_function();
+  }
+```
+And should be replaced with:
+```
+  int a;
+  if (!c)
+    a = 0;
+  else {
+    a = 1;
+    call_my_function();
+  }
+```
+Which is arguably easier to understand and slightly more performant.
+
+#### #CS51 avoid any else statement wherever a return, break or continue statement can be used instead
+
+This is bad:
+```c
+int my_func() {
+  int c;
+  if (a == 0)
+    c = 1;
+  else {
+    my_other_function();
+    c = 2;
+  }
+  return c;
+}
+```
+And should be replaced with:
+```c
+int my_func() {
+  if (a == 0)
+    return 1;
+  my_other_function();
+  return 2;
+}
+```
+Which is more readable and more compact.
