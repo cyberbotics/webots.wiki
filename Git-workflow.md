@@ -259,6 +259,13 @@ Using regularly the `-p` argument when fetching the remote repository allows us 
 git fetch -p
 ```
 
+To cleanup the local tags and synchronize with the remote repo you can type these commands.
+First delete all the local tags and the get the tags back from the remote server.
+``` shell
+git tag -l | xargs git tag -d
+git fetch --tags
+```
+
 #### Create a release tag
 
 ``` shell
