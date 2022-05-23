@@ -114,13 +114,13 @@ In headers of files, comments do **not** include:
 #### #CS50 Avoid double initialization
 
 This is bad:
-```C
+```c
   int a = 0;
   if (c)
     a = 1;
 ```
 And should be replace with:
-```
+```c
   const int a = c ? 1 : 0;
 ```
 The benefits are:
@@ -129,7 +129,7 @@ The benefits are:
 - performance (minor in this case).
 
 Sometimes constness cannot be achieved easily, however, double initialization should still be avoided, for example, this is bad:
-```C
+```c
   int a = 0;
   if (c) {
     a = 1;
@@ -137,7 +137,7 @@ Sometimes constness cannot be achieved easily, however, double initialization sh
   }
 ```
 And should be replaced with:
-```
+```c
   int a;
   if (!c)
     a = 0;
