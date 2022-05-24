@@ -34,3 +34,6 @@ Use [ES6](http://es6-features.org) features in the code. For example:
 #### #CS406 Use ESLint linter (atom package: linter-eslint)
 
 All the errors reported by ESLint based on the https://github.com/cyberbotics/webots/blob/master/.eslintrc.json configuration file should be fixed. Warnings may be accepted.
+
+#### #CS407 Don't exceed 128 character for line of code
+Line size is limited to 128 characters (instead of 80 in w3school).
