@@ -89,7 +89,7 @@ On macOS you will need to add to cmake:
 ### Create the package
 
 ```
-tar -cvjSf assimp.tar.bz2 assimp/include/assimp assimp/build/include/assimp/config.h assimp/build/build/*dylib assimp/build/code/*so
+tar -cvjSf assimp.tar.bz2 assimp/include/assimp assimp/build/include/assimp/config.h assimp/build/code/*dylib assimp/build/code/*so
 ```
 
 ### Troubleshooting
