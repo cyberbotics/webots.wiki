@@ -12,7 +12,7 @@ On Windows, assimp is provided as a MSYS2 pacman package and is automatically in
 ```
 git clone https://github.com/assimp/assimp
 cd assimp
-git checkout v5.0.1
+git checkout v5.2.3
 mkdir build
 cd build
 cmake \
