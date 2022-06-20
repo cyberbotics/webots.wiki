@@ -29,7 +29,11 @@ To install all these packages in addition to the previous ones, launch the scrip
 
 ## Python
 
-This is needed only if you want to run Python robot controllers such as the [SUMO](http://sumo.dlr.de/index.html) interface, or Python-based scripts such as the Webots web service or the [OSM](https://www.openstreetmap.org) importer. You must install the 64-bit version of Python 3.8 and optionally Python 3.7, 3.9 and/or 3.10 from https://www.python.org. We recommend to install Python for all users in `C:\Program Files\Python38` and optionally in `C:\Program Files\Python37`, `C:\Program Files\Python39` and/or `C:\Python310`. Then, you should update your `~/.bash_profile` file by uncommenting the appropriate line(s) to set the `PYTHON37_HOME`, `PYTHON38_HOME`, `PYTHON39_HOME` and/or `PYTHON310_HOME`. Don't forget to reload with `source ~/.bash_profile`.
+This is needed only if you want to run Python robot controllers such as the [SUMO](http://sumo.dlr.de/index.html) interface, or Python-based scripts such as the Webots web service or the [OSM](https://www.openstreetmap.org) importer. You must install the 64-bit version of Python 3.8 and optionally Python 3.7, 3.9 and/or 3.10 from https://www.python.org. We recommend to install Python for all users in `C:\Program Files\Python38` and optionally in `C:\Program Files\Python37`, `C:\Program Files\Python39` and/or `C:\Python310`. Then, you should update your `~/.bash_profile` file by uncommenting the appropriate line(s) to set the `PYTHON37_HOME`, `PYTHON38_HOME`, `PYTHON39_HOME` and/or `PYTHON310_HOME`. Don't forget to reload your `.bash_profile`:
+
+``` shell
+source ~/.bash_profile
+````
 
 Pip is installed in `C:\Program Files\Python38\Scripts` (respectively in `C:\Program Files\Python37\Scripts` and `C:\Python27\Scripts`) and should be used to install Python modules. Updating it is recommended from a MSYS2 console running in Administrator mode:
 
