@@ -104,11 +104,7 @@ $WEBOTS_HOME/docs/guide/images/robots/i_cobra_22/*.wbt.png
 
 ## Add a Change Log Item
 
-An item should be added to the change log file:
-
-```
-[$WEBOTS_HOME/docs/reference/changelog-r2022.md](https://github.com/cyberbotics/webots/blob/master/docs/reference/changelog-r2022.md)
-```
+An item should be added to the change log file: [$WEBOTS_HOME/docs/reference/changelog-r2022.md](https://github.com/cyberbotics/webots/blob/master/docs/reference/changelog-r2022.md).
 
 
 ## Helper Scripts
