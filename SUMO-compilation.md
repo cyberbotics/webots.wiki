@@ -105,7 +105,6 @@ mkdir sumo-1.13.0-mac/tools
 cp -r tools/traci sumo-1.13.0-mac/tools/traci
 cp -r tools/sumolib sumo-1.13.0-mac/tools/sumolib 
 cp tools/randomTrips.py sumo-1.13.0-mac/tools
-cp tools/route2trips.py sumo-1.13.0-mac/tools
 
 # find dependencies
 cd bin
@@ -127,7 +126,7 @@ cp /usr/local/opt/proj/lib/libproj.25.dylib sumo-1.13.0-mac/bin
 cp /usr/local/opt/xerces-c/lib/libxerces-c-3.2.dylib sumo-1.13.0-mac/bin
 chmod u+w sumo-1.13.0-mac/bin/*dylib*
 
-# create deps.py as described bellow
+# create deps.py as described below
 cd sumo-1.13.0-mac/bin
 python deps.py
 
