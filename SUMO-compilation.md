@@ -74,14 +74,14 @@ tar -cvjSf sumo-1.13-Ubuntu_20.04.tar.bz2 sumo-1.13-Ubuntu_20.04
 
 # Mac
 
-Reference: http://sumo.dlr.de/wiki/Installing/MacOS_Build_w_Homebrew
+Reference: https://sumo.dlr.de/docs/Installing/MacOS_Build.html
 
-Download Sumo sources (sumo-src-0.30.0.tar.gz) in $HOME/software/sumo-0.30.0 from: 
+Download Sumo sources (sumo-src-1.13.0.tar.gz) in $HOME/software/sumo-1.13.0 from: 
 
-https://sourceforge.net/projects/sumo/files/sumo/version%200.30.0/
+https://sourceforge.net/projects/sumo/files/sumo/version%201.13.0/
 
 ```
-cd $HOME/software/sumo-0.30.0
+cd $HOME/software/sumo-1.13.0
 
 brew update
 brew install Caskroom/cask/xquartz
@@ -91,50 +91,48 @@ brew install xerces-c
 brew install homebrew/x11/fox
 brew uninstall --ignore-dependencies  python # python is a dependency of gdal, we prefer to use the Python of the system
 
-export CPPFLAGS="$CPPFLAGS -I/opt/X11/include/"
-export LDFLAGS="-L/opt/X11/lib"
-./configure CXX=clang++ --with-xerces=/usr/local --with-proj-gdal=/usr/local
-make -jX
+mkdir build/cmake-build
+cd build/cmake-build
+cmake ../..
+cmake --build . --parallel $(sysctl -n hw.ncpu)
 
-mkdir sumo-0.30-mac
-cp -r bin sumo-0.30-mac/bin
-cp -r data sumo-0.30-mac/data
+mkdir sumo-1.13.0-mac
+cp -r bin sumo-1.13.0-mac/bin
+cp -r data sumo-1.13.0-mac/data
 
-mkdir sumo-0.30-mac/tools
+mkdir sumo-1.13.0-mac/tools
 
-cp -r tools/traci sumo-0.30-mac/tools/traci
-cp -r tools/sumolib sumo-0.30-mac/tools/sumolib 
-cp tools/randomTrips.py sumo-0.30-mac/tools
-cp tools/route2trips.py sumo-0.30-mac/tools
+cp -r tools/traci sumo-1.13.0-mac/tools/traci
+cp -r tools/sumolib sumo-1.13.0-mac/tools/sumolib 
+cp tools/randomTrips.py sumo-1.13.0-mac/tools
+cp tools/route2trips.py sumo-1.13.0-mac/tools
 
-# find dependencies: otool -L duarouter netedit netconvert sumo sumo-gui | grep /usr/local | sed -e 's/ (.*//;s/^\s*//' | sort | uniq
-cp /usr/local/opt/fox/lib/libFOX-1.6.0.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/freetype/lib/libfreetype.6.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/jpeg/lib/libjpeg.9.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/libpng/lib/libpng16.16.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/libtiff/lib/libtiff.5.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/proj/lib/libproj.12.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/xerces-c/lib/libxerces-c-3.1.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/gdal/lib/libgdal.1.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/json-c/lib/libjson-c.2.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/freexl/lib/libfreexl.1.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/geos/lib/libgeos_c.1.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/giflib/lib/libgif.7.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/libgeotiff/lib/libgeotiff.2.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/libspatialite/lib/libspatialite.7.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/sqlite/lib/libsqlite3.0.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/pcre/lib/libpcre.1.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/libxml2/lib/libxml2.2.dylib sumo-0.30-mac/bin
-cp /usr/local/opt/liblwgeom/lib/liblwgeom-2.1.5.dylib sumo-0.30-mac/bin
-cp /usr/local/Cellar/geos/3.6.2/lib/libgeos-3.6.2.dylib sumo-0.30-mac/bin
-chmod u+w sumo-0.30-mac/bin/*dylib*
+# find dependencies
+cd bin
+otool -L duarouter netedit netconvert sumo sumo-gui | grep /usr/local | sed -e 's/ (.*//;s/^\s*//' | sort | uniq
+cd ..
+
+# copy the dependencies returned by the above command:
+cp /usr/local/opt/ffmpeg/lib/libavcodec.59.dylib sumo-1.13.0-mac/bin
+cp /usr/local/opt/ffmpeg/lib/libavdevice.59.dylib sumo-1.13.0-mac/bin
+cp /usr/local/opt/ffmpeg/lib/libavformat.59.dylib sumo-1.13.0-mac/bin
+cp /usr/local/opt/ffmpeg/lib/libavutil.57.dylib sumo-1.13.0-mac/bin
+cp /usr/local/opt/ffmpeg/lib/libswscale.6.dylib sumo-1.13.0-mac/bin
+cp /usr/local/opt/fox/lib/libFOX-1.6.0.dylib sumo-1.13.0-mac/bin
+cp /usr/local/opt/gdal/lib/libgdal.31.dylib sumo-1.13.0-mac/bin
+cp /usr/local/opt/gl2ps/lib/libgl2ps.1.dylib sumo-1.13.0-mac/bin
+cp /usr/local/opt/jpeg/lib/libjpeg.9.dylib sumo-1.13.0-mac/bin
+cp /usr/local/opt/libtiff/lib/libtiff.5.dylib sumo-1.13.0-mac/bin
+cp /usr/local/opt/proj/lib/libproj.25.dylib sumo-1.13.0-mac/bin
+cp /usr/local/opt/xerces-c/lib/libxerces-c-3.2.dylib sumo-1.13.0-mac/bin
+chmod u+w sumo-1.13.0-mac/bin/*dylib*
 
 # create deps.py as described bellow
-cd sumo-0.30-mac/bin
+cd sumo-1.13.0-mac/bin
 python deps.py
 
 cd ../..
-tar -czvf sumo-0.30-mac.tar.gz sumo-0.30-mac
+tar -czvf sumo-1.13.0-mac.tar.gz sumo-1.13.0-mac
 ```
 
 ```python 
@@ -151,25 +149,18 @@ executables = [
 ]
 
 libraries = [
+    "/usr/local/opt/ffmpeg/lib/libavcodec.59.dylib",
+    "/usr/local/opt/ffmpeg/lib/libavdevice.59.dylib",
+    "/usr/local/opt/ffmpeg/lib/libavformat.59.dylib",
+    "/usr/local/opt/ffmpeg/lib/libavutil.57.dylib",
+    "/usr/local/opt/ffmpeg/lib/libswscale.6.dylib",
     "/usr/local/opt/fox/lib/libFOX-1.6.0.dylib",
-    "/usr/local/opt/freetype/lib/libfreetype.6.dylib",
+    "/usr/local/opt/gdal/lib/libgdal.31.dylib",
+    "/usr/local/opt/gl2ps/lib/libgl2ps.1.dylib",
     "/usr/local/opt/jpeg/lib/libjpeg.9.dylib",
-    "/usr/local/opt/libpng/lib/libpng16.16.dylib",
     "/usr/local/opt/libtiff/lib/libtiff.5.dylib",
-    "/usr/local/opt/proj/lib/libproj.12.dylib",
-    "/usr/local/opt/xerces-c/lib/libxerces-c-3.1.dylib",
-    "/usr/local/opt/gdal/lib/libgdal.1.dylib",
-    "/usr/local/opt/json-c/lib/libjson-c.2.dylib",
-    "/usr/local/opt/freexl/lib/libfreexl.1.dylib",
-    "/usr/local/opt/geos/lib/libgeos_c.1.dylib",
-    "/usr/local/opt/giflib/lib/libgif.7.dylib",
-    "/usr/local/opt/libgeotiff/lib/libgeotiff.2.dylib",
-    "/usr/local/opt/libspatialite/lib/libspatialite.7.dylib",
-    "/usr/local/opt/sqlite/lib/libsqlite3.0.dylib",
-    "/usr/local/opt/pcre/lib/libpcre.1.dylib",
-    "/usr/local/opt/libxml2/lib/libxml2.2.dylib",
-    "/usr/local/opt/liblwgeom/lib/liblwgeom-2.1.5.dylib",
-    "/usr/local/Cellar/geos/3.6.2/lib/libgeos-3.6.2.dylib"
+    "/usr/local/opt/proj/lib/libproj.25.dylib",
+    "/usr/local/opt/xerces-c/lib/libxerces-c-3.2.dylib"
 ]
 
 def command(cmd):
