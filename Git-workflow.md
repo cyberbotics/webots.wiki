@@ -112,6 +112,7 @@ while (workingOnWebots) {
 
       if (importantChanges) {
         launch a test suite test manually by adding the "test suite" tag to the PR
+        other test tags are described in the "CI Test Labels" wiki page
       }
 
       -> The developer can mark the PR as ready for review (if the PR was a draft)
