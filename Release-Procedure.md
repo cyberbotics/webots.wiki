@@ -14,12 +14,11 @@
       - Re-assign remaining issues depending on progress.
 1. *[major releases only]* Write a blog post announcing the new release, see this [example](https://cyberbotics.com/doc/blog/Webots-2019-a-release), the newsletter and twitter/Discord/etc. announcement.
 2. Make sure that all the [remaining issues](https://github.com/cyberbotics/webots/issues) corresponding to the release milestone are well sorted according to these rules:
-    - Regressions and other important issues such as crashes should be fixed for the next release.
-    - Depending on the urgency to release, eventually postpone the other issues and create new milestones.
+    1. Regressions and other important issues such as crashes should be fixed for the next release.
+    2. Depending on the urgency to release, eventually postpone the other issues and create new milestones.
 3. Update the doc:
-    1. First update the URL with `./scripts/packaging/update_worlds_and_protos.py <version>`
-    2. Regenerate thumbnails with `docs/generate_thumbnails.py`
-    3. Regenerate objects documentation with `docs/guide/generate_objects_doc.py`
+    1. Regenerate thumbnails with `docs/generate_thumbnails.py`
+    2. Regenerate objects documentation with `docs/guide/generate_objects_doc.py`
 4. *[major releases only]* Update all the worlds using `scripts/packaging/update_all_worlds.py`.
 5. Make sure no released worlds produce unwanted warning by running the `tests/manual_tests/test_worlds_warnings.py` script (may take a long time).
 6. If new robots/simulations are available, eventually improve the guided tour.
