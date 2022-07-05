@@ -22,7 +22,7 @@
 * [3D Modelling & Material Design](/cyberbotics/webots/wiki/3D-Modelling-&-Material-Design:-A-Tutorial)
 * [Release Procedure](/cyberbotics/webots/wiki/Release-Procedure)
 * [How to adapt your world or PROTO to Webots R2022a](/cyberbotics/webots/wiki/How-to-adapt-your-world-or-PROTO-to-Webots-R2022a)
-* [How to adapt your PROTO to Webots R2022b](/cyberbotics/webots/wiki/How-to-adapt-your-world-or-PROTO-to-Webots-R2022b)
+* [How to adapt your world or PROTO to Webots R2022b](/cyberbotics/webots/wiki/How-to-adapt-your-world-or-PROTO-to-Webots-R2022b)
 ***
 #### Debugging Tools
 * [Valgrind](/cyberbotics/webots/wiki/Valgrind)
