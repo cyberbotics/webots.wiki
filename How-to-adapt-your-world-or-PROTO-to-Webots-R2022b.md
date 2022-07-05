@@ -62,4 +62,22 @@ The location (url) for official PROTO can be found in the file: `WEBOTS_HOME/res
 If your world was created before R2022a, generally speaking it should be sufficient for you to load it with Webots R2022b and click the save button. Doing so, the backwards compatibility mechanism will do the declaration for you by assuming you are using the official Webots PROTO and setting the url accordingly.
 
 ## Local PROTO
-If however a PROTO referenced by the world is found locally (i.e., in your `protos` folder), this will be used instead
+
+Since in principle a PROTO can represent any object, the backwards compatibility mechanism will stop at the world. If you created PROTO nodes yourself, you will need add the declarations to these files manually.
+
+## Ephemeral PROTO
+
+Declared PROTO nodes that have no instances in the world will be shown under the Ephemeral EXTERNPROTO panel, which can be opened by clicking the similarly named button:
+
+![button](https://user-images.githubusercontent.com/44834743/177366737-158bd616-4440-41b9-8c17-1f6575907163.png)
+
+Doing so will open the panel:
+
+![ephemeral_externproto](https://user-images.githubusercontent.com/44834743/177366256-c620f2ca-1a17-4362-8dbd-d573fee5c10e.png)
+
+If a PROTO was declared in the world file, the PROTO is not used when the world is loaded, it will show up in this list.
+Only PROTO included in this list can be inserted into the world using a Supervisor. If your controller spawns PROTO nodes, you need to declare them.
+
+
+
+
