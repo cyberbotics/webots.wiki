@@ -3,9 +3,9 @@
 PROTO nodes are a powerful way of describing complex objects or robots.
 From R2022b, all PROTO files used by a world need to be declared using the `EXTERNPROTO` keyword. Similarly, every PROTO inserted during the execution of the simulation by a supervisor needs to be declared an `Ephemeral EXTERNPROTO` prior to import it.
 
-# How are EXTERNPROTO declared
+# How are EXTERNPROTO (and Ephemeral EXTERNPROTO) declared
 
-Under the hood, `EXTERNPROTO` and `Ephemeral EXTERNPROTO` are treated in the same manner, the distinction is only useful for the user. When opening a world in R2022b, declared PROTO will look like:
+When opening a world in R2022b, declared PROTO will look like:
 
 ```
 #VRML_SIM R2022b utf8
@@ -56,18 +56,13 @@ EXTERNPROTO "/home/user/Documents/my_project/protos/TexturedBackground.proto"
 EXTERNPROTO "../protos/TexturedBackground.proto"
 ```
 The location (url) for official PROTO can be found in the file: `WEBOTS_HOME/resources/proto-list.xml`
+When inserting PROTO nodes using the **add-node** button, a declaration is added automatically.
 
-# Preparing your world for R2022b
+### Ephemeral EXTERNPROTO declaration
 
-If your world was created before R2022a, generally speaking it should be sufficient for you to load it with Webots R2022b and click the save button. Doing so, the backwards compatibility mechanism will do the declaration for you by assuming you are using the official Webots PROTO and setting the url accordingly.
+Under the hood, `EXTERNPROTO` and `Ephemeral EXTERNPROTO` are treated in the same manner so the information provided above is valid for ephemeral EXTERNPROTO as well. What distinguishes the two is that, as the name implies, PROTO nodes that are ephemeral may not be present when the world is loaded but instead may appear later on during the execution of the simulation, typically when spawned by a supervisor.
 
-## Local PROTO
-
-Since in principle a PROTO can represent any object, the backwards compatibility mechanism will stop at the world. If you created PROTO nodes yourself, you will need add the declarations to these files manually.
-
-## Ephemeral PROTO
-
-Declared PROTO nodes that have no instances in the world will be shown under the Ephemeral EXTERNPROTO panel, which can be opened by clicking the similarly named button:
+Therefore, declared PROTO nodes that have no instances in the world at load-time will be shown under the Ephemeral EXTERNPROTO panel, which can be opened by clicking the similarly named button:
 
 ![button](https://user-images.githubusercontent.com/44834743/177366737-158bd616-4440-41b9-8c17-1f6575907163.png)
 
@@ -75,8 +70,18 @@ Doing so will open the panel:
 
 ![ephemeral_externproto](https://user-images.githubusercontent.com/44834743/177366256-c620f2ca-1a17-4362-8dbd-d573fee5c10e.png)
 
-If a PROTO was declared in the world file, the PROTO is not used when the world is loaded, it will show up in this list.
-Only PROTO included in this list can be inserted into the world using a Supervisor. If your controller spawns PROTO nodes, you need to declare them.
+Only PROTO included in this list can be inserted into the world using a Supervisor. Therefore if your controller spawns PROTO nodes, you need to declare them prior to doing so.
+
+# Preparing your world for R2022b
+
+If your world was created before R2022a, generally speaking it should be sufficient for you to load it with Webots R2022b and click the save button. Doing so, the backwards compatibility mechanism will add the declaration for you by assuming you are using the official Webots PROTO nodes and therefore setting the url accordingly.
+
+## Local PROTO
+
+Unfortunately, PROTO files aren't (and cannot) be altered dynamically by webots since due to the fact that PROTO can be procedurally defined, a PROTO file may in principle represent anything.
+For these reason, the backwards compatibility mechanism will stop at the world and will not apply to locally defined PROTO. If the world uses a PROTO that you created yourself, the backwards compatibility mechanism will do the necessary change in the world file, but **will not** modify the PROTO itself. So if your PROTO depends on other PROTO, they need to declared manually
+
+
 
 
 
