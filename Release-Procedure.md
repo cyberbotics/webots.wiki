@@ -93,7 +93,10 @@ gpg --clearsign --output  InRelease Release
 
 1. Switch the Github tag from `draft` to `release`.
 2. Close the corresponding Github milestone.
-3. Announce the release on Twitter/Discord/LinkedIn/HackerNews/Reddit/Email
+3. Announce the release on:
+   - Twitter
+   - Discord
+   - LinkedIn
 4. Announce the release privately to the users waiting for it.
 5. Update Wikipedia (at least the release): https://en.wikipedia.org/wiki/Webots
 6. Update the version on the `webots` repo.
@@ -112,6 +115,11 @@ gpg --clearsign --output  InRelease Release
 
 *[major releases only]*:
 
-10. Announce the release on the robotics-worldwide and euron-dist mailing lists.
-11. Announce the release on the blog.
-12. Announce the release on the newsletter.
+10. Announce the release on:
+   - robotics-worldwide mailing list.
+   - euron-dist mailing list.
+   - ROS discourse.
+   - Reddit.
+   - HackerNews.
+   - cyberbotics blog.
+   - cyberbotics newsletter.
