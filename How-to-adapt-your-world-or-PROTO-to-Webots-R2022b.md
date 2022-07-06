@@ -15,7 +15,7 @@ The entirety of these assets is also provided as a zip (`assets-R2022b.zip`) fil
 
 If your world was created before R2022a, generally speaking it should be sufficient for you to load it with Webots R2022b and click the save button. Doing so, the backwards compatibility mechanism will add the declaration for you by assuming you are using the official Webots PROTO nodes and therefore setting the url accordingly. If however your world uses locally defined PROTO, the process may fail. For this reason, a script is provided.
 
-1. Download the script: 
+1. Download the script: https://github.com/cyberbotics/webots/blob/master/scripts/converter/declare_externproto.py
 2. Place it at the root level of your project (the same directory that contains the `protos`, `worlds` and `controllers` folders)
 3. Run the script by providing the location of your webots installation as argument.
 4. Load the world using Webots
