@@ -11,6 +11,18 @@ PROTO, texture, mesh and sound assets are downloaded when needed during the load
 
 The entirety of these assets is also provided as a zip (`assets-R2022b.zip`) file, which can be downloaded and extracted following the procedure described [here](https://www.cyberbotics.com/doc/guide/installation-procedure?version=develop#asset-cache-download).
 
+# Preparing your world for R2022b
+
+If your world was created before R2022a, generally speaking it should be sufficient for you to load it with Webots R2022b and click the save button. Doing so, the backwards compatibility mechanism will add the declaration for you by assuming you are using the official Webots PROTO nodes and therefore setting the url accordingly. If however your world uses locally defined PROTO, the process may fail. For this reason, a script is provided.
+
+1. Download the script: 
+2. Place it at the root level of your project (the same directory that contains the `protos`, `worlds` and `controllers` folders)
+3. Run the script by providing the location of your webots installation as argument.
+4. Load the world using Webots
+
+Note that the script only declares instantiated PROTO. If your controller spawns additional PROTO nodes using a supervisor, you need to declared the corresponding `Ephemeral EXTERNPROTO` accordingly.
+
+If you wish to know more about what the script does, or if you wish to do the process manually, you can read the following sections.
 
 # How are EXTERNPROTO (and Ephemeral EXTERNPROTO) declared
 
@@ -84,13 +96,3 @@ Doing so will open the panel:
 
 Only PROTO included in this list can be inserted into the world using a Supervisor. Therefore if your controller spawns PROTO nodes, you need to declare them prior to doing so.
 
-# Preparing your world for R2022b
-
-If your world was created before R2022a, generally speaking it should be sufficient for you to load it with Webots R2022b and click the save button. Doing so, the backwards compatibility mechanism will add the declaration for you by assuming you are using the official Webots PROTO nodes and therefore setting the url accordingly. If however your world uses locally defined PROTO, the process may fail. For this reason, a script is provided.
-
-1. Download the script: 
-2. Place it at the root level of your project (the same directory that contains the `protos`, `worlds` and `controllers` folders)
-3. Run the script by providing the location of your webots installation as argument.
-4. Load the world using Webots
-
-Note that the script only declares instantiated PROTO. If your controller spawns additional PROTO nodes using a supervisor, you need to declared the corresponding `Ephemeral EXTERNPROTO` accordingly.
