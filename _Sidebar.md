@@ -9,6 +9,7 @@
 ***
 #### Development Guidelines
 * [Git workflow](/cyberbotics/webots/wiki/Git-workflow/)
+* [CI Test Labels](/cyberbotics/webots/wiki/CI-Test-Labels/)
 * [Coding Style](/cyberbotics/webots/wiki/Coding-Style/)
   * [Python](/cyberbotics/webots/wiki/Python-Coding-Style/)
   * [C](/cyberbotics/webots/wiki/C-Coding-Style/)
