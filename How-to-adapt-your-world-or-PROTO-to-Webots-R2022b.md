@@ -87,12 +87,12 @@ Note that declaring a node as `IMPORTABLE EXTERNPROTO` automatically implies tha
 The list of PROTO nodes that can be spawned using a Supervisor is shown in the `IMPORTABLE EXTERNPROTO` panel, which can be opened by clicking the similarly named button:
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/44834743/179791381-8a9a5c4f-32a4-4e6c-adba-0783b113cafd.png">
+  <img src="">
 </p>
 
 Doing so will open the panel:
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/44834743/179791113-7f0f1e78-8480-4d88-98fe-61b196038192.png">
+  <img src="">
 </p>
 
 Which will allow you to add or remove entries.
