@@ -3,28 +3,28 @@
 PROTO nodes are a powerful way of describing complex objects or robots. PROTO files however evolve, bugs are fixed, and given that there is no inherent way of defining a specific version of a PROTO to be used when loading a world, older simulations no longer behave the same way due to these changes.
 Moreover, with the addition of JavaScript as a template language for procedural PROTO nodes, having PROTO files as external assets that can be downloaded on the fly opens up, for example, the possibility of rendering a PROTO directly from the web.
 
-For these reasons, from R2022b, all PROTO files used by a world need to be declared using the `EXTERNPROTO` keyword. Similarly, every PROTO inserted during the execution of the simulation by a supervisor needs to be declared an `Ephemeral EXTERNPROTO` prior to import it.
+For these reasons, from R2022b, all PROTO files used by a world need to be declared using the `EXTERNPROTO` keyword. Similarly, every PROTO inserted during the execution of the simulation by a supervisor needs to be declared an `IMPORTABLE EXTERNPROTO` prior to import it.
 
 # Offline assets
 
-PROTO, texture, mesh and sound assets are downloaded when needed during the loading of the world. These files are subsequently cached and the local version will be used in subsequent loads.
+PROTO, texture, mesh and sound assets are downloaded on-the-fly when needed during the loading of a world. Subsequent loads of the same world, or other worlds that rely in the same assets, does not require them to be downloaded again and they are instead loaded from the cache.
 
-The entirety of these assets is also provided as a zip (`assets-R2022b.zip`) file, which can be downloaded and extracted following the procedure described [here](https://www.cyberbotics.com/doc/guide/installation-procedure?version=develop#asset-cache-download).
+With R2022b, the entirety of these assets is also provided as a zip (`assets-R2022b.zip`) file, which can be downloaded and extracted following the procedure described [here](https://www.cyberbotics.com/doc/guide/installation-procedure?version=develop#asset-cache-download).
 
 # Preparing your world for R2022b
 
-If your world was created before R2022a, generally speaking it should be sufficient for you to load it with Webots R2022b and click the save button. Doing so, the backwards compatibility mechanism will add the declaration for you by assuming you are using the official Webots PROTO nodes and therefore setting the url accordingly. If however your world uses locally defined PROTO, the process may fail. For this reason, a script is provided.
+If your world was created before R2022a, generally speaking it should be sufficient for you to load it with Webots R2022b. When saving the world, the missing declarations will be added to the world file. However, if the world uses locally defined PROTO, then you will need to do the necessary adaptations yourself. For this purpose, a script is provided. To convert your world, follow this procedure:
 
 1. Download the script: [declare_externproto.py](https://raw.githubusercontent.com/cyberbotics/webots/master/scripts/converter/declare_externproto.py)
 2. Place it at the root level of your project (the same directory that contains the `protos`, `worlds` and `controllers` folders)
-3. Run the script by providing the location of your webots installation as argument.
-4. Load the world using Webots
+3. Run the script by providing the location of your webots installation as argument. For example, on Linux this is: `python3 declare_externprtoo.py /usr/local/webots`
+4. If all goes well, when loading the world, no warnings or errors should be present.
 
-Note that the script only declares instantiated PROTO. If your controller spawns additional PROTO nodes using a supervisor, you need to declared the corresponding `Ephemeral EXTERNPROTO` accordingly.
+Note that the script only declares PROTO that are used when the world is loaded. If your controller spawns additional PROTO nodes using a supervisor, you need to declare them as `IMPORTABLE EXTERNPROTO` using the similarly named panel available in the interface.
 
 If you wish to know more about what the script does, or if you wish to do the process manually, you can read the following sections.
 
-# How are EXTERNPROTO (and Ephemeral EXTERNPROTO) declared
+# How are EXTERNPROTO (and IMPORTABLE EXTERNPROTO) declared
 
 When opening a world file using a text editor, declared PROTO will look like:
 
@@ -79,20 +79,23 @@ EXTERNPROTO "../protos/TexturedBackground.proto"
 The location (url) for official PROTO can be found in the file: `WEBOTS_HOME/resources/proto-list.xml`
 When inserting PROTO nodes using the **add-node** button, a declaration is added automatically.
 
-### Ephemeral EXTERNPROTO declaration
+### IMPORTABLE EXTERNPROTO declaration
 
-Under the hood, `EXTERNPROTO` and `Ephemeral EXTERNPROTO` are treated in the same manner so the information provided above is valid for ephemeral EXTERNPROTO as well. What distinguishes the two is that, as the name implies, PROTO nodes that are ephemeral don't exist when the world is loaded but instead may appear later on during the execution of the simulation, typically when spawned by a supervisor.
+PROTO nodes that are spawned by a supervisor and therefore may appear later in the execution need to be declared in the world file in the same manner, using however the key word `IMPORTABLE EXTERNPROTO` rather than just `EXTERNPROTO`.
+Note that declaring a node as `IMPORTABLE EXTERNPROTO` automatically implies that the node is also a simple `EXTERNPROTO`. In other words, only one declaration suffices.
 
-Therefore, declared PROTO nodes that have no instances in the world at load-time will be shown under the Ephemeral EXTERNPROTO panel, which can be opened by clicking the similarly named button:
+The list of PROTO nodes that can be spawned using a Supervisor is shown in the `IMPORTABLE EXTERNPROTO` panel, which can be opened by clicking the similarly named button:
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/44834743/177366737-158bd616-4440-41b9-8c17-1f6575907163.png">
+  <img src="https://user-images.githubusercontent.com/44834743/179791381-8a9a5c4f-32a4-4e6c-adba-0783b113cafd.png">
 </p>
 
 Doing so will open the panel:
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/44834743/177366256-c620f2ca-1a17-4362-8dbd-d573fee5c10e.png">
+  <img src="https://user-images.githubusercontent.com/44834743/179791113-7f0f1e78-8480-4d88-98fe-61b196038192.png">
 </p>
 
-Only PROTO included in this list can be inserted into the world using a Supervisor. Therefore if your controller spawns PROTO nodes, you need to declare them prior to doing so.
+Which will allow you to add or remove entries.
+
+
 
