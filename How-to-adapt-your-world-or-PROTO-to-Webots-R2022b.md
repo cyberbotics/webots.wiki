@@ -32,6 +32,7 @@ When opening a world file using a text editor, declared PROTO will look like:
 #VRML_SIM R2022b utf8
 
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2022b/projects/objects/backgrounds/protos/TexturedBackground.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2022b/projects/objects/floors/protos/RectangleArena.proto"
 
 WorldInfo {
   basicTimeStep 16
@@ -42,7 +43,7 @@ TexturedBackground {
 }
 ```
 
-In this case, the PROTO **TexturedBackground** will be retrieved from the corresponding url. Similarly, a PROTO may reference another PROTO, in this case a declaration is also necessary:
+In this case, the PROTO **TexturedBackground** will be retrieved from the corresponding url, whereas although **RectangleArena** is not present in the world when loading it, it may appear during the execution. Similarly, a PROTO may reference another PROTO, in this case a declaration is also necessary:
 
 ```
 #VRML_SIM R2022b utf8
