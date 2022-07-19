@@ -43,7 +43,9 @@ Pip is installed in `C:\Program Files\Python38\Scripts` (respectively in `C:\Pro
 python -m pip install --upgrade pip
 ```
 
-**Note**: Alternatively, if you are on the develop branch and don't intend to build a Webots distribution package, you may use Python from MSYS2. This will save you from installing Python manually. To proceed, simply define the `MINGWPYTHON` environment variable in your `~/.bash_profile`, so that this version of Python will be used to compile the python wrappers and libraries for your robot controllers. See #4909 for details.
+###Note###
+
+Alternatively, if you are on the develop branch and don't intend to build a Webots distribution package, you may use Python from MSYS2. This will save you from installing Python manually. To proceed, simply define the `MINGWPYTHON` environment variable in your `~/.bash_profile`, so that this version of Python will be used to compile the python wrappers and libraries for your robot controllers. See [#4909](https://github.com/cyberbotics/webots/pull/4909) for details.
 
 ## Webots web service
 
