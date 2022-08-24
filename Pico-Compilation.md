@@ -1,4 +1,4 @@
-This page explains how to recompile the [Pico TTS](https://en.wikipedia.org/wiki/SVOX) dependency on every platforms.
+This page explains how to recompile [Pico TTS](https://en.wikipedia.org/wiki/SVOX) on every platforms.
 [Pico TTS](https://en.wikipedia.org/wiki/SVOX) is used internally in Webots to perform cross-platform text-to-speech.
 
 ## Clone the repository:
