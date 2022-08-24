@@ -8,10 +8,6 @@ git clone https://github.com/cyberbotics/picotts
 
 ## Apply fixes
 
-### Fix the C++17 compliance
-
-- remove the `register ` keyword from `include/libpico/picodata.h` and `include/libpico/picoknow.h`.
-
 ### Add include file
 If you get a compilation error because of `uintptr_t` you may need to add `#include <stdint.h>` in:
   - picoapi.c
