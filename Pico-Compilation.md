@@ -3,7 +3,7 @@ This page explains how to recompile [Pico TTS](https://en.wikipedia.org/wiki/SVO
 
 ## Clone the repository:
 ```
-git clone https://android.googlesource.com/platform/external/svox
+git clone https://github.com/cyberbotics/picotts
 ```
 
 ## Apply fixes
