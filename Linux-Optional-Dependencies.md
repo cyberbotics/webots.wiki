@@ -16,7 +16,7 @@ Install the following for Python 3:
 ```
 sudo apt install python3-pip
 sudo -H pip3 install --upgrade pip
-sudo -H pip3 install websocket-client tornado nvidia-ml-py3 psutil requests distro
+sudo -H pip3 install tornado psutil requests distro pynvml
 ```
 
 Install *subversion* (used by `simulation_server.py` to checkout GitHub repositories):
