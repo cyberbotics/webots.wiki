@@ -9,8 +9,8 @@ brew install python@3.7 python@3.8 python@3.9 python@3.10
 
 ### Java
 
-To use the JAVA API you will need to install the `Java SE Development Kit 16.0.2` for `Mac OS X` from:
-https://www.oracle.com/java/technologies/javase-jdk16-downloads.html
+To use the JAVA API you will need to install the `Java SE Development Kit 17` for `Mac OS X` from:
+https://www.oracle.com/java/technologies/downloads/#jdk17-mac
 
 ### Requirements to create the Webots `.dmg` package
 
