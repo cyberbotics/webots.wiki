@@ -17,6 +17,7 @@ https://www.oracle.com/java/technologies/javase-jdk16-downloads.html
 [`appdmg`](https://github.com/LinusU/node-appdmg) is required to create the Webots `.dmg` package:
 
 ```
+brew install node
 npm install -g appdmg
 ```
 
