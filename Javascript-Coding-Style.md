@@ -37,3 +37,32 @@ All the errors reported by ESLint based on the https://github.com/cyberbotics/we
 
 #### #CS407 Don't exceed 128 character for line of code
 Line size is limited to 128 characters (instead of 80 in w3school).
+
+#### #CS408 Private fields
+The `#` prefix should be used to declare private fields or methods:
+```
+class ClassWithPrivate {
+  #privateField;
+  #privateFieldWithInitializer = 42;
+  constructor(value) {
+   this.#privateField = value;
+  }
+
+  #privateMethod() {
+    // …
+  }
+
+  static #privateStaticField;
+  static #privateStaticFieldWithInitializer = 42;
+
+  static #privateStaticMethod() {
+    // …
+  }
+}
+```
+**Note**: such values are not inherited by child classes.
+
+#### #CS409 Protected fields
+Protected attributes and methods should be prefixed with a `_`.
+
+**Note**: This is only informative and not actually enforced by JavaScript.
