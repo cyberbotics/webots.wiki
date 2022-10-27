@@ -37,7 +37,7 @@ git submodule update
 
 ## Setup your Bash Profile
 
-Check the content of `src/install_scripts/bash_profile.mac` and append it at the end of your `~/.bash_profile`:
+Check the content of `scripts/install/bash_profile.mac` and append it at the end of your `~/.bash_profile`:
 
 ```shell
 cat scripts/install/bash_profile.mac >> ~/.bash_profile
