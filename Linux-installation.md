@@ -58,13 +58,15 @@ If needed, follow these [instructions](/cyberbotics/webots/wiki/Linux-Optional-D
 
 ## Build Webots
 
-Compile Webots and automatically download the required resources in the `dependencies` folder:
+Compile Webots from the root directory:
 
 `make -jX`
 
 *Note:* `X` represents the number of threads for a speedy multi-threaded compilation. For example, type `make -j12` on a CPU with four cores and hyper-threading.
 
 `make help` displays additional targets for debugging, profiling, cleaning, etc.
+
+The `make` instruction automatically downloads the required resources in the `dependencies` folder
 
 Once compiled, type `./webots` to launch it.
 
