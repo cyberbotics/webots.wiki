@@ -34,7 +34,7 @@
 
 ## Create the package
 
-Merge the release branch with master branch.
+Merge the develop branch into master branch.
 Then, create a tag with the last commit on the Webots repository. Example:
 ```
 cd ~/develop/webots
