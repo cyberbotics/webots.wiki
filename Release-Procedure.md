@@ -27,7 +27,7 @@
     3. Create and merge a PR:
         - to regenerate the automatically generated files (doc and translation files). Type `make clean` and `make update` in the `resources/translations` folder.
         - to update the release date in the change log
-        - [optional]: run scripts/new_version/new_version_file_headers.sh to make sure that all the WBT, WBO, and PROTO headers are up-to-date with the current version
+        - [optional]: run `scripts/new_version/new_version_file_headers.sh` to make sure that all the WBT, WBO, and PROTO headers are up-to-date with the current version
         - [optional]: upload the `webots/resources/web/wwi` files to https://cyberbotics.com/wwi/R2021a/ (replace R2021a with the actual release).
     4. Create the package (cf. section below) and share it with testers.
     5. Perform the QA test preferably on a clean computer.
