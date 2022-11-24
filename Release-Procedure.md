@@ -22,9 +22,9 @@
     3. Update changelog files for the release if necessary (e.g. merge previous and current year, etc.).
 4. *[major releases only]* Update all the worlds and check for unwanted warnings by running the `tests/test_worlds.py` script (may take a long time).
 5. If new robots/simulations are available, eventually improve the guided tour.
-6. Perform tests (first iterations can be done on the last nightly of develop) 
+6. Perform tests (first iterations can be done on the last nightly of develop): 
    
-   **while (issues are reported):**
+   **While (issues are reported):**
     1. Fix every [remaining issues](https://github.com/cyberbotics/webots/issues) having the corresponding milestone (eventually postpone the resolution of minor and the non-regressions issues)
     2. Sort ChangeLog entries in order of importance.
     3. Create the package and share it with testers.
