@@ -37,7 +37,7 @@
 Merge the develop branch into master branch.
 Then, create a tag with the last commit on the Webots repository. Example:
 ```
-cd ~/develop/webots
+cd ~/webots
 git checkout master
 git pull origin master
 git tag -a R2021a -m "Webots R2021a"
