@@ -59,10 +59,11 @@ When there is no more issues to fix and the current pre-release is ready to be d
 2. Open a PR to:
     - Regenerate the automatically generated files (doc and translation files). Type `make clean` and `make update` in the `resources/translations` folder.
     - Update the release date in the change log and the blog post.
-3. Upload the `webots/resources/web/wwi` files to https://cyberbotics.com/wwi/R2021a/ (replace R2021a with the actual release).
-4. Update Cyberbotics's web site: `webots_current_version.txt`
-5. Publish the snap package on the release channel on [snapcraft.io](https://snapcraft.io) following [these instructions](https://github.com/cyberbotics/webots-snap/wiki#package-publication).
-6. Update the `debian` repository on [cyberbotics.com/debian](https://cyberbotics.com/debian) from a Linux machine, check [Cyberbotics passwords](https://github.com/cyberbotics/cyberbotics/blob/master/wiki/Passwords.md) for the GPG passphrase, do not upload the big `.deb` file to [cyberbotics.com/debian/binary-amd64](https://cyberbotics.com/debian/binary-amd64)
+3. Merge master in released.
+4. Upload the `webots/resources/web/wwi` files to https://cyberbotics.com/wwi/R2021a/ (replace R2021a with the actual release).
+5. Update Cyberbotics's web site: `webots_current_version.txt`
+6. Publish the snap package on the release channel on [snapcraft.io](https://snapcraft.io) following [these instructions](https://github.com/cyberbotics/webots-snap/wiki#package-publication).
+7. Update the `debian` repository on [cyberbotics.com/debian](https://cyberbotics.com/debian) from a Linux machine, check [Cyberbotics passwords](https://github.com/cyberbotics/cyberbotics/blob/master/wiki/Passwords.md) for the GPG passphrase, do not upload the big `.deb` file to [cyberbotics.com/debian/binary-amd64](https://cyberbotics.com/debian/binary-amd64)
 ```
 mkdir debian
 cd debian
