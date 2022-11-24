@@ -19,51 +19,50 @@
 3. Update the doc:
     1. Regenerate thumbnails with `docs/generate_thumbnails.py`
     2. Regenerate objects documentation with `docs/guide/generate_objects_doc.py`
+    3. Update changelog files for the release if necessary (e.g. merge previous and current year, etc.).
 4. *[major releases only]* Update all the worlds and check for unwanted warnings by running the `tests/test_worlds.py` script (may take a long time).
 5. If new robots/simulations are available, eventually improve the guided tour.
-6. **while (issues are reported)**
+6. Perform tests (first iterations can be done on the last nightly of develop) 
+   
+   **while (issues are reported):**
     1. Fix every [remaining issues](https://github.com/cyberbotics/webots/issues) having the corresponding milestone (eventually postpone the resolution of minor and the non-regressions issues)
     2. Sort ChangeLog entries in order of importance.
-    3. Create and merge a PR:
-        - to regenerate the automatically generated files (doc and translation files). Type `make clean` and `make update` in the `resources/translations` folder.
-    4. Create the package (cf. section below) and share it with testers.
-    5. Perform the QA test preferably on a clean computer.
+    3. Create the package and share it with testers.
+        Merge the develop branch into master branch.
+        Then, create a tag with the last commit on the Webots repository. Example:
+        ```
+        cd ~/webots
+        git checkout master
+        git pull origin master
+        git tag -a R2021a -m "Webots R2021a"
+        git push origin R2021a
+        ```
 
-## Create the package
+        GitHub Actions will then create the packages and upload them to a new release.
+        Alternatively, you can create the package yourself:
 
-Merge the develop branch into master branch.
-Then, create a tag with the last commit on the Webots repository. Example:
-```
-cd ~/webots
-git checkout master
-git pull origin master
-git tag -a R2021a -m "Webots R2021a"
-git push origin R2021a
-```
+        ```
+        cd ~/webots
+        make clean
+        make distrib -jX
+        # the package is generated into `~/distribution/`.
+        ```
 
-GitHub Actions will then create the packages and upload them to a new release.
-Alternatively, you can create the package yourself:
+        The tag should be created on the [webots-snap](https://github.com/cyberbotics/webots-snap) and [webots-docker](https://github.com/cyberbotics/webots-docker) repositories too, this will create the corresponding packages.
 
-```
-cd ~/webots
-make clean
-make distrib -jX
-# the package is generated into `~/distribution/`.
-```
-
-### Snap and Docker Releases
-
-The tag should be created on the [webots-snap](https://github.com/cyberbotics/webots-snap) and [webots-docker](https://github.com/cyberbotics/webots-docker) repositories too, this will create the corresponding packages.
+    4. Perform the QA test preferably on a clean computer.
 
 # Release tasks
+When there is no more issues to fix and the current pre-release is ready to be deployed.
 
-1. Upload all the installer files to a GitHub release (if not done by GitHub Actions).
-2. Run `scripts/new_version/new_version_file_headers.sh` to make sure that all the WBT, WBO, and PROTO headers are up-to-date with the current version.
+1. Run `scripts/new_version/new_version_file_headers.sh` to make sure that all the WBT, WBO, and PROTO headers are up-to-date with the current version.
+2. Open a PR to:
+    - Regenerate the automatically generated files (doc and translation files). Type `make clean` and `make update` in the `resources/translations` folder.
+    - Update the release date in the change log and the blog post.
 3. Upload the `webots/resources/web/wwi` files to https://cyberbotics.com/wwi/R2021a/ (replace R2021a with the actual release).
-4. Update the release date in the change log and the blog post.
-5. Update Cyberbotics's web site: `webots_current_version.txt`
-6. Publish the snap package on the release channel on [snapcraft.io](https://snapcraft.io) following [these instructions](https://github.com/cyberbotics/webots-snap/wiki#package-publication).
-7. Update the `debian` repository on [cyberbotics.com/debian](https://cyberbotics.com/debian) from a Linux machine, check [Cyberbotics passwords](https://github.com/cyberbotics/cyberbotics/blob/master/wiki/Passwords.md) for the GPG passphrase, do not upload the big `.deb` file to [cyberbotics.com/debian/binary-amd64](https://cyberbotics.com/debian/binary-amd64)
+4. Update Cyberbotics's web site: `webots_current_version.txt`
+5. Publish the snap package on the release channel on [snapcraft.io](https://snapcraft.io) following [these instructions](https://github.com/cyberbotics/webots-snap/wiki#package-publication).
+6. Update the `debian` repository on [cyberbotics.com/debian](https://cyberbotics.com/debian) from a Linux machine, check [Cyberbotics passwords](https://github.com/cyberbotics/cyberbotics/blob/master/wiki/Passwords.md) for the GPG passphrase, do not upload the big `.deb` file to [cyberbotics.com/debian/binary-amd64](https://cyberbotics.com/debian/binary-amd64)
 ```
 mkdir debian
 cd debian
