@@ -26,9 +26,6 @@
     2. Sort ChangeLog entries in order of importance.
     3. Create and merge a PR:
         - to regenerate the automatically generated files (doc and translation files). Type `make clean` and `make update` in the `resources/translations` folder.
-        - to update the release date in the change log
-        - [optional]: run `scripts/new_version/new_version_file_headers.sh` to make sure that all the WBT, WBO, and PROTO headers are up-to-date with the current version
-        - [optional]: upload the `webots/resources/web/wwi` files to https://cyberbotics.com/wwi/R2021a/ (replace R2021a with the actual release).
     4. Create the package (cf. section below) and share it with testers.
     5. Perform the QA test preferably on a clean computer.
 
@@ -61,9 +58,12 @@ The tag should be created on the [webots-snap](https://github.com/cyberbotics/we
 # Release tasks
 
 1. Upload all the installer files to a GitHub release (if not done by GitHub Actions).
-2. Update Cyberbotics's web site: `webots_current_version.txt`
-3. Publish the snap package on the release channel on [snapcraft.io](https://snapcraft.io) following [these instructions](https://github.com/cyberbotics/webots-snap/wiki#package-publication).
-4. Update the `debian` repository on [cyberbotics.com/debian](https://cyberbotics.com/debian) from a Linux machine, check [Cyberbotics passwords](https://github.com/cyberbotics/cyberbotics/blob/master/wiki/Passwords.md) for the GPG passphrase, do not upload the big `.deb` file to [cyberbotics.com/debian/binary-amd64](https://cyberbotics.com/debian/binary-amd64)
+2. Run `scripts/new_version/new_version_file_headers.sh` to make sure that all the WBT, WBO, and PROTO headers are up-to-date with the current version.
+3. Upload the `webots/resources/web/wwi` files to https://cyberbotics.com/wwi/R2021a/ (replace R2021a with the actual release).
+4. Update the release date in the change log and the blog post.
+5. Update Cyberbotics's web site: `webots_current_version.txt`
+6. Publish the snap package on the release channel on [snapcraft.io](https://snapcraft.io) following [these instructions](https://github.com/cyberbotics/webots-snap/wiki#package-publication).
+7. Update the `debian` repository on [cyberbotics.com/debian](https://cyberbotics.com/debian) from a Linux machine, check [Cyberbotics passwords](https://github.com/cyberbotics/cyberbotics/blob/master/wiki/Passwords.md) for the GPG passphrase, do not upload the big `.deb` file to [cyberbotics.com/debian/binary-amd64](https://cyberbotics.com/debian/binary-amd64)
 ```
 mkdir debian
 cd debian
