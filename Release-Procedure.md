@@ -12,7 +12,7 @@
       - Check the progress of everyone.
       - Report overall release status to the whole team.
       - Re-assign remaining issues depending on progress.
-1. *[major releases only]* Write a blog post announcing the new release, see this [example](https://cyberbotics.com/doc/blog/Webots-2019-a-release), the newsletter and twitter/Discord/etc. announcement.
+1. *[major releases only]* Write a blog post announcing the new release, see this [example](https://cyberbotics.com/doc/blog/Webots-2019-a-release), the newsletter and twitter/Discord/etc. announcement. The blogpost can be merged without the release date. Its update takes place once the release is ready (see [Release tasks](#release-tasks)).
 2. Make sure that all the [remaining issues](https://github.com/cyberbotics/webots/issues) corresponding to the release milestone are well sorted according to these rules:
     1. Regressions and other important issues such as crashes should be fixed for the next release.
     2. Depending on the urgency to release, eventually postpone the other issues and create new milestones.
