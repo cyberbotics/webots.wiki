@@ -55,7 +55,7 @@
 # Release tasks
 When there is no more issues to fix and the current pre-release is ready to be deployed.
 
-1. Run `scripts/new_version/new_version_file_headers.sh` to make sure that all the WBT, WBO, and PROTO headers are up-to-date with the current version.
+1. Run `scripts/new_version/new_version_file_headers.sh` to make sure that all the WBT and PROTO headers are up-to-date with the current version.
 2. Open a PR to:
     - Regenerate the automatically generated files (doc and translation files). Type `make clean` and `make update` in the `resources/translations` folder.
     - Update the release date in the change log and the blog post.
