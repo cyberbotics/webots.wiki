@@ -99,7 +99,8 @@ gpg --clearsign --output  InRelease Release
 5. Update Wikipedia (at least the release): https://en.wikipedia.org/wiki/Webots
 6. Update the version on the `webots` repo.
 7. In the `released` branch, update the urls that are not updated by `scripts/new_version/new_version.sh` (commented files).
-8. Update the other repos:
+8. Check that the documentation serves the correct files. jsDelivr caches the files up to 24h so it may be necessary to purge the cache manually: https://github.com/cyberbotics/cyberbotics/blob/master/wiki/How-to-purge-jsDelivr-cache.md
+9. Update the other repos:
    - https://github.com/cyberbotics/webots_ros
    - https://github.com/cyberbotics/webots_ros2 (In the `develop` branch: update the libcontroller in the `webots` folder inside [webots_ros2_driver](https://github.com/cyberbotics/webots_ros2/tree/master/webots_ros2_driver) to the new version and update the tag for the CI tests on [master](https://github.com/cyberbotics/webots_ros2/blob/master/scripts/ci_before_init_embed.bash#L3) and [develop](https://github.com/cyberbotics/webots_ros2/blob/develop/scripts/ci_before_init_embed.bash#L3))
    - https://github.com/cyberbotics/urdf2webots (major releases only: the header line of the proto files should refer to the new version of Webots, create a new release with a new tag will publish the updated pip package)
@@ -107,7 +108,7 @@ gpg --clearsign --output  InRelease Release
    - https://github.com/cyberbotics/webots-docker (several references to the current version)
    - https://github.com/cyberbotics/webots-projects: add release tag
    - https://github.com/Homebrew/homebrew-cask/blob/master/Casks/webots.rb#L2-L3
-9. Update the online demos to work with the new version: 
+10. Update the online demos to work with the new version: 
    - https://cyberbotics1.epfl.ch/open-roberta/
    - https://www.cyberbotics.com/animations/soccer_example/soccer.html
 
