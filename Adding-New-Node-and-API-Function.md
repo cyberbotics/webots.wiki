@@ -10,13 +10,24 @@
    7. Add the node in `src/webots/nodes/utils/WbConcreteNodeFactory.cpp`.
    8. Add the node in `src/webots/nodes/utils/WbNodeUtilities.cpp`.
    9. Add the node in `src/webots/core/WbLanguage.cpp`.
-2. Documentation:
+2. WebotsJS:
+   1. Run the script: `$WEBOTS_HOME/resources/web/wwi/protoVisualizer/scripts/basenode_encoder.py` to regenerate the `$WEBOTS_HOME/resources/web/wwi/protoVisualizer/FieldModel.js` class.
+   2. If the new node should be supported in WebotsJS:
+       1. Create a new javascript file in `$WEBOTS_HOME/resources/web/wwi/nodes/` for the new node.
+       2. Modify the `#parseNode` function of `$WEBOTS_HOME/resources/web/wwi/Parser.js` to be able to parse the new node.
+       3. Add the node specific fields to the `applyUpdateToObject` function of `$WEBOTS_HOME/resources/web/wwi/X3dScene.js`.
+       4. If it is a new device or joint: modify `$WEBOTS_HOME/resources/web/wwi/FloatingProtoParameterWindow.js`.
+3. Webots-cloud:
+   1. Add the node in `httpdocs/ajax/proto/create.php`, in the `$base_nodes` array.
+   2. If the node is a device, add it in `httpdocs/ajax/proto/create.php`, in the `$device_regex` string.
+   3. Add the node in `httpdocs/js/webots-cloud.js` in the `baseNodeList` array from the `createMdFromProto` function.
+4. Documentation:
    1. Create a new file `webots/docs/references/'node_name'.md` and add it to the menu.
    2. Update `webots/docs/reference/supervisor.md`.
    3. Update `webots/docs/reference/nodes-and-keywords.md`.
    4. Add the new node in `webots/docs/reference/node-chart.md`.
    5. Update `webots/docs/reference/nodes-and-api-functions.md`.
-3. If the node is a device:
+5. If the node is a device:
    1. Add in `webots/lib/controller/matlab/launcher.m` and `webots/lib/controller/matlab/allincludes.h` the entries corresponding to the device node.
    2. Add the C++ controller class in `webots/resources/templates/cpp.vcxproj` and `cpp.vcxproj.filter`.
    3. If the node name is _newDevice_, declare and define `getNewDevice()` and `CreateNewDevice()` in `Robot.hpp` and `Robot.cpp` (#include<NewDevice> in Robot.hpp needed).
