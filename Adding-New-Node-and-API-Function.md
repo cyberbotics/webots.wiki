@@ -17,7 +17,7 @@
        2. Modify the `#parseNode` function of `$WEBOTS_HOME/resources/web/wwi/Parser.js` to be able to parse the new node.
        3. Add the node specific fields to the `applyUpdateToObject` function of `$WEBOTS_HOME/resources/web/wwi/X3dScene.js`.
        4. If it is a new device or joint: modify `$WEBOTS_HOME/resources/web/wwi/FloatingProtoParameterWindow.js`.
-3. Webots-cloud:
+3. [Webots-cloud](https://github.com/cyberbotics/webots-cloud):
    1. Add the node in `httpdocs/ajax/proto/create.php`, in the `$base_nodes` array.
    2. If the node is a device, add it in `httpdocs/ajax/proto/create.php`, in the `$device_regex` string.
    3. Add the node in `httpdocs/js/webots-cloud.js` in the `baseNodeList` array from the `createMdFromProto` function.
