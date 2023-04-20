@@ -29,7 +29,8 @@ $WEBOTS_HOME/projects/robots/snake_logistics/i_cobra_22/worlds/i_cobra_22.wbt
 
 ## Expected PROTO Header
 
-- The PROTO header should contain a description of the robot.
+- The PROTO header should contain a description of the robot, it's license and license URL.
+- The PROTO header should contain a `keywords:` line containing one of the following value: `robot/arm`, `robot/walking`, `robot/wheeled`, `robot/flying`, `robot/tracked` or `robot/other`. This will be used to classify the robot on https://webots.cloud/proto.
 - If feasible, the robot PROTO fields should contain the following fields (as shown in the example above): `translation`, `rotation`, `name`, `controller`, `controllerArgs`, `customData`, `supervisor`, `synchronization` and `extensionSlot`.
 
 For example:
@@ -38,6 +39,7 @@ For example:
 #VRML_SIM R2019a utf8
 # license: Copyright Cyberbotics Ltd. Licensed for use only with Webots.
 # license url: https://cyberbotics.com/webots_assets_license
+# keywords: robot/arm
 # documentation url: https://www.cyberbotics.com/doc/guide/i-cobra-22
 # The "iCobra-22" is a robot developed by "Snake Logistics": https://snake-logistics.com/icobra
 
