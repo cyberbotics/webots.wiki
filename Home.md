@@ -29,6 +29,7 @@
 
 ## Debugging Tools
 
+- [Heaptrack](/cyberbotics/webots/wiki/Heaptrack)
 - [Valgrind](/cyberbotics/webots/wiki/Valgrind)
 - [apitrace](/cyberbotics/webots/wiki/apitrace)
 - [Testing the ROS controller](/cyberbotics/webots/wiki/Testing-the-ROS-controller)
