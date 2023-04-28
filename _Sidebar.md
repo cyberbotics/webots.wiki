@@ -26,6 +26,7 @@
 * [How to adapt your world or PROTO to Webots R2022b](/cyberbotics/webots/wiki/How-to-adapt-your-world-or-PROTO-to-Webots-R2022b)
 ***
 #### Debugging Tools
+* [Heaptrack](/cyberbotics/webots/wiki/Heaptrack)
 * [Valgrind](/cyberbotics/webots/wiki/Valgrind)
 * [apitrace](/cyberbotics/webots/wiki/apitrace)
 * [Testing the ROS controller](/cyberbotics/webots/wiki/Testing-the-ROS-controller)
