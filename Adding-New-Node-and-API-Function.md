@@ -30,7 +30,7 @@
    5. Update `webots/docs/reference/nodes-and-api-functions.md`.
 5. If the node is a device:
    1. Add in `webots/lib/controller/matlab/launcher.m` and `webots/lib/controller/matlab/allincludes.h` the entries corresponding to the device node.
-   2. Add the C++ controller class in `webots/resources/templates/cpp.vcxproj` and `cpp.vcxproj.filter`.
+   2. Add the C++ controller class in `webots/resources/templates/controllers/cpp.vcxproj` and `cpp.vcxproj.filter`.
    3. If the node name is _newDevice_, declare and define `getNewDevice()` and `CreateNewDevice()` in `Robot.hpp` and `Robot.cpp` (#include<NewDevice> in Robot.hpp needed).
    4. If the node name is _new_device_, add `extern void wb_new_device_init(WbDevice *)` in `device.c` and add one more branch to the switch in `device.c::wb_device_init();`
    5. Add a corresponding robot window widget in `webots/resources/projects/plugins/robot_windows/generic/`.
