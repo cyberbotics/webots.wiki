@@ -48,7 +48,7 @@
 5. Add it in `/include/controller/cpp/webots/`.
 6. Add it in `/src/controller/cpp/`.
 7. Add it in `/src/controller/java/`, i.e. in Makefile and controller.i.
-8. Add it in `/src/controller/python/` i.e. in Makefile and controller.i.
+8. Add it in `/lib/controller/python/controller/` i.e. in node.py and `new_device.py`.
 9. Add it in `/src/controller/matlab/mgenerate.py`, possibly also in `lib/controller/matlab/` and run `mgenerate.py` with the `-update` option.
 10. Add it in `/src/webots/core/WbLanguage.cpp`.
 11. Add it in `/docs/reference/'device_name'.md`.
