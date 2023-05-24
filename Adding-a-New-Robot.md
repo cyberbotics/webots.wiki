@@ -30,7 +30,7 @@ $WEBOTS_HOME/projects/robots/snake_logistics/i_cobra_22/worlds/i_cobra_22.wbt
 ## Expected PROTO Header
 
 - The PROTO header should contain a description of the robot, it's license and license URL.
-- The PROTO header should contain a `keywords:` line containing one of the following value: `robot/arm`, `robot/walking`, `robot/wheeled`, `robot/flying`, `robot/tracked` or `robot/other`. This will be used to classify the robot on https://webots.cloud/proto.
+- The PROTO header should contain a `keywords:` line containing one of the following value: `robot/arm`, `robot/legged`, `robot/wheeled`, `robot/flying`, `robot/tracked` or `robot/other`. This will be used to classify the robot on https://webots.cloud/proto.
 - If feasible, the robot PROTO fields should contain the following fields (as shown in the example above): `translation`, `rotation`, `name`, `controller`, `controllerArgs`, `customData`, `supervisor`, `synchronization` and `extensionSlot`.
 
 For example:
