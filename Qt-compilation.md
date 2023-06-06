@@ -41,8 +41,17 @@ Download Qt 5.15.2 for macOS (https://www.qt.io/download) and install it in $(HO
 - Qt 5.15.2
 | - Qt 5.15.2
 | | - macOS
-| | - Qt WebEngine
 ```
+
+### Error and troubleshooting
+
+When building a distribution, if you get an error like:
+```
+Dependency error:
+- File: bin/qt/lupdate
+- Dependency: @rpath/QtNetwork.framework/Versions/A/QtNetwork
+```
+You may need to modify the `scripts/install/qt_mac_installer.sh` file to fix the rpath.
 
 ## Install in Webots and make installation package
 
