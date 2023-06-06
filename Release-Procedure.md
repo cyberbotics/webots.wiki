@@ -18,8 +18,7 @@
     2. Depending on the urgency to release, eventually postpone the other issues and create new milestones.
 3. Update the doc:
     1. Regenerate thumbnails with `docs/generate_thumbnails.py`
-    2. Regenerate objects documentation with `docs/guide/generate_objects_doc.py`
-    3. Update changelog files for the release if necessary (e.g. merge previous and current year, etc.).
+    2. Update changelog files for the release if necessary (e.g. merge previous and current year, etc.).
 4. *[major releases only]* Update all the worlds and check for unwanted warnings by running the `tests/test_worlds.py` script (may take a long time).
 5. If new robots/simulations are available, eventually improve the guided tour.
 6. Perform tests (first iterations can be done on the last nightly build of develop): 
