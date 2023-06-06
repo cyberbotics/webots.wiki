@@ -6,9 +6,9 @@ On Windows, Qt is provided as a MSYS2 pacman package and is automatically instal
 
 # Linux
 
-## Qt 5.15.0 Pre-compiled binaries
+## Qt Pre-compiled binaries
 
-### Download and Install Qt 5.15.0 binaries including QtWebEngine
+### Download and Install Qt binaries
 
 Download https://download.qt.io/official_releases/online_installers/qt-unified-linux-x64-online.run and run it:
 ```
@@ -17,10 +17,10 @@ chmod +x ./qt-unified-linux-x64-online.run
 ./qt-unified-linux-x64-online.run
 ```
 
-Install Qt in `$(HOME)/Qt5.15.0`(default directory) with at least these items selected:
+Install Qt in `$(HOME)/QtX.XX.0`(default directory) with at least these items selected:
 ```
 - Qt
-| - Qt 5.15.0
+| - Qt X.XX.0
 | | - Desktop gcc 64-bit
 ```
 
@@ -33,13 +33,13 @@ cd ~/webots/scripts/install
 
 # Mac
 
-## Install Qt 5.15.2 with QWebEngine
+## Install Qt 6.XX.X
 
-Download Qt 5.15.2 for macOS (https://www.qt.io/download) and install it in $(HOME)/Qt5.15.2 (default directory) with at least these items selected:
+Download Qt 6.XX.X for macOS (https://download.qt.io/official_releases/online_installers) and install it in $(HOME)/Qt6.XX.X (default directory) with at least these items selected:
 
 ```
-- Qt 5.15.2
-| - Qt 5.15.2
+- Qt 6.XX.X
+| - Qt 6.XX.X
 | | - macOS
 ```
 
