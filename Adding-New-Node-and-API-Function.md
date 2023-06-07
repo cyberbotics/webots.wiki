@@ -10,7 +10,7 @@
    7. Add the node in `src/webots/nodes/utils/WbConcreteNodeFactory.cpp`.
    8. Add the node in `src/webots/nodes/utils/WbNodeUtilities.cpp`.
    9. Add the node in `src/webots/core/WbLanguage.cpp`.
-2. WebotsJS (once [#5283](https://github.com/cyberbotics/webots/pull/5283) is merged))
+2. WebotsJS
    1. Run the script: `$WEBOTS_HOME/resources/web/wwi/protoVisualizer/scripts/basenode_encoder.py` to regenerate the `$WEBOTS_HOME/resources/web/wwi/protoVisualizer/FieldModel.js` class.
    2. If the new node should be supported in WebotsJS:
        1. Create a new javascript file in `$WEBOTS_HOME/resources/web/wwi/nodes/` for the new node.
