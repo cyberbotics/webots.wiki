@@ -5,7 +5,7 @@
    - Create the Github milestone for the next release.
    - Assign remaining issues.
    - Assign testing OS for the QA tests.
-   - Create the QA as a [google docs spreadsheet](https://docs.google.com/spreadsheets) based on [this template](https://docs.google.com/spreadsheets/d/195WzzHY4q4HRwpHDvzwbh1_yDNM9LGE4I6elgBzzg8w/edit#gid=1524881625).
+   - Create the QA as a [google docs spreadsheet](https://docs.google.com/spreadsheets) based on [this template](https://docs.google.com/spreadsheets/d/195WzzHY4q4HRwpHDvzwbh1_yDNM9LGE4I6elgBzzg8w).
    - Make sure that everything is ready before the actual release (blog post *[major releases only]*, announcement, etc.).
    - Know during the whole release process at any time who is doing what.
    - At least every day:
