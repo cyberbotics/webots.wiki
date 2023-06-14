@@ -20,9 +20,10 @@
        5. Add the node in the `getAllowedBaseType` function of `$WEBOTS_HOME/resources/web/wwi/NodeSelectorWindow.js`.
        6. Add the node in `$WEBOTS_HOME/resources/web/wwi/nodes/wb_node_type.js`
 3. [Webots-cloud](https://github.com/cyberbotics/webots-cloud) (once [#88](https://github.com/cyberbotics/webots-cloud/pull/88) is merged):
-   1. Add the node in `httpdocs/ajax/proto/create.php`, in the `$base_nodes` array.
-   2. If the node is a device, add it in `httpdocs/ajax/proto/create.php`, in the `$device_regex` string.
-   3. Add the node in `httpdocs/js/webots-cloud.js` in the `baseNodeList` array from the `createMdFromProto` function.
+   1. Add the node in `php/create_or_update.php`, in the `$base_nodes` array.
+   2. If the node is a device, add it in `php/create_or_update.php`, in the `$device_regex` string.
+   3. Add the node in `httpdocs/js/webots-cloud.js` in the `baseNodeList` array.
+   4. If the node is a device, add it in `httpdocs/js/webots-cloud.js`, in the `$device_regex` string of the `loadProtoFromScratch` function.
 4. Documentation:
    1. Create a new file `webots/docs/references/'node_name'.md` and add it to the menu.
    2. Update `webots/docs/reference/supervisor.md`.
