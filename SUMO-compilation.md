@@ -39,21 +39,52 @@ cp /usr/bin/polyconvert bin/
 
 # To make it work on Ubuntu 22.04 we also need these libraries
 cp /usr/lib/libarmadillo.so.9 bin/
+cp /usr/lib/x86_64-linux-gnu/libaec.so.0 bin/
+cp /usr/lib/x86_64-linux-gnu/libarpack.so.2 bin/
+cp /usr/lib/x86_64-linux-gnu/libblas.so.3 bin/
+cp /usr/lib/x86_64-linux-gnu/libCharLS.so.2 bin/
 cp /usr/lib/x86_64-linux-gnu/libcfitsio.so.8 bin/
 cp /usr/lib/x86_64-linux-gnu/libcrypto.so.1.1  bin/
 cp /usr/lib/x86_64-linux-gnu/libdap.so.25 bin/
 cp /usr/lib/x86_64-linux-gnu/libdapclient.so.6 bin/
 cp /usr/lib/x86_64-linux-gnu/libepsilon.so.1 bin/
+cp /usr/lib/x86_64-linux-gnu/libFOX-1.6.so.0 bin/
+cp /usr/lib/x86_64-linux-gnu/libfreexl.so.1 bin/
+cp /usr/lib/x86_64-linux-gnu/libfyba.so.0 bin/
+cp /usr/lib/x86_64-linux-gnu/libfygm.so.0 bin/
+cp /usr/lib/x86_64-linux-gnu/libfyut.so.0 bin/
 cp /usr/lib/x86_64-linux-gnu/libgdal.so.26 bin/
+cp /usr/lib/x86_64-linux-gnu/libgeos.so.3.10.2 bin/
+cp /usr/lib/x86_64-linux-gnu/libgeos_c.so.1 bin/
 cp /usr/lib/x86_64-linux-gnu/libgeotiff.so.5 bin/
+cp /usr/lib/x86_64-linux-gnu/libgfortran.so.5 bin/
+cp /usr/lib/x86_64-linux-gnu/libhdf5_serial.so.103 bin/
+cp /usr/lib/x86_64-linux-gnu/libhdf5_serial_hl.so.100 bin/
 cp /usr/lib/x86_64-linux-gnu/libjson-c.so.4 bin/
+cp /usr/lib/x86_64-linux-gnu/libkmlbase.so.1 bin/
+cp /usr/lib/x86_64-linux-gnu/libkmldom.so.1 bin/
+cp /usr/lib/x86_64-linux-gnu/libkmlengine.so.1 bin/
+cp /usr/lib/x86_64-linux-gnu/liblapack.so.3 bin/
+cp /usr/lib/x86_64-linux-gnu/libminizip.so.1 bin/
+cp /usr/lib/x86_64-linux-gnu/libmysqlclient.so.21 bin/
 cp /usr/lib/x86_64-linux-gnu/libnetcdf.so.15 bin/
+cp /usr/lib/x86_64-linux-gnu/libodbc.so.2 bin/
+cp /usr/lib/x86_64-linux-gnu/libodbcinst.so.2 bin/
+cp /usr/lib/x86_64-linux-gnu/libopenblas.so.0 bin/
 cp /usr/lib/x86_64-linux-gnu/libpoppler.so.97 bin/
 cp /usr/lib/x86_64-linux-gnu/libproj.so.15 bin/
+cp /usr/lib/x86_64-linux-gnu/libpq.so.5 bin/
 cp /usr/lib/x86_64-linux-gnu/libqhull.so.7 bin/
 cp /usr/lib/x86_64-linux-gnu/libspatialite.so.7 bin/
+cp /usr/lib/x86_64-linux-gnu/libsuperlu.so.5 bin/
+cp /usr/lib/x86_64-linux-gnu/libsz.so.2 bin/
+cp /usr/lib/x86_64-linux-gnu/liburiparser.so.1 bin/
+cp /usr/lib/x86_64-linux-gnu/libxerces-c-3.2.so bin/
 cp /usr/lib/x86_64-linux-gnu/libwebp.so.6 bin/
+cp /usr/lib/libdfalt.so.0 bin/
 cp /usr/lib/libgdal.so.26 bin/
+cp /usr/lib/libmfhdfalt.so.0 bin/
+cp /usr/lib/libogdi.so.4 bin/
 
 mkdir tools
 cp -R /usr/share/sumo/tools/traci tools/
