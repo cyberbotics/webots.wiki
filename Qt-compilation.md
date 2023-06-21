@@ -41,6 +41,7 @@ Download Qt 6.XX.X for macOS (https://download.qt.io/official_releases/online_in
 - Qt 6.XX.X
 | - Qt 6.XX.X
 | | - macOS
+| | - QtWebSocket
 ```
 
 ### Error and troubleshooting
