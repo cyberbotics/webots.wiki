@@ -105,7 +105,6 @@ gpg --clearsign --output  InRelease Release
    - https://github.com/cyberbotics/urdf2webots (major releases only: the header line of the proto files should refer to the new version of Webots, create a new release with a new tag will publish the updated pip package)
    - https://github.com/cyberbotics/webots-snap (several references to the current version)
    - https://github.com/cyberbotics/webots-docker (several references to the current version)
-   - https://github.com/cyberbotics/webots-projects: add release tag
    - https://github.com/Homebrew/homebrew-cask/blob/master/Casks/webots.rb#L2-L3
 10. Add a new UTM image to the `webots_ros2` wiki, in the macOS installation instructions. The new image should contain the new `webots_ros2` release, compatible with the new version of Webots (e.g. version `2023.0.0` for Webots `R2023a`).
 11. Update the online demos to work with the new version: 
