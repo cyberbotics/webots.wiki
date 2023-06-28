@@ -108,7 +108,6 @@ gpg --clearsign --output  InRelease Release
    - https://github.com/Homebrew/homebrew-cask/blob/master/Casks/webots.rb#L2-L3
 10. Add a new UTM image to the `webots_ros2` wiki, in the macOS installation instructions. The new image should contain the new `webots_ros2` release, compatible with the new version of Webots (e.g. version `2023.0.0` for Webots `R2023a`).
 11. Update the online demos to work with the new version: 
-   - https://cyberbotics1.epfl.ch/open-roberta/
    - https://www.cyberbotics.com/animations/soccer_example/soccer.html
 
 *[major releases only]*:
