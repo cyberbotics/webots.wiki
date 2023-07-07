@@ -1,6 +1,6 @@
 ### Linter setup in VSCode
 
-1. Install [NodeJ](shttps://nodejs.org).
+1. Install [NodeJS](https://nodejs.org).
 2. Install ESLint with `npm install -g eslint`.
 3. Install [ESlint extension](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) in VSCode.
 4. Configure ESLint in VSCode to set options (format on save, etc.).
