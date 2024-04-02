@@ -1,8 +1,7 @@
 ## Extra msys64 packages
 
 Some extra msys64 packages may be useful:
-- `swig` is needed to compile the Python and Java API wrappers.
-- `mingw-w64-x86_64-libssh` and `mingw-w64-x86_64-libzip` are needed to compile the Robotis OP2 robot window.
+- `swig` is needed to compile the Java API wrappers.
 - `mingw-w64-x86_64-boost` is needed to compile the ROS controller.
 - `mingw-w64-x86_64-opencv` is needed to compile the OpenCV howto demo.
 
