@@ -82,12 +82,9 @@ Install InnoSetup version 6.2.1 or later from http://www.jrsoftware.org/isdl.php
 ./scripts/install/inno_setup_installer.sh
 ```
 
-## Atom
+## Visual Studio Code
 
 This is needed only if you don't already have a good source code editor installed on your computer.
-Also, it is very helpful to use Atom to hack Webots because the Webots development environment has a number of tools and goodies specific to Atom.
-
-Get it from [here](https://atom.io/).
 
 ## Microsoft Visual C++
 
