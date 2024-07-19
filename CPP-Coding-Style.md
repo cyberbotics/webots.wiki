@@ -29,7 +29,7 @@ Note that no warnings are printed and the beautify has to be executed manually o
 On Ubuntu 20.04, `clang-format` 14 can be installed from APT:
 
 ```
-sudo apt remove clang-format clang-format-10 clang-format-11  # if needed
+sudo apt remove clang-format clang-format-10 clang-format-11 ... # if needed
 sudo apt install clang-format-14
 sudo ln -s /usr/bin/clang-format-14 /usr/bin/clang-format
 ```
