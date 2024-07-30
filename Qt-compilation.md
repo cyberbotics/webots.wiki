@@ -10,11 +10,11 @@ On Windows, Qt is provided as a MSYS2 pacman package and is automatically instal
 
 ### Download and Install Qt binaries
 
-Download https://download.qt.io/official_releases/online_installers/qt-online-installer-linux-x64-4.8.0.run and run it:
+Download https://download.qt.io/official_releases/online_installers/qt-unified-linux-x64-online.run and run it:
 ```
-wget https://download.qt.io/official_releases/online_installers/qt-online-installer-linux-x64-4.8.0.run
-chmod +x ./qt-online-installer-linux-x64-4.8.0.run
-./qt-online-installer-linux-x64-4.8.0.run
+curl -L -O https://download.qt.io/official_releases/online_installers/qt-unified-linux-x64-online.run 
+chmod +x ./qt-unified-linux-x64-online.run
+./qt-unified-linux-x64-online.run
 ```
 
 Install Qt in `$(HOME)/QtX.XX.0`(default directory) with at least these items selected:
