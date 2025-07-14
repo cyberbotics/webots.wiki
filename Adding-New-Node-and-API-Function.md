@@ -54,7 +54,7 @@
 9. Add it in `/src/webots/core/WbLanguage.cpp`.
 10. Add it in `/docs/reference/'device_name'.md`.
 11. Add a sample usage demo in `/projects/sample/`.
-12. Add it in ROS default controller and examples:
+12. Add it in ROS default controller and examples: **Note: ROS1 is no longer officially supported. Contributions to `webots_ros` may be accepted, but are no longer required.**
     1. In `webots_ros` repository:
         1. Check if existing messages or standard ROS messages can be used for the new API function.
         2. If not, create a service or message description file `/resources/webots_ros/srv/<function_name>.srv` or `/resources/webots_ros/msg/<function_name>.msg`.
