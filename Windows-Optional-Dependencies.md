@@ -86,14 +86,6 @@ Install InnoSetup version 6.2.1 or later from http://www.jrsoftware.org/isdl.php
 
 This is needed only if you don't already have a good source code editor installed on your computer.
 
-## Microsoft Visual C++
-
-This is needed only if you want to compile robot controllers with Visual C++.
-
-Install [Chocolatey](https://chocolatey.org/install) in PowerShell and then [Microsoft Visual C++ Build Tools 2017](https://community.chocolatey.org/packages/visualcpp-build-tools) by typing `choco install -y visualcpp-build-tools` (note the `-y` option).
-This is needed in order to generate Microsoft Visual C++ .lib files and compile Webots robot controllers with Microsoft Visual C++.
-You should also update your `~/.bash_profile` file to set the `VISUAL_STUDIO_PATH` appropriately.
-
 ## Java
 
 This is needed only if you want to compile and run Webots Java controllers.
