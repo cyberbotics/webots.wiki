@@ -45,17 +45,16 @@
 
 1. Add it in `/include/controller/c/webots/`.
 2. Add it in `/src/controller/c/` (don't forget to include a "bad device tag" error message if the function takes a WbDeviceTag).
-3. Add it in `/src/controller/c/Controller.def`.
-4. Add it in `/src/webots/nodes/`.
-5. Add it in `/include/controller/cpp/webots/`.
-6. Add it in `/src/controller/cpp/`.
-7. Add it in `/src/controller/java/`, i.e. in Makefile and controller.i.
-8. Add it in `/lib/controller/python/controller/` i.e. in node.py and `new_device.py`.
-9. Add it in `/src/controller/matlab/mgenerate.py`, possibly also in `lib/controller/matlab/` and run `mgenerate.py` with the `-update` option. Update `lib/controller/matlab/.gitignore` if needed.
-10. Add it in `/src/webots/core/WbLanguage.cpp`.
-11. Add it in `/docs/reference/'device_name'.md`.
-12. Add a sample usage demo in `/projects/sample/`.
-13. Add it in ROS default controller and examples:
+3. Add it in `/src/webots/nodes/`.
+4. Add it in `/include/controller/cpp/webots/`.
+5. Add it in `/src/controller/cpp/`.
+6. Add it in `/src/controller/java/`, i.e. in Makefile and controller.i.
+7. Add it in `/lib/controller/python/controller/` i.e. in node.py and `new_device.py`.
+8. Add it in `/src/controller/matlab/mgenerate.py`, possibly also in `lib/controller/matlab/` and run `mgenerate.py` with the `-update` option. Update `lib/controller/matlab/.gitignore` if needed.
+9. Add it in `/src/webots/core/WbLanguage.cpp`.
+10. Add it in `/docs/reference/'device_name'.md`.
+11. Add a sample usage demo in `/projects/sample/`.
+12. Add it in ROS default controller and examples:
     1. In `webots_ros` repository:
         1. Check if existing messages or standard ROS messages can be used for the new API function.
         2. If not, create a service or message description file `/resources/webots_ros/srv/<function_name>.srv` or `/resources/webots_ros/msg/<function_name>.msg`.
@@ -68,4 +67,4 @@
         1. Add a test in `/resources/webots_ros/src/complete_test.cpp`.
     4. Commit changes to the `webots_ros` repository.
     5. Sync `webots_ros` submodule.
-14. Add a new API test in [`/tests/api`](https://github.com/cyberbotics/webots/tree/master/tests/api) (new world and controller).
+13. Add a new API test in [`/tests/api`](https://github.com/cyberbotics/webots/tree/master/tests/api) (new world and controller).
