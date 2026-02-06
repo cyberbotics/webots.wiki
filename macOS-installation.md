@@ -21,6 +21,7 @@ git config --global credential.helper store
 git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 git config --global push.default simple
+git config --global --type bool push.autoSetupRemote true
 git clone --recurse-submodules -j8 https://github.com/cyberbotics/webots.git
 cd webots
 ```
