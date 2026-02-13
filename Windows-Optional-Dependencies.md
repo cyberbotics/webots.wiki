@@ -90,7 +90,7 @@ This is needed only if you don't already have a good source code editor installe
 
 This is needed only if you want to compile and run Webots Java controllers.
 
-Install version 18.0.2 (or later) of the 64-bit version of the [OpenJDK](https://community.chocolatey.org/packages/openjdk) from an administrator PowerShell with `choco install -y openjdk --version=18.0.2`. Then, you should update your `~/.bash_profile` file to set the `JAVA_HOME` appropriately.
+Install version 25 (or later) of the 64-bit version of the [OpenJDK](https://learn.microsoft.com/en-us/java/openjdk/download) by downloading the `msi` installer. Then, you should update your `~/.bash_profile` file to set the `JAVA_HOME` appropriately.
 
 ## MATLAB
 
