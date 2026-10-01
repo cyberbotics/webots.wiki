@@ -5,7 +5,7 @@ It takes less than **one hour** on a fairly recent computer with a decent Intern
 MSYS2 is the primary development environment for Webots on Windows:
 
 - Install MSYS2 from https://msys2.github.io (select the 64 bit version and follow the instructions).
-- When using MSYS2, always use the MINGW64 environment by running the installed "MSYS2 MINGW64" app instead of the default "MSYS2 MSYS" app which will use the UCRT64 environment. This will ensure that your PATH environment variable is set up properly.
+- When using MSYS2, always use the UCRT64 environment by running the installed "MSYS2 UCRT64" app. This will ensure that your PATH environment variable is set up properly. If you use an MSYS2 terminal in your code editor, set `MSYSTEM=UCRT64` in its environment.
 - Don't forget to update the package database with `pacman -Syu`.
 - Install Git with `pacman -S git`.
 
