@@ -2,8 +2,8 @@
 
 Some extra msys64 packages may be useful:
 - `swig` is needed to compile the Java API wrappers.
-- `mingw-w64-x86_64-boost` is needed to compile the ROS controller.
-- `mingw-w64-x86_64-opencv` is needed to compile the OpenCV howto demo.
+- `mingw-w64-ucrt-x86_64-boost` is needed to compile the ROS controller.
+- `mingw-w64-ucrt-x86_64-opencv` is needed to compile the OpenCV howto demo.
 
 These packages may be installed individually with the `pacman -S <package_name>` command line.
 Alternatively, you can install all of them from the following script:
@@ -15,8 +15,8 @@ Alternatively, you can install all of them from the following script:
 ## Test and Debugging packages
 
 Some extra msys64 packages are useful to contribute to the development:
-- `mingw-w64-x86_64-clang` and `mingw-w64-x86_64-cppcheck` are needed to check the coding style.
-- `mingw-w64-x86_64-gdb` is needed for debugging.
+- `mingw-w64-ucrt-x86_64-clang` and `mingw-w64-x86_64-cppcheck` are needed to check the coding style.
+- `mingw-w64-ucrt-x86_64-gdb` is needed for debugging.
 
 To install all these packages in addition to the previous ones, launch the script with the '--dev' argument instead:
 
