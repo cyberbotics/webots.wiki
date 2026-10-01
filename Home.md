@@ -18,7 +18,6 @@
   - [C++](/cyberbotics/webots/wiki/CPP-Coding-Style/)
   - [Javascript](/cyberbotics/webots/wiki/Javascript-Coding-Style/)
   - HTML: Use the [w3school HTML5 syntax](http://www.w3schools.com/html/html5_syntax.asp).
-  - Lua: Use the [Lua Style Guide](http://lua-users.org/wiki/LuaStyleGuide).
   - [PROTO](https://www.cyberbotics.com/doc/reference/proto-design-guidelines?version=develop)
 - [Adding New Node and API Function](/cyberbotics/webots/wiki/Adding-New-Node-and-API-Function/)
 - [Adding New Robot](/cyberbotics/webots/wiki/Adding-a-New-Robot/)
@@ -42,8 +41,6 @@
   - [Assimp](/cyberbotics/webots/wiki/Assimp-compilation)
   - [FreeType](/cyberbotics/webots/wiki/FreeType-compilation)
   - [libssh & libzip](/cyberbotics/webots/wiki/libssh-&-libzip-compilation)
-  - [Lua](/cyberbotics/webots/wiki/Lua-compilation)
-  - [Lua gd](/cyberbotics/webots/wiki/Lua-gd-compilation)
   - [Minimalist GLU](/cyberbotics/webots/wiki/Minimalist-GLU-compilation)
   - [OIS](/cyberbotics/webots/wiki/OIS-compilation)
   - [OpenAL](/cyberbotics/webots/wiki/OpenAL-compilation)
