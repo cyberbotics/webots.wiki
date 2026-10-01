@@ -81,8 +81,8 @@ In order to proceed, type `pacman -Syuu` and if some Qt5 packages get upgraded, 
 
 Environment variables specified on the [Running Extern Robot Controllers](https://cyberbotics.com/doc/guide/running-extern-robot-controllers) page differ from the environment variables you should use in the development environment:
 
-| Environment Variable                | Typical Value                                                             |
-|-------------------------------------|---------------------------------------------------------------------------|
-| WEBOTS\_HOME                        | `C:\msys64\home\username\webots`                                    |
-| Path (all controllers)              | add `%WEBOTS_HOME%\lib\controller` and `%WEBOTS_HOME%\msys64\mingw64\bin` |
-| MSYS2\_HOME (for Python controllers) | `C:\msys64`   
+| Environment Variable                 | Typical Value                                                            |
+|--------------------------------------|--------------------------------------------------------------------------|
+| WEBOTS\_HOME                         | `C:\msys64\home\username\webots`                                         |
+| Path (all controllers)               | add `%WEBOTS_HOME%\lib\controller` and `%WEBOTS_HOME%\msys64\ucrt64\bin` |
+| MSYS2\_HOME (for Python controllers) | `C:\msys64`                                                              |   
