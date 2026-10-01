@@ -55,7 +55,7 @@ make MATCHCOMPILER=yes FILESDIR=/usr/share/cppcheck HAVE_RULES=yes
 sudo make install FILESDIR=/usr/share/cppcheck/
 ```
 
-On Windows, the latest versions of `cppcheck` and `clang-format` are available in MSYS64 packages and are installed by the MSYS64 installer script: [msys64_installer.sh --dev](https://github.com/cyberbotics/webots/blob/master/src/install_scripts/msys64_installer.sh)
+On Windows, the latest versions of `cppcheck` and `clang-format` are available in MSYS64 packages and are installed by the MSYS64 installer script: [msys64_installer.sh --dev](https://github.com/cyberbotics/webots/blob/master/scripts/install/msys64_installer.sh)
 
 On macOS, simply type:
 
