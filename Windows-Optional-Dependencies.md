@@ -1,6 +1,6 @@
-## Extra msys64 packages
+## Extra packages
 
-Some extra msys64 packages may be useful:
+Some extra packages may be useful:
 - `swig` is needed to compile the Java API wrappers.
 - `mingw-w64-ucrt-x86_64-boost` is needed to compile the ROS controller.
 - `mingw-w64-ucrt-x86_64-opencv` is needed to compile the OpenCV howto demo.
@@ -14,7 +14,7 @@ Alternatively, you can install all of them from the following script:
 
 ## Test and Debugging packages
 
-Some extra msys64 packages are useful to contribute to the development:
+Some extra packages are useful to contribute to the development:
 - `mingw-w64-ucrt-x86_64-clang` and `mingw-w64-x86_64-cppcheck` are needed to check the coding style.
 - `mingw-w64-ucrt-x86_64-gdb` is needed for debugging.
 
@@ -94,9 +94,9 @@ This is needed only if you want to program robots using MATLAB.
 
 Install the latest version of MATLAB and update your `~/.bash_profile` file to set the `MATLAB_HOME` appropriately.
 
-## Update MSYS64 packages
+## Update packages
 
-This operation should be performed regularly to be up-to-date with the latest version of the MSYS64 packages.
+This operation should be performed regularly to be up-to-date with the latest version of the packages.
 
 _Note: it may sometimes break Webots if an updated package is broken or incompatible with the previous one._
 
