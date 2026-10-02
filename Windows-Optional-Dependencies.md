@@ -15,7 +15,7 @@ Alternatively, you can install all of them from the following script:
 ## Test and Debugging packages
 
 Some extra packages are useful to contribute to the development:
-- `mingw-w64-ucrt-x86_64-clang` and `mingw-w64-x86_64-cppcheck` are needed to check the coding style.
+- `mingw-w64-ucrt-x86_64-clang` and `mingw-w64-ucrt-x86_64-cppcheck` are needed to check the coding style.
 - `mingw-w64-ucrt-x86_64-gdb` is needed for debugging.
 
 To install all these packages in addition to the previous ones, launch the script with the '--dev' argument instead:
