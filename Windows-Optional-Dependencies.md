@@ -107,37 +107,57 @@ cd $WEBOTS_HOME/scripts/install/
 ```
 
 ## Web interface with wren.js
-To be able to compile the streaming-viewer, you need python 3.8, pyclibrary and Emscripten
+
+This is needed only if you want to compile the renderer of the web interface: `wrenjs.js`, `wrenjs.wasm`, `wrenjs.data` and `enum.js` in `resources/web/wwi`.
+It needs pyclibrary and Emscripten.
 
 #### pyclibrary
 
-Once you have configured python 3.8 for msys2, enter the following command in a msys2 terminal:
+Install [Python](#python) first.
+Then create a virtual environment holding pyclibrary in the `dependencies` folder of Webots, where the Makefile looks for it.
+Run the following commands from the Webots home folder:
 ```
-python -m pip install pyclibrary
+"$PYTHON_HOME/python" -m venv dependencies/pyclibrary-venv
+dependencies/pyclibrary-venv/Scripts/python -m pip install pyclibrary
 ```
+
+If you defined `WEBOTS_DEPENDENCY_PATH` in your `~/.bash_profile`, create the virtual environment in that folder instead.
 
 #### Emscripten
-Run the following commands in a msys2 terminal:
+
+Install the Emscripten package of MSYS2:
 ```
-# Get the emsdk repo
+pacman -S mingw-w64-ucrt-x86_64-emscripten
+```
+
+Then uncomment the following line in your `~/.bash_profile`, or add it if your profile is older than this line of `scripts/install/bash_profile.windows`:
+```
+export EMSDK=/ucrt64/lib/emscripten
+```
+
+Reload your `.bash_profile`:
+```
+source ~/.bash_profile
+```
+
+`make` then compiles the renderer with the rest of Webots.
+To compile the renderer alone, run the following command from the Webots home folder:
+```
+make -C src/wren release
+```
+
+#### Emscripten from emsdk
+
+Alternatively, you can install Emscripten with emsdk, as on Linux.
+Run the following commands in a MSYS2 terminal:
+```
 git clone https://github.com/emscripten-core/emsdk.git
-
-# Enter that directory
 cd emsdk
-
-# Download and install the latest SDK tools.
 ./emsdk install latest
-
-# Make the "latest" SDK "active" for the current user. (writes .emscripten file)
 ./emsdk activate latest
 ```
 
-Then uncomment the line ```source $HOME/emsdk/emsdk_env.sh >/dev/null 2>&1``` in ```bash_profile.windows``` that is in ```webots/script/install```.
-
-Run the following commands from Webots home folder:
-```
-cat scripts/install/bash_profile.windows >> ~/.bash_profile
-```
+Then uncomment the line `source $HOME/emsdk/emsdk_env.sh >/dev/null 2>&1` in your `~/.bash_profile`, or add it.
 
 If you encounter an error like `[WinError 2] The system cannot find the file specified: '\\\\?\\C:/'`, replace the first line of `fix_potentially_long_windows_pathname` from `emsdk.py` by:
 ```
