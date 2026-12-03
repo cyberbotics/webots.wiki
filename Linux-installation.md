@@ -77,3 +77,5 @@ All the provided dependencies installation scripts are guarantee to work only on
 If you are using a different Linux distribution, you should carefully check the error messages: it may be necessary to modify the installation script to skip some packages not available on your distribution and manually install other missing dependencies.
 
 In particular, if the `python` command is not available on your system, you may need to install the `python-is-python3` package.
+
+On immutable distributions (Fedora Atomic desktops, Bazzite, SteamOS, ...), follow [Linux installation on immutable distributions](Linux-installation-on-immutable-distributions) instead.
