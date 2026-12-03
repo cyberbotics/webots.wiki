@@ -5,6 +5,7 @@
   - [Optional Dependencies](/cyberbotics/webots/wiki/Windows-Optional-Dependencies/)
 - [Linux](/cyberbotics/webots/wiki/Linux-installation/)
   - [Optional Dependencies](/cyberbotics/webots/wiki/Linux-Optional-Dependencies)
+  - [Installation on immutable distributions](Linux-installation-on-immutable-distributions)
 - [macOS](/cyberbotics/webots/wiki/macOS-installation/)
   - [Optional Dependencies](/cyberbotics/webots/wiki/macOS-Optional-Dependencies)
 
